@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-30T20:15:48.710Z",
+  "generatedAt": "2026-12-13T16:48:47.217Z",
   "metadata": {
     "sources": {
       "wiki": "https://rainbowsix.fandom.com/api.php",
@@ -2350,7 +2350,7 @@
       "squad": "GIGN",
       "season": "Launch",
       "role": "",
-      "gadget": "MPD-0 Stim Pistol",
+      "gadget": "E-Heal Monitor",
       "ability": "Doc is a 3-Health, 1-Speed Defending Operator, and his unique gadget is the MPD-0 Stim Pistol. It is a handheld air pistol which shoots syringes filled with doses of epinephrine.",
       "realname": "Gustave Kateb",
       "quote": "I've learned from experience that the place to save lives is in the field, not an office. And sometimes the only way to save a life, is to take one.",
@@ -2680,14 +2680,19 @@
           "image": "r6_images/weapons/r6-j-ger-4.png"
         },
         {
-          "slot": "secondary",
-          "name": "P-10C",
+          "slot": "primary",
+          "name": "MBZ-19",
           "image": "r6_images/weapons/r6-j-ger-5.png"
         },
         {
           "slot": "secondary",
-          "name": "P12",
+          "name": "P-10C",
           "image": "r6_images/weapons/r6-j-ger-6.png"
+        },
+        {
+          "slot": "secondary",
+          "name": "P12",
+          "image": "r6_images/weapons/r6-j-ger-7.png"
         }
       ]
     },
@@ -3602,19 +3607,24 @@
           "image": "r6_images/weapons/r6-thunderbird-5.png"
         },
         {
-          "slot": "secondary",
-          "name": "Bearing 9",
+          "slot": "primary",
+          "name": "MBZ-19",
           "image": "r6_images/weapons/r6-thunderbird-6.png"
         },
         {
           "slot": "secondary",
-          "name": "Q-929",
+          "name": "Bearing 9",
           "image": "r6_images/weapons/r6-thunderbird-7.png"
         },
         {
           "slot": "secondary",
-          "name": "ITA12S",
+          "name": "Q-929",
           "image": "r6_images/weapons/r6-thunderbird-8.png"
+        },
+        {
+          "slot": "secondary",
+          "name": "ITA12S",
+          "image": "r6_images/weapons/r6-thunderbird-9.png"
         }
       ]
     },
@@ -3857,14 +3867,19 @@
           "image": "r6_images/weapons/r6-warden-5.png"
         },
         {
-          "slot": "secondary",
-          "name": "P-10C",
+          "slot": "primary",
+          "name": "MBZ-19",
           "image": "r6_images/weapons/r6-warden-6.png"
         },
         {
           "slot": "secondary",
-          "name": "SMG-12",
+          "name": "P-10C",
           "image": "r6_images/weapons/r6-warden-7.png"
+        },
+        {
+          "slot": "secondary",
+          "name": "SMG-12",
+          "image": "r6_images/weapons/r6-warden-8.png"
         }
       ]
     },

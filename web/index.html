@@ -608,6 +608,18 @@
           ))}
         </CxSection>
       ) : null;
+      // True when prose names a previous gadget ("...gadget is the MPD-0
+      // Stim Pistol" after a remaster renamed it): a named device relating
+      // to neither the current gadget nor the Ubisoft power means the
+      // prose describes retired gear.
+      const deviceNameMismatch = (text) => {
+        const m = String(text || '').match(/gadget is (?:the|a|an) ([^.,;]{2,60})/i);
+        if (!m) return false;
+        const normTok = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '');
+        const sn = normTok(m[1]);
+        const relates = (x) => { const nx = normTok(x); return nx && (sn.includes(nx) || nx.includes(sn)); };
+        return !relates(op.gadget) && !(ubi && ubi.power && relates(ubi.power.name));
+      };
       // Power prose: Fandom primary when both describe the same thing
       // (shared vocabulary), Ubisoft wins when they grossly differ.
       const grosslySame = (() => {
@@ -618,6 +630,7 @@
         const fw = words(f), uw = words(u);
         let shared = 0;
         fw.forEach((w) => { if (uw.has(w)) shared += 1; });
+        if (deviceNameMismatch(op.ability)) return false;
         return shared >= 3;
       })();
       const powerText = (!grosslySame && ubi && ubi.power && ubi.power.text) ? ubi.power.text : op.ability;
@@ -749,7 +762,8 @@
           title={op.name}
           hatnote={op.quote ? `\u201c${op.quote}\u201d` : null}
           lead={<p>{(() => {
-            const src = lore.howto || ((lore.tips || [])[0] && lore.tips[0].text) || lore.ubiBio || op.ability;
+            let src = lore.howto || ((lore.tips || [])[0] && lore.tips[0].text) || lore.ubiBio || op.ability;
+            if (deviceNameMismatch(src) && powerText) src = powerText;
             const sentences = String(src).match(/[^.!?]+[.!?]+/g) || [src];
             const short = (sentences[0] || '') + (sentences[1] || '');
             if (short.length <= 320) return short;
@@ -1373,7 +1387,8 @@
       if (!s) return <div className="cx-article"><h1 className="cx-title">Not found</h1></div>;
       const seasonMap = MAPS.find((m) => m.name === s.map);
       const seasonPatches = patchesForSeason(s);
-      const seasonOps = (s.operators || []).map((name) => OPERATORS.find((o) => o.name === name)).filter(Boolean);
+      const reworkedNames = (s.seasonOperators || []).filter((n) => OPERATORS.some((o) => o.name === n) && !(s.operators || []).includes(n));
+      const seasonOps = [...(s.operators || []), ...reworkedNames].map((name) => OPERATORS.find((o) => o.name === name)).filter(Boolean);
       const seasonOpNames = new Set(seasonOps.map((o) => o.name));
       const missingOps = (s.operators || []).filter((n) => !seasonOpNames.has(n));
       const hasOps = seasonOps.length + missingOps.length > 0;
@@ -1402,7 +1417,7 @@
           lead={<p>{s.blurb}</p>}
           toc={[...(seasonPatches.length ? [{ id: 'patches', label: 'Patches' }] : []), ...(hasOps ? [{ id: 'operators', label: 'Operators' }] : [])]}
           categories={['Seasons', s.code]}
-          infobox={{ title: s.code, sub: 'Season', image: s.cover ? `./${s.cover}` : (seasonMap && seasonMap.thumb ? `./${seasonMap.thumb}` : null), imageAlt: s.name, imageType: 'Map', rows: [{ label: 'Released', value: s.released || '—' }, ...(s.patch ? [{ label: 'Patch', value: s.patch }] : []), { label: 'Map', value: (s.maps && s.maps.length ? s.maps.join(', ') : (s.map || '—')) }, { label: 'Operators', value: (s.operators || []).join(', ') || '—' }] }}
+          infobox={{ title: s.code, sub: 'Season', image: s.cover ? `./${s.cover}` : (seasonMap && seasonMap.thumb ? `./${seasonMap.thumb}` : null), imageAlt: s.name, imageType: 'Map', rows: [{ label: 'Released', value: s.released || '—' }, ...(s.patch ? [{ label: 'Patch', value: s.patch }] : []), { label: 'Map', value: (s.maps && s.maps.length ? s.maps.join(', ') : (s.map || '—')) }, { label: 'Operators', value: [...(s.operators || []), ...reworkedNames].join(', ') || '—' }] }}
           leadExtra={<>{patchesNode}{operatorsNode}</>}
         >
           <NotesEditor title="Season Notes" value={note || ''} onChange={onNoteChange} placeholder="Meta reads, bans, strats..." />

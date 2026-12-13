@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-09-29T18:10:56.118Z",
+  "generatedAt": "2026-12-13T16:41:51.613Z",
   "metadata": {
     "sources": {
       "ubisoft": "operator loadout blocks (downloaded, not hotlinked)"
     },
-    "operators": 76,
-    "guns": 121
+    "operators": 78,
+    "guns": 122
   },
   "guns": {
     "417": {
@@ -444,6 +444,10 @@
       "file": "r6_images/ubi/416-c-carbine.png",
       "label": "416-C Carbine"
     },
+    "mbz19": {
+      "file": "r6_images/ubi/mbz-19-v2.png",
+      "label": "MBZ-19"
+    },
     "auga3": {
       "file": "r6_images/ubi/aug-a3.png",
       "label": "AUG A3"
@@ -746,10 +750,10 @@
       "label": "T.R.I.P. Connector",
       "referer": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/denari"
     },
-    "stimpistol": {
+    "ehealmonitor": {
       "file": null,
-      "url": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/7njaeUjJj27iYH27HnH6jn/c5533d2d7191b879c313013f278f5f59/Stim-Pistol.png",
-      "label": "Stim Pistol",
+      "url": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/1egCO7piZjfJHUOkNVX9dr/85e34cea98a8f40bf1df9ace1f571e94/r6s-operator-ability-doc_2.png",
+      "label": "E-HEAL MONITOR",
       "referer": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/doc"
     },
     "yokai": {

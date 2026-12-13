@@ -42,9 +42,11 @@ const stripHtml = (html) => String(html || '')
 
 function parsePatchTables(html) {
   const patches = [];
-  const tables = [...String(html).matchAll(/<table class="wikitable[^"]*"(.*?)<\/table>/gis)];
+  // Liquipedia portal tables moved from wikitable to table2__table markup
+  // (classed <tr> rows); accept both shapes.
+  const tables = [...String(html).matchAll(/<table[^>]*class="[^"]*(?:wikitable|table2)[^"]*"[^>]*>(.*?)<\/table>/gis)];
   for (const [, body] of tables) {
-    const rows = [...body.matchAll(/<tr>(.*?)<\/tr>/gis)].map((m) => m[1]);
+    const rows = [...body.matchAll(/<tr[^>]*>(.*?)<\/tr>/gis)].map((m) => m[1]);
     if (!rows.length) continue;
     const head = [...rows[0].matchAll(/<t[hd][^>]*>(.*?)<\/t[hd]>/gis)].map((m) => stripHtml(m[1]));
     if (!(head.length >= 3 && /^patch$/i.test(head[0]) && /release date/i.test(head[1]))) continue;

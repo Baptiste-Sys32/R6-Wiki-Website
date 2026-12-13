@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-30T12:48:36.685Z",
+  "generatedAt": "2026-12-13T17:03:59.746Z",
   "metadata": {
     "sources": {
       "ubisoft": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/<slug> (downloaded icons+posters; mp4 hotlinked)"
@@ -241,7 +241,7 @@
       ],
       "power": {
         "name": "BREACHING ROUND",
-        "text": "Ash is a fast-paced front liner; capable of breaching, flanking and dividing the Defender&#x27;s attention in seconds.",
+        "text": "Ash is a fast-paced front liner; capable of breaching, flanking and dividing the Defender's attention in seconds.",
         "icon": "r6_images/ubi-gadgets/breaching-rounds.png",
         "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/ER5JyE5KirFa0lpTYxRmv/e7b626f35790d4c2b7c6efd1aa754e28/r6s_ash_watch_out_traps.mp4",
         "mp4Poster": "r6_images/ubi/r6s-ash-watch-out-traps.jpg"
@@ -287,7 +287,7 @@
       ],
       "power": {
         "name": "KIBA BARRIER",
-        "text": "The Kiba Barrier is a modified kunai that sticks to a surface after it&#x27;s thrown and releases a material that first expands then solidifies, creating a bulletproof barrier to patch up those holes in your defenses.",
+        "text": "The Kiba Barrier is a modified kunai that sticks to a surface after it's thrown and releases a material that first expands then solidifies, creating a bulletproof barrier to patch up those holes in your defenses.",
         "icon": "r6_images/ubi-gadgets/r6s-operator-ability-azami.png",
         "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/1epRQrJs3dYg9LB4re6PfU/a2f986c1a831cd838009d1b8d8dae8e2/AzamiLoadout.mp4",
         "mp4Poster": "r6_images/ubi/azamiloadout.jpg"
@@ -378,7 +378,7 @@
       ],
       "power": {
         "name": "H.U.L.L. ADAPTABLE SHIELD",
-        "text": "Blackbeard comes equipped with the H.U.L.L. Adaptable Shield. The shield is capable of adapting it&#x27;s shape to grant the best cover while on foot and in rappel. The shield also includes a breaching pneumatic system that allows Blackbeard to create his own rotations by destroy soft walls. Blackbeard&#x27;s weapon skills allow him to simultaneously equip the H.U.L.L. Adaptable Shield and primary weapons.",
+        "text": "Blackbeard comes equipped with the H.U.L.L. Adaptable Shield. The shield is capable of adapting it's shape to grant the best cover while on foot and in rappel. The shield also includes a breaching pneumatic system that allows Blackbeard to create his own rotations by destroy soft walls. Blackbeard's weapon skills allow him to simultaneously equip the H.U.L.L. Adaptable Shield and primary weapons.",
         "icon": "r6_images/ubi-gadgets/r6s-operator-ability-blackbeard-hull.png",
         "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/4vqZbu81Gncpt5GQPxy3So/93a4e532ee86cb543fe2df8a1763041d/r6s-blackbeard-hull-gadget-video.mp4",
         "mp4Poster": "r6_images/ubi/r6s-blackbeard-hull-gadget.jpg"
@@ -464,7 +464,7 @@
       ],
       "power": {
         "name": "Kludge Drone",
-        "text": "Brava&#x27;s Kludge Drone is a sabotage tool capable of taking over opponents&#x27; devices. If the device can&#x27;t be controlled, it&#x27;s destroyed instead.",
+        "text": "Brava's Kludge Drone is a sabotage tool capable of taking over opponents' devices. If the device can't be controlled, it's destroyed instead.",
         "icon": "r6_images/ubi-gadgets/r6s-operator-ability-brava.png",
         "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/2NPnWceJXOniZoNibJLmo4/6cb46cd3df362c459ec6854d59791b4f/Brava-gameplay.mp4",
         "mp4Poster": "r6_images/ubi/brava-gameplay.jpg"
@@ -510,7 +510,7 @@
       ],
       "power": {
         "name": "Skeleton Key",
-        "text": null,
+        "text": "Under-barrel mounted 12 gauge shotgun with four round capacity, used in tandem with an assault rifle. The Skeleton Key allows the operator to alternate between their standard issue assault rifle and a breaching shotgun with ease and efficiency.",
         "icon": "r6_images/ubi-gadgets/skeleton-key.png",
         "mp4": null,
         "mp4Poster": null
@@ -619,10 +619,10 @@
       ],
       "power": {
         "name": "Armor Panel",
-        "text": null,
+        "text": "Castle is an anchor and secure Operator, capable of creating defensive strongholds around the objective, controlling the flow of the attackers and slowing down their assault. Castle's unique ability is to create reinforced barricades using the: UTP1-Universal Tactical Panel.",
         "icon": "r6_images/ubi-gadgets/armor-panel.png",
-        "mp4": null,
-        "mp4Poster": null
+        "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/LwaRTVr2o2ThWcdbuCrHd/31b4db1f9d32699df23ed31d55b27dce/r6s_castle_ineffective_against_explosives.mp4",
+        "mp4Poster": "r6_images/ubi/r6s-castle-ineffective-against-explosives.jpg"
       },
       "reveal": {
         "youtubeId": "4Ng1Zg8WlMc",
@@ -669,7 +669,7 @@
       ],
       "power": {
         "name": "Silent Step",
-        "text": null,
+        "text": "\"The “Luison” is wrapped in a rock-based mineral fiber to both insulate and soundproof the silencer. This weapon allows Caveira to incapacitate her target discreetly and conduct an interrogation. The “Luison” is not only formidable to neutralize your opponent while remaining undetected; it also ensures that no one gets away.",
         "icon": "r6_images/ubi-gadgets/silent-step.png",
         "mp4": null,
         "mp4Poster": null
@@ -716,7 +716,7 @@
       ],
       "power": {
         "name": "CCE Shield",
-        "text": "Reworked for greater mobility, Clash&#x27;s CCE Shield can anchor to the ground, letting her roam free and taser the enemy remotely to slow them down while she takes them out from a distance. While carrying the CCE Shield, Clash can use the same free look ability as other Operators, and benefit from her shield expanding and collapsing depending on the situation she finds herself in.",
+        "text": "Reworked for greater mobility, Clash's CCE Shield can anchor to the ground, letting her roam free and taser the enemy remotely to slow them down while she takes them out from a distance. While carrying the CCE Shield, Clash can use the same free look ability as other Operators, and benefit from her shield expanding and collapsing depending on the situation she finds herself in.",
         "icon": "r6_images/ubi-gadgets/cce-shield.png",
         "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/2ZvHC2WSBtJr0vbkqmDgMe/404cda1f079851b01bd761f4377cfcdb/r6s-ops-clash-gameplay.mp4",
         "mp4Poster": "r6_images/ubi/r6s-ops-clash-gameplay-thumb.jpg"
@@ -812,7 +812,7 @@
       ],
       "power": {
         "name": "T.R.I.P. Connector",
-        "text": "Cover an entire room with Denari&#x27;s unique ability, the T.R.I.P. Connector. When two devices are deployed within line of sight of each other, a laser connects between them. Once tripped, the laser will slow and injure enemies. Deploying more devices will create a larger web of lasers, creating an area of denial to best fit defensive needs for any room.",
+        "text": "Cover an entire room with Denari's unique ability, the T.R.I.P. Connector. When two devices are deployed within line of sight of each other, a laser connects between them. Once tripped, the laser will slow and injure enemies. Deploying more devices will create a larger web of lasers, creating an area of denial to best fit defensive needs for any room.",
         "icon": "r6_images/ubi-gadgets/r6s-operator-ability-denari.png",
         "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/5WnjlMwCCC6FhgmqFIcBeW/ff95ec4eca3b5360f07af43c69e230ef/r6s-ops-denari-gameplay.mp4",
         "mp4Poster": "r6_images/ubi/r6s-ops-denari-gameplay-thumb.jpg"
@@ -869,11 +869,11 @@
         }
       ],
       "power": {
-        "name": "Stim Pistol",
-        "text": null,
-        "icon": "r6_images/ubi-gadgets/stim-pistol.png",
-        "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/6xDPUNLR00b0Gylx34vrwA/c58c6a0781dccd422fe965b3ab2830fc/operator-video-small-doc.mp4",
-        "mp4Poster": "r6_images/ubi/operator-video-small-doc.jpg"
+        "name": "E-HEAL MONITOR",
+        "text": "Doc is putting down the Stim Pistol and bringing a new device to the field: the E-Heal Monitor. Operators deployed with Doc will have a patch that is remotely activated by the E-Heal Monitor to provide a heal over time or get a teammate back up if they are downed. Only one can be active at a time. However, players don't have to choose between healing themselves or their allies anymore. While the E-Heal Monitor is active on another Operator, Doc can use the E-Heal Monitor on himself for healing or to get back up if he's downed. Players who bring Doc onto the field will need to monitor the health of their allies to find the best time to activate the E-Heal Monitor, but can do so from a safe and secure position.",
+        "icon": "r6_images/ubi-gadgets/r6s-operator-ability-doc-2.png",
+        "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/6xDPUNLR00b0Gylx34vrwA/739fb2e3b704cd6c4a6c6ea84ed59345/PEGI_R6SY11S4_OperationVitalSignalOperatorGadgTips.mp4",
+        "mp4Poster": "r6_images/ubi/pegi-r6sy11s4-operationvitalsignaloperatorgadgtips.jpg"
       },
       "reveal": null,
       "health": 3,
@@ -975,7 +975,7 @@
       ],
       "power": {
         "name": "Yokai",
-        "text": null,
+        "text": "Equipped with an acoustic hailing device, this signature drone can fire ultrasonic bursts that disorient all targets in a given perimeter. Yokai also transmits a video feed to Echo, who keeps his immediate perimeter secure. Embrace the power of technology and embody a turret Defender who can both hold up the siege and support roamers.",
         "icon": "r6_images/ubi-gadgets/yokai.png",
         "mp4": null,
         "mp4Poster": null
@@ -1022,7 +1022,7 @@
       ],
       "power": {
         "name": "Grzmot Mine",
-        "text": null,
+        "text": "Inspired by the 1939 anti-tank Polish grenades used by the iconic Cichociemny during WWII, the sticky Grzmot mines can be anchored on surfaces, impairing hearing and causing a dizzying effect. These concussion mines are triggered upon proximity, affecting anyone within its radius.",
         "icon": "r6_images/ubi-gadgets/grzmot-mine.png",
         "mp4": null,
         "mp4Poster": null
@@ -1123,7 +1123,7 @@
       ],
       "power": {
         "name": "Adrenal Surge",
-        "text": "Finka&#x27;s Adrenal Surge activates pre-injected nanobots made of zinc in operators, releasing a pharmacological cocktail into their system where the zinc is absorbed as a nutrient. These nanites give her team a short boost in HP, they help allies out of DBNO, and they steady the team’s aim. She’s the only one capable of tailoring the nanites to specific operators.",
+        "text": "Finka's Adrenal Surge activates pre-injected nanobots made of zinc in operators, releasing a pharmacological cocktail into their system where the zinc is absorbed as a nutrient. These nanites give her team a short boost in HP, they help allies out of DBNO, and they steady the team’s aim. She’s the only one capable of tailoring the nanites to specific operators.",
         "icon": "r6_images/ubi-gadgets/adrenal-surge.png",
         "mp4": null,
         "mp4Poster": null
@@ -1220,7 +1220,7 @@
       ],
       "power": {
         "name": "Welcome Mat",
-        "text": null,
+        "text": "The rubber mat and concealed metal jaws are bolted in place. When the pressure plate is engaged, two sets of jaws at ankle and shin height deploy, locking the person in place. Operators who fall onto a Welcome Mat will be able to remove it from their leg by themselves or with the help of a teammate.",
         "icon": "r6_images/ubi-gadgets/welcome-mate.png",
         "mp4": null,
         "mp4Poster": null
@@ -1278,7 +1278,7 @@
       ],
       "power": {
         "name": "Cluster Charge",
-        "text": "Fuze is best played as an aggressive flanker and area denial Operator. His strengths allow him to dispatch defensive capabilities and harass enemies anchored in defensive positions. Fuze&#x27;s APM-6 cluster charge propels a group of explosive cluster grenades through any soft breach surface.",
+        "text": "Fuze is best played as an aggressive flanker and area denial Operator. His strengths allow him to dispatch defensive capabilities and harass enemies anchored in defensive positions. Fuze's APM-6 cluster charge propels a group of explosive cluster grenades through any soft breach surface.",
         "icon": "r6_images/ubi-gadgets/cluster-charge.png",
         "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/7mlmwgoGhY1tBvwn0NoUdB/2f7c8b18e7eea5a8f69f79ca25b0eaac/r6s_fuze_clear_room.mp4",
         "mp4Poster": "r6_images/ubi/r6s-fuze-clear-room.jpg"
@@ -1436,7 +1436,7 @@
       ],
       "power": {
         "name": "Trax Stingers",
-        "text": "Trax Stingers&#x27; design is a portable version that when activated, deploys a hexagonal cluster of spikes, covering uneven ground better than a straight mat. Once deployed they can replicate and spread out over a large area. This feature, unique for an Attacker, enables them to use the Trax as an obstacle to reshape the map and control an area. Effects on the enemy include slowing them down and causing damage when stepped on. Trax Stingers will be destroyed when shot or dealt impact or thermal damage.",
+        "text": "Trax Stingers' design is a portable version that when activated, deploys a hexagonal cluster of spikes, covering uneven ground better than a straight mat. Once deployed they can replicate and spread out over a large area. This feature, unique for an Attacker, enables them to use the Trax as an obstacle to reshape the map and control an area. Effects on the enemy include slowing them down and causing damage when stepped on. Trax Stingers will be destroyed when shot or dealt impact or thermal damage.",
         "icon": "r6_images/ubi-gadgets/trax-stingers.png",
         "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/I21KRxTDcUVU6v8z7SnkT/b3bd59da3e019869b54cad30fe67d3df/operator-video-ability-gridlock.mp4",
         "mp4Poster": "r6_images/ubi/operator-video-ability-gridlock.jpg"
@@ -1490,7 +1490,7 @@
       ],
       "power": {
         "name": "Kawan Hive Launcher",
-        "text": "You&#x27;ve heard the buzz, and the Kawan Hive Launcher is here! Firing off a projectile releases a swarm of bots that track the location of opponents who walk through it. Just don&#x27;t get them in your eyes.",
+        "text": "You've heard the buzz, and the Kawan Hive Launcher is here! Firing off a projectile releases a swarm of bots that track the location of opponents who walk through it. Just don't get them in your eyes.",
         "icon": "r6_images/ubi-gadgets/r6s-operator-ability-grim.png",
         "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/ygOFh2ul9jAjYOw8GMh1b/48ebb1e9eea40c5b0d9c7ecdfb277537/r6s-y7s3-gadget-grim.mp4",
         "mp4Poster": "r6_images/ubi/r6s-y7s3-gadget-grim.jpg"
@@ -1548,7 +1548,7 @@
       ],
       "power": {
         "name": "X-Kairos",
-        "text": null,
+        "text": "The X-KAIROS - a 40 mm caliber launcher - fires explosive pellets that can be detonated simultaneously from a distance. Deliver innovative assaults by creating lines of sights, or new pathways!",
         "icon": "r6_images/ubi-gadgets/x-kairos.png",
         "mp4": null,
         "mp4Poster": null
@@ -1654,7 +1654,7 @@
         "name": "Electronics Detector",
         "text": null,
         "icon": "r6_images/ubi-gadgets/electronics-detector.png",
-        "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/5tVtlDf6EkUi6QmuQsivzV/6810dd2fd334fe55b0a46160622f8af8/operator-video-small-iq.mp4",
+        "mp4": null,
         "mp4Poster": null
       },
       "reveal": {
@@ -1710,7 +1710,7 @@
       ],
       "power": {
         "name": "Eyenox Model III",
-        "text": null,
+        "text": "Eyenox Model III was created to offer a mobile tracking device able to both identify and trail a person’s footprints in real-time. Equipped with advanced computer vision, the Eyenox detects invisible details relating to footfall and weight distribution so that you can identify and stalk your target.",
         "icon": "r6_images/ubi-gadgets/eyenox-model-iii.png",
         "mp4": null,
         "mp4Poster": null
@@ -1733,6 +1733,10 @@
         {
           "name": "416-C Carbine",
           "icon": "r6_images/ubi/416-c-carbine.png"
+        },
+        {
+          "name": "MBZ-19",
+          "icon": "r6_images/ubi/mbz-19-v2.png"
         }
       ],
       "secondaries": [
@@ -1811,7 +1815,7 @@
       ],
       "power": {
         "name": "&quot;Rtila&quot; Electroclaw",
-        "text": "Kaid’s &quot;Rtila&quot; Electroclaw can electrify reinforced walls and hatches, barbed wire, and deployable shields, making it tougher for the enemy to breach the Kasbah and any facility he’s tasked with protecting. He enters the field with two of these throwable gadgets. Once they’ve attached themselves to a surface, they each electrify metallic objects within a 0.75 meter radius.",
+        "text": "Kaid’s \"Rtila\" Electroclaw can electrify reinforced walls and hatches, barbed wire, and deployable shields, making it tougher for the enemy to breach the Kasbah and any facility he’s tasked with protecting. He enters the field with two of these throwable gadgets. Once they’ve attached themselves to a surface, they each electrify metallic objects within a 0.75 meter radius.",
         "icon": "r6_images/ubi-gadgets/rtila-electroclaw.png",
         "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/3x2xgD4LJBv0Axols1G5Rt/422c564586a55d900495264f3f2eca1f/operator-video-ability-kaid.mp4",
         "mp4Poster": "r6_images/ubi/operator-video-ability-kaid.jpg"
@@ -1961,7 +1965,7 @@
       ],
       "power": {
         "name": "GU",
-        "text": null,
+        "text": "Gu mines were inspired by the sharp punji sticks used during the Vietnam War. Rubbed with toxic plants or feces, the stakes served to slow down enemy troops by causing severe infections in their camp. Similarly, Gu mines inject a toxin that injure your opponent and limit their speed.",
         "icon": "r6_images/ubi-gadgets/gu-mines.png",
         "mp4": null,
         "mp4Poster": null
@@ -2225,7 +2229,7 @@
       ],
       "power": {
         "name": "Black mirror",
-        "text": null,
+        "text": "A specialized laminated glass, which when deployed with oxyacetylene can carve out a one-way mirror on any wall. If the air pressure is disrupted, however, the glass is ejected and creates a daring opening for both defenders and attackers.",
         "icon": "r6_images/ubi-gadgets/black-mirror.png",
         "mp4": null,
         "mp4Poster": null
@@ -2534,7 +2538,7 @@
       ],
       "power": {
         "name": "Horus Lance Launcher",
-        "text": "Noor is designed to counter Shield Operators by disrupting Attacker momentum and forcing players to rethink shield-led pushes. With strong area and plant denial capabilities, he gives Defenders new opportunities to control key areas and challenge enemy advances. His unique ability – the Horus Lance Launcher – can fire 5 projectiles that pierce shields and destructible surfaces before erupting into flames. The projectiles work through floors and ceilings and from adjacent rooms. Use the launcher directly against shields, surfaces, or even other devices like Castle&#x27;s Armor Panels and Azami&#x27;s Kiba Barriers.",
+        "text": "Noor is designed to counter Shield Operators by disrupting Attacker momentum and forcing players to rethink shield-led pushes. With strong area and plant denial capabilities, he gives Defenders new opportunities to control key areas and challenge enemy advances. His unique ability – the Horus Lance Launcher – can fire 5 projectiles that pierce shields and destructible surfaces before erupting into flames. The projectiles work through floors and ceilings and from adjacent rooms. Use the launcher directly against shields, surfaces, or even other devices like Castle's Armor Panels and Azami's Kiba Barriers.",
         "icon": "r6_images/ubi-gadgets/r6s-operator-ability-noor.png",
         "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/3nz5x0b5Lr7QWw60wToujg/5ed96cc860b14502df77b548a1e26716/Noor_7_Seconds_Option1__1_.mp4",
         "mp4Poster": "r6_images/ubi/noor-unique-ability-thumbnail-1-.jpg"
@@ -2768,6 +2772,10 @@
         {
           "name": "M249",
           "icon": "r6_images/ubi/m249.png"
+        },
+        {
+          "name": "XK23",
+          "icon": "r6_images/ubi/xk23.png"
         }
       ],
       "secondaries": [
@@ -2880,6 +2888,10 @@
         {
           "name": "POF9",
           "icon": "r6_images/ubi/pof9.png"
+        },
+        {
+          "name": "XK23",
+          "icon": "r6_images/ubi/xk23.png"
         }
       ],
       "secondaries": [
@@ -2904,7 +2916,7 @@
       ],
       "power": {
         "name": "R.O.U. Projector System",
-        "text": "R.O.U. Projector System rolls after it&#x27;s thrown by Sens and drops small projectors to create a screen along its path. Although physical objects can still pass through the screen, it&#x27;s highly flexible—cutting off multiple lines of sight at once.",
+        "text": "R.O.U. Projector System rolls after it's thrown by Sens and drops small projectors to create a screen along its path. Although physical objects can still pass through the screen, it's highly flexible—cutting off multiple lines of sight at once.",
         "icon": "r6_images/ubi-gadgets/r6s-operator-ability-sens.png",
         "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/3CoJVFW7BwPxkkFcB5P3Fe/5f6b34ba03367d6e68fdb4691c6d103b/r6s-y7s2-gadget-sens.mp4",
         "mp4Poster": "r6_images/ubi/r6s-y7s2-gadget-sens.jpg"
@@ -3065,7 +3077,7 @@
       ],
       "power": {
         "name": "BREACHING HAMMER",
-        "text": null,
+        "text": "Sledge is a soft breacher and flanker, he excels at creating new lines of fire and entry points, harassing the defenders. Sledge is capable of breaching non-reinforced surfaces thanks to his tactical breaching hammer: The Caber.",
         "icon": "r6_images/ubi-gadgets/tactical-breaching-hammer.png",
         "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/42IbZVibE8aAimevbRMUQ6/f7dd5be1c2112c6dff65b425bcf0d3bb/r6s_sledge_not_only_for.mp4",
         "mp4Poster": "r6_images/ubi/r6s-sledge-not-only-for.jpg"
@@ -3121,7 +3133,7 @@
         "name": "Remote Gas Grenade",
         "text": null,
         "icon": "r6_images/ubi-gadgets/remote-gas-grenade.png",
-        "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/5dWBrmTjwwipSugmn8zvj1/074ac9ad21c160b5a0b110a95f5fdcc6/operator-video-small-smoke.mp4",
+        "mp4": null,
         "mp4Poster": null
       },
       "reveal": {
@@ -3177,7 +3189,7 @@
       ],
       "power": {
         "name": "SOLITON RADAR MK III",
-        "text": "Find nearby enemy threats with Solid Snake&#x27;s Soliton Radar Mk. III, a handheld device with a minimap that marks any hostiles present. Use the device&#x27;s precision mode to pinpoint threats, but be wary, as this will alert enemies that they&#x27;ve been detected by Solid Snake. The Radar provides a view of immediate surroundings, making it an excellent tool for recon that allows allies to lay groundwork and take map control quickly. While hunting down enemies, Solid Snake can also scavenge gadgets from fallen Operators to adapt to the ever-changing needs of the battle.",
+        "text": "Find nearby enemy threats with Solid Snake's Soliton Radar Mk. III, a handheld device with a minimap that marks any hostiles present. Use the device's precision mode to pinpoint threats, but be wary, as this will alert enemies that they've been detected by Solid Snake. The Radar provides a view of immediate surroundings, making it an excellent tool for recon that allows allies to lay groundwork and take map control quickly. While hunting down enemies, Solid Snake can also scavenge gadgets from fallen Operators to adapt to the ever-changing needs of the battle.",
         "icon": "r6_images/ubi-gadgets/r6s-operator-ability-solidsnake.png",
         "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/5xiVkjMOQN2hYG9fftvR4T/b1bf901f19631a36a590a0d1004f5f53/r6s-solid-snake-gadget.mp4",
         "mp4Poster": "r6_images/ubi/r6s-solid-snake-gadget.jpg"
@@ -3223,7 +3235,7 @@
       ],
       "power": {
         "name": "Spec-IO Electro-Sensor",
-        "text": "The truth comes to light with Solis&#x27; SPEC-IO Electro-Sensor, a new gadget detection device for Defense operatives. With the ability to mark and ping opponents&#x27; electronic devices, there is nowhere to hide.",
+        "text": "The truth comes to light with Solis' SPEC-IO Electro-Sensor, a new gadget detection device for Defense operatives. With the ability to mark and ping opponents' electronic devices, there is nowhere to hide.",
         "icon": "r6_images/ubi-gadgets/r6s-operator-ability-solis.png",
         "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/4uPZqzQtxhCYLFf51YTbnO/270df78e1943f95331db952363bd8539/SOLIS_GAMEPLAY.mp4",
         "mp4Poster": "r6_images/ubi/solis-gameplay.jpg"
@@ -3397,7 +3409,7 @@
       ],
       "power": {
         "name": "E.G.S. Disruptor (Electronic Gear Scanner Disruptor)",
-        "text": "Thatcher’s new gadget, the E.G.S. Disruptor, allows him to detect enemy electronic devices through obstructions and deactivate them with an EMP blast. Thatcher should be on the front line, inspecting defenses to allow other Attackers to move in. Thatcher&#x27;s new device allows for a more precise, disruptive, and modernized gameplay, updating his role while keeping his identity intact.",
+        "text": "Thatcher’s new gadget, the E.G.S. Disruptor, allows him to detect enemy electronic devices through obstructions and deactivate them with an EMP blast. Thatcher should be on the front line, inspecting defenses to allow other Attackers to move in. Thatcher's new device allows for a more precise, disruptive, and modernized gameplay, updating his role while keeping his identity intact.",
         "icon": "r6_images/ubi-gadgets/r6s-operator-ability-thatcher.png",
         "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/7H8wNxJYs5bhhjFafrwiNq/418b87f0ec1f4137053e765d5099df01/R6S-thatcher-unique-ability.mp4",
         "mp4Poster": "r6_images/ubi/r6s-thatcher-unique-ability.jpg"
@@ -3501,7 +3513,7 @@
       ],
       "power": {
         "name": "RAZORBLOOM SHELL",
-        "text": "The Razorbloom Shell sticks to a surface after it&#x27;s thrown by Thorn. Shortly after detecting a nearby opponent, it automatically propels a set of sharp blades in all directions, delivering lethal damage.",
+        "text": "The Razorbloom Shell sticks to a surface after it's thrown by Thorn. Shortly after detecting a nearby opponent, it automatically propels a set of sharp blades in all directions, delivering lethal damage.",
         "icon": "r6_images/ubi-gadgets/r6s-operator-ability-thorn.png",
         "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/2es2rXTTKTEHm1810hp5fG/f468ee4a95045374b65c211fadadbdd5/r6s-y6s4-gadget-thorn.mp4",
         "mp4Poster": "r6_images/ubi/r6s-y6s4-gadget-thorn.jpg"
@@ -3527,6 +3539,10 @@
         {
           "name": "Spear .308",
           "icon": "r6_images/ubi/spear-.308.png"
+        },
+        {
+          "name": "MBZ-19",
+          "icon": "r6_images/ubi/mbz-19-v2.png"
         }
       ],
       "secondaries": [
@@ -3559,7 +3575,7 @@
       ],
       "power": {
         "name": "KÓNA STATION",
-        "text": "When deployed on the ground, the Kóna Station acts as a point of safety for injured and downed Operators. All they have to do is approach the device, and the Kóna Station automatically boosts the Operator&#x27;s HP or offers a revive.",
+        "text": "When deployed on the ground, the Kóna Station acts as a point of safety for injured and downed Operators. All they have to do is approach the device, and the Kóna Station automatically boosts the Operator's HP or offers a revive.",
         "icon": "r6_images/ubi-gadgets/r6s-operator-ability-thunderbird.png",
         "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/6F0f7WolcXU6DCogAT1Oi0/171b86a6523863b4aefc984d3e772176/r6s-operators-ability-thunderbird.mp4",
         "mp4Poster": "r6_images/ubi/r6s-operators-ability-thunderbird.jpg"
@@ -3705,7 +3721,7 @@
       ],
       "power": {
         "name": "Black Eye",
-        "text": null,
+        "text": "Encased in a tinted silicone ball, coated in micro-suction cups, the quick deploy camera maintains a clear view thanks to the internal gyroscope that dictates the angle of the lens. The suction cups allow the camera to adhere to any surface, while the gyroscope mounted lens stabilises the camera angle and focus. The live video feed is available to all operators.",
         "icon": "r6_images/ubi-gadgets/black-eye.png",
         "mp4": null,
         "mp4Poster": null
@@ -3755,7 +3771,7 @@
       ],
       "power": {
         "name": "ERC-7",
-        "text": null,
+        "text": "Chul Kyung’s quiet lethality in the field allows him to rely on his Electronic Rendering Cloak (ERC-7) to remain undetected. The ERC-7 uses Diminished Reality technology to remove perceivable stimuli from its direct environment. Vigil carries a prototype in his backpack, which scans surrounding electronic devices and wipes his image from any cameras in view.",
         "icon": "r6_images/ubi-gadgets/erc-7.png",
         "mp4": null,
         "mp4Poster": null
@@ -3836,6 +3852,10 @@
         {
           "name": "MPX",
           "icon": "r6_images/ubi/mpx.png"
+        },
+        {
+          "name": "MBZ-19",
+          "icon": "r6_images/ubi/mbz-19-v2.png"
         }
       ],
       "secondaries": [
@@ -3864,7 +3884,7 @@
       ],
       "power": {
         "name": "Glance Smart Glasses",
-        "text": null,
+        "text": "The Glance serves a function that was almost non-existent on the Defending team. With it active, Warden can see through smoke and turn around what could be a low-intel situation. Activating his Smart Glasses can also prevent Warden from being blinded by flash effects, or cleanse an existing flash blindness, salvaging an otherwise dangerous few seconds. However, the Glance’s thermal vision only works as long as Warden stays immobile; otherwise, he is affected by smoke the same as everyone else. The Glance is a triggered effect, which must be restored through a cooldown after use.",
         "icon": "r6_images/ubi-gadgets/glance-smart-glasses.png",
         "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/4l4VWMVzRV2BNl6RZiw3np/b4dd3baeddef41ef4ba00978cf6c51c2/operator-video-ability-warden.mp4",
         "mp4Poster": "r6_images/ubi/operator-video-ability-warden.jpg"
@@ -3914,7 +3934,7 @@
       ],
       "power": {
         "name": "Candela",
-        "text": null,
+        "text": "Inspired by the new breed of stun grenades showcased by the S.A.S., this mercury and magnesium based explosive creates a multitude of blinding flashes. The Candela device releases a cluster of flash charges that can either be anchored on surfaces or thrown out as a grenade.",
         "icon": "r6_images/ubi-gadgets/candela.png",
         "mp4": null,
         "mp4Poster": null
@@ -4007,7 +4027,7 @@
       ],
       "power": {
         "name": "KS79 Lifeline",
-        "text": null,
+        "text": "KS79 LIFELINE makes use of electronically triggered projectile technology that can fire both concussion and impact ammunition. The concussion ammunition delivers a 170-decibel shockwave that impairs hearing and causes a dizzying effect.",
         "icon": "r6_images/ubi-gadgets/ks79-lifeline.png",
         "mp4": null,
         "mp4Poster": null

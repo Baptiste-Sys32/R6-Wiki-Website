@@ -35,6 +35,14 @@ function slugify(name) {
     .replace(/ø/gi, 'o').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 }
 
+function decodeEntities(text) {
+  return String(text || '')
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&quot;/gi, '"').replace(/&apos;/gi, "'").replace(/&amp;/gi, '&')
+    .replace(/&lt;/gi, '<').replace(/&gt;/gi, '>').replace(/&nbsp;/gi, ' ');
+}
+
 // Ubisoft display names that differ from our canonical names.
 const NAME_MAP = {
   'LE ROC SHIELD': 'Extendable Shield',
@@ -72,7 +80,10 @@ function parsePage(html, slug) {
     else gadgets.push(...items);
   }
   // --- ability prose + posters ---
-  const abilityText = (String(html).match(/UNIQUE ABILITIES AND PLAYSTYLE<\/h2>\s*<p>([^<]{10,800})<\/p>/i) || [])[1] || null;
+  const abilityRaw = (String(html).match(/UNIQUE ABILITIES AND PLAYSTYLE<\/h2>\s*<p>([\s\S]*?)<\/p>/i) || [])[1] || null;
+  const abilityText = abilityRaw
+    ? decodeEntities(abilityRaw.replace(/<br[^>]*>/gi, ' ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim() || null
+    : null;
   const abilityPoster = (String(html).match(/promo__wrapper__content__btn mp4-modal[^>]*>.*?<img[^>]+src="([^"]+)"/is) || [])[1] || null;
   const mp4 = (String(html).match(/https:\/\/staticctf\.ubisoft\.com\/[^"'\s]+\.mp4/i) || [])[0] || null;
   // --- reveal trailer (biography youtube-modal) ---
@@ -150,6 +161,18 @@ async function main() {
   };
   const canon = (raw) => NAME_MAP[raw] || NAME_MAP[String(raw).toUpperCase()] || raw;
 
+  // Merge-guard (mirrors sync-r6-weapons): Ubisoft removed the biography
+  // youtube-modal from most operator pages (only Year-1-era pages kept it),
+  // so fresh scrapes yield no reveal for many ops. Previously scraped
+  // reveal entries (youtubeId + local poster, still-live trailers) carry
+  // forward instead of shrinking the dataset on a template change.
+  const previousReveals = new Map();
+  try {
+    for (const o of JSON.parse(fs.readFileSync(OUT_PATH, 'utf8')).operators || []) {
+      if (o && o.slug && o.reveal) previousReveals.set(o.slug, o.reveal);
+    }
+  } catch { /* first run */ }
+  const staleRevealCarried = [];
   const out = [];
   let ok = 0;
   // Concurrent page pool: Ubisoft TTFB is slow (~10-20s), 8-way overlap
@@ -221,6 +244,13 @@ async function main() {
       }
       reveal = { youtubeId: p.youtubeId, poster };
     }
+    if (!reveal) {
+      const prevReveal = previousReveals.get(slug);
+      if (prevReveal && (prevReveal.youtubeId || prevReveal.poster)) {
+        reveal = prevReveal;
+        staleRevealCarried.push(slug);
+      }
+    }
     const match = bySlug.get(slug) || null;
     return {
       slug, opId: match ? match.id : null, name: match ? match.name : p.name,
@@ -246,6 +276,7 @@ async function main() {
   fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + '\n');
   const unmatched = out.filter((o) => !o.opId).map((o) => o.slug);
   console.log(`sync-ubi-loadouts: wrote content/ubi-operators.json (${ok}/${slugs.length} ops, unmatched: ${unmatched.join(', ') || 'none'})`);
+  if (staleRevealCarried.length) console.log(`sync-ubi-loadouts: stale carried (${staleRevealCarried.length}) reveals (upstream modal removed): ${staleRevealCarried.join(', ')}`);
 }
 
 main().catch((e) => { console.error(`sync-ubi-loadouts: ${e.message}`); process.exit(1); });

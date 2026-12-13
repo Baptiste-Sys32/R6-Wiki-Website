@@ -47,6 +47,13 @@ const ICON_OVERRIDES = {
   'r6-tachanka': { local: 'review/local-assets/tachanka-badge.webp' },
 };
 
+// Remastered-operator hero portraits pinned by exact File: name. Doc's
+// Y11S4 remaster leads the infobox gallery as "Remastered" art, which the
+// Full Body picker passes over (it still returns the Original portrait).
+const HERO_OVERRIDES = {
+  'r6-doc': 'DOC FULL PORTRAIT HIGH RES.webp',
+};
+
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 async function apiGet(params) {
@@ -295,7 +302,7 @@ function parseOperator(title, wt, seasonCat) {
   const abilityNoFile = abilityRaw.replace(/\[\[File:[^\]]*\]\]/gi, '');
   let gadget = stripMarkup(abilityNoFile.split(/<br[^>]*>/i).find((seg) => stripMarkup(seg)) || '').slice(0, 80);
   if (!gadget) {
-    const tableAbility = wt.match(/\|\s*Ability\s*\n?\s*\[\[File:[^\]]*\]\](?:<br[^>]*>)?\s*\{\{Color\|[^|}]+\|([^}]+)\}\}/);
+    const tableAbility = wt.match(/\|\s*Ability\s*\n?\s*\[\[File:[^\]]*\]\](?:<br[^>]*>)?\s*(?:<center>)?\s*\{\{Color\|[^|}]+\|([^}]+)\}\}/);
     if (tableAbility) gadget = stripMarkup(tableAbility[1]).slice(0, 80);
   }
   if (!gadget) {
@@ -580,7 +587,7 @@ async function main() {
     const iconOverride = ICON_OVERRIDES[op.id];
     const iconFile = iconOverride?.local ? null : pickIcon(files, baseName);
     if (!iconFile && !iconOverride?.local) console.warn(`sync-r6: no anchored icon for ${baseName}`);
-    const heroFile = pickHero(files, baseName);
+    const heroFile = HERO_OVERRIDES[op.id] || pickHero(files, baseName);
     if (!heroFile) console.warn(`sync-r6: no hero for ${baseName}`);
     if (iconOverride?.local) {
       manifest[`r6_images/operators/icons/${op.id}.png`] = { local: iconOverride.local };
@@ -589,6 +596,12 @@ async function main() {
       op.icon = local(`r6_images/operators/icons/${op.id}.png`, iconFile, 256);
     }
     op.hero = local(`r6_images/operators/heroes/${op.id}.png`, heroFile, 400);
+    if (!op.hero && manifest[`r6_images/operators/heroes/${op.id}.png`]) {
+      // Vendored hero backfill (Ubisoft renders for ops the Fandom picker
+      // cannot find): the manifest entry + downloaded file survive
+      // resyncs, so keep the path instead of nulling the hero.
+      op.hero = `r6_images/operators/heroes/${op.id}.png`;
+    }
     let gadgetFile = op.gadgetFile;
     if (!gadgetFile && op.gadget) {
       const token = op.gadget.toLowerCase().replace(/\sx\s*\d+$/, '').replace(/[^a-z0-9]+/g, '');

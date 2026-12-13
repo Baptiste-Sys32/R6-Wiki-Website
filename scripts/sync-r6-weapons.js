@@ -124,7 +124,9 @@ function strip(text) {
 }
 
 function siegeSection(wt) {
-  const m = String(wt).match(/\n==Siege==\n([\s\S]*?)(?=\n==[^=])/);
+  // Capture to EOF when no level-2 section follows (e.g. MBZ-19 hosted in
+  // the PP-19 Bizon page's final ==Siege== section).
+  const m = String(wt).match(/\n==Siege==\n([\s\S]*?)(?=\n==[^=]|$)/);
   return m ? m[1] : '';
 }
 

@@ -141,6 +141,19 @@ async function main() {
       speed: prev.speed !== undefined ? prev.speed : 2,
       difficulty: prev.difficulty !== undefined ? prev.difficulty : 1,
     };
+    // The lore sync scrapes personas from (missing) Fandom pages and
+    // empties quotes/biography; the operator entry (created from the same
+    // Recruit scrape) still carries both - backfill instead of losing them.
+    const personaOp = opsDoc.operators.find((o) => o.id === id);
+    if (personaOp) {
+      if (!loreDoc.entries[id].quotes.length && personaOp.quote) {
+        loreDoc.entries[id].quotes = [personaOp.quote];
+      }
+      if (!loreDoc.entries[id].biography && personaOp.ability && !personaOp.ability.startsWith('Remaster of the Recruit (')) {
+        const bio = personaOp.ability.split(' Loadout is fully versatile')[0].trim();
+        if (bio.length > 40) loreDoc.entries[id].biography = bio;
+      }
+    }
     if (!loreDoc.entries[id].biography) delete loreDoc.entries[id].biography;
     const displayName = u.name[0].toUpperCase() + u.name.slice(1);
     const nb = seasonsDoc.seasons.find((s) => s.name === 'Operation New Blood');

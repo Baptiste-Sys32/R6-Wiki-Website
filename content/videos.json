@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-09-28T22:12:01.090Z",
+  "generatedAt": "2026-12-13T16:47:46.528Z",
   "metadata": {
     "sources": {
       "ubisoft": "operator pages (video IDs only)",
       "fandom": "EmbedVideo tags (CC-BY-SA)"
     },
-    "operators": 64
+    "operators": 66
   },
   "entries": {
     "r6-ace": [
@@ -184,11 +184,6 @@
       {
         "youtubeId": "E8l2Yx2Nbuc",
         "label": "Operator guide",
-        "source": "ubisoft"
-      },
-      {
-        "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/5tVtlDf6EkUi6QmuQsivzV/6810dd2fd334fe55b0a46160622f8af8/operator-video-small-iq.mp4",
-        "label": "Ability preview",
         "source": "ubisoft"
       }
     ],
@@ -420,6 +415,11 @@
         "youtubeId": "4Ng1Zg8WlMc",
         "label": "Operator guide",
         "source": "ubisoft"
+      },
+      {
+        "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/LwaRTVr2o2ThWcdbuCrHd/31b4db1f9d32699df23ed31d55b27dce/r6s_castle_ineffective_against_explosives.mp4",
+        "label": "Ability preview",
+        "source": "ubisoft"
       }
     ],
     "r6-clash": [
@@ -448,7 +448,7 @@
     ],
     "r6-doc": [
       {
-        "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/6xDPUNLR00b0Gylx34vrwA/c58c6a0781dccd422fe965b3ab2830fc/operator-video-small-doc.mp4",
+        "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/6xDPUNLR00b0Gylx34vrwA/739fb2e3b704cd6c4a6c6ea84ed59345/PEGI_R6SY11S4_OperationVitalSignalOperatorGadgTips.mp4",
         "label": "Ability preview",
         "source": "ubisoft"
       }
@@ -633,11 +633,6 @@
         "youtubeId": "3B1wIBrjmPM",
         "label": "Operator guide",
         "source": "ubisoft"
-      },
-      {
-        "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/5dWBrmTjwwipSugmn8zvj1/074ac9ad21c160b5a0b110a95f5fdcc6/operator-video-small-smoke.mp4",
-        "label": "Ability preview",
-        "source": "ubisoft"
       }
     ],
     "r6-solis": [
@@ -722,6 +717,20 @@
       },
       {
         "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/4l4VWMVzRV2BNl6RZiw3np/b4dd3baeddef41ef4ba00978cf6c51c2/operator-video-ability-warden.mp4",
+        "label": "Ability preview",
+        "source": "ubisoft"
+      }
+    ],
+    "r6-sentry": [
+      {
+        "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/3qdrnNw6nknMPKkTdtLaVc/c00707b2bc311ec3c025381aa16a56d0/R6S_NewBlood_OperatorGameplay_YT_sentry.mp4",
+        "label": "Ability preview",
+        "source": "ubisoft"
+      }
+    ],
+    "r6-striker": [
+      {
+        "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/1qHhDdej2rqKoazlTyHJvn/f1d0be50b768d01627d1df6195b5ebbf/R6S_NewBlood_OperatorGameplay_YT__striker.mp4",
         "label": "Ability preview",
         "source": "ubisoft"
       }

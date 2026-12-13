@@ -195,6 +195,31 @@ Upstream gaps (wiki has nothing to scrape — fallbacks cover, do not fake):
   warn-only failures). Season sheets show matched Patches sections
   (name-token + `<year>.<season>` version rule); roster cross-check clean
   (diffs are Recruit variants + Warden naming).
+- **Y11S4 Operation Vital Signal resync (2026-12-13)**: Doc remaster
+  (MPD-0 Stim Pistol to E-Heal Monitor: Fandom loadout cell + Ubisoft
+  power text/icon/mp4/poster, remastered hero portrait pinned, DocIconN
+  revision refreshed); new MBZ-19 SMG (33 dmg, 750 RPM, 64+1, 3.4s) for
+  Jager/Warden/Thunderbird from the PP-19 Bizon page Siege section (both
+  Fandom render and Ubisoft PNG); ACS12 69 to 45 dmg, 30 to 20 mag with
+  6 magazines; TCSG12 75 to 50 dmg. Thunderbird Kona changes (4 stations,
+  10s cooldown, cleanse) have no data home yet - upstream prose still
+  describes the old device, so only the MBZ-19 loadout addition lands.
+  Season Y11S4 placeholder replaced by Operation Vital Signal (Rework:
+  Doc; Bank/Yacht/Favela/Tower); rework-only season articles now render
+  their Operators section. Parser fixes from this pass: sync-r6-data
+  ability-cell center-tag tolerance + HERO_OVERRIDES + manifest-preserved
+  hero backfill (11 Ubisoft heroes no longer null on resync); weapons
+  siegeSection EOF capture (Bizon-hosted MBZ-19); ubi-loadouts
+  ability-text line-break tolerance; liquipedia table2 markup; stale-guard
+  stale-carries for reveal trailers and YouTube guides (Ubisoft removed
+  the biography youtube-modal from all but Year-1-era pages - 40 reveals
+  and 40 guides carried with still-live IDs and local posters). Fandom
+  Doc device prose still describes the Stim Pistol upstream; the view
+  prefers Ubisoft text when the named device matches neither the current
+  gadget nor the Ubi power (Doc-only flip, verified roster-wide).
+  Liquipedia Portal:Patches itself still ends at 11.1.3 (May 2026) - no
+  11.2/11.3/11.4 rows upstream yet. Half-Reinforcements (Testing Grounds)
+  not added.
 
 Stale-meta hygiene (all resolved — section kept for history):
 

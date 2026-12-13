@@ -102,6 +102,14 @@ async function main() {
   }
   const entries = {};
   let withVideo = 0;
+  // Merge-guard (mirrors sync-r6-weapons): Ubisoft removed the biography
+  // youtube-modal from most operator pages, so a fresh scrape yields no
+  // guide trailer for many ops. Previously scraped YouTube IDs (still-live
+  // trailers) carry forward instead of shrinking the dataset on an
+  // upstream template change.
+  let previousVideos = {};
+  try { previousVideos = JSON.parse(fs.readFileSync(VIDEOS_PATH, 'utf8')).entries || {}; } catch { /* first run */ }
+  const staleCarried = [];
   for (const op of operators) {
     const slug = slugify(op.name);
     let vids = [];
@@ -125,6 +133,13 @@ async function main() {
         await sleep(SLEEP_MS);
       }
     }
+    if (!vids.some((v) => v.youtubeId)) {
+      const prevYt = (previousVideos[op.id] || []).filter((v) => v.youtubeId);
+      if (prevYt.length) {
+        vids = [...prevYt.map((v) => ({ youtubeId: v.youtubeId, label: v.label, source: v.source })), ...vids];
+        staleCarried.push(op.name);
+      }
+    }
     if (vids.length) {
       entries[op.id] = vids.slice(0, 3);
       withVideo += 1;
@@ -137,6 +152,7 @@ async function main() {
     entries,
   }, null, 2) + '\n');
   console.log(`sync-videos: wrote content/videos.json (${withVideo}/${operators.length} operators with video)`);
+  if (staleCarried.length) console.log(`sync-videos: stale carried (${staleCarried.length}) youtube guides (upstream modal removed): ${staleCarried.join(', ')}`);
 }
 
 main().catch((error) => { console.error(`sync-videos: ${error.message}`); process.exit(1); });

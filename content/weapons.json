@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-09-29T16:52:37.581Z",
+  "generatedAt": "2026-12-13T16:40:05.587Z",
   "metadata": {
     "sources": {
       "wiki": "https://rainbowsix.fandom.com/api.php (CC-BY-SA)"
     },
-    "count": 110
+    "count": 111
   },
   "weapons": [
     {
@@ -3237,22 +3237,7 @@
             null
           ]
         },
-        "suppressed": {
-          "close": {
-            "dmg": 39,
-            "range": [
-              0,
-              12
-            ]
-          },
-          "far": {
-            "dmg": 21,
-            "range": [
-              22,
-              null
-            ]
-          }
-        }
+        "suppressed": null
       },
       "ttk": {
         "armor1": "267ms (0-17m) / 400ms (18+m)",
@@ -5869,11 +5854,11 @@
       "name": "ACS12",
       "type": "Shotgun",
       "fire": "Automatic",
-      "damage": 69,
+      "damage": 45,
       "damageModel": {
         "mode": "class",
         "class": "SS",
-        "base": 69,
+        "base": 45,
         "extended": false
       },
       "ttk": {
@@ -5883,21 +5868,21 @@
       },
       "ttkComputed": {
         "shots": {
-          "armor1": 2,
-          "armor2": 2,
-          "armor3": 2
+          "armor1": 3,
+          "armor2": 3,
+          "armor3": 3
         },
         "basis": "close-range base damage, full-auto ROF",
-        "armor1Ms": 200,
-        "armor2Ms": 200,
-        "armor3Ms": 200
+        "armor1Ms": 400,
+        "armor2Ms": 400,
+        "armor3Ms": 400
       },
       "rof": 300,
       "adsMs": 400,
       "adsClass": "AR",
       "mobility": 50,
-      "magazine": "30+1",
-      "maxammo": "31+60 (PVP) / 31+150 (Training Grounds)",
+      "magazine": "20+1",
+      "maxammo": "21+120",
       "reload": "2.7s (Empty) / 2.0s (Tactical)",
       "users": [
         "Maestro",
@@ -7133,11 +7118,11 @@
       "name": "TCSG12",
       "type": "Shotgun",
       "fire": "Semi-automatic",
-      "damage": 75,
+      "damage": 50,
       "damageModel": {
         "mode": "class",
         "class": "SS",
-        "base": 75,
+        "base": 50,
         "extended": false
       },
       "ttk": {
@@ -7148,13 +7133,13 @@
       "ttkComputed": {
         "shots": {
           "armor1": 2,
-          "armor2": 2,
-          "armor3": 2
+          "armor2": 3,
+          "armor3": 3
         },
         "basis": "close-range base damage, full-auto ROF",
         "armor1Ms": 133,
-        "armor2Ms": 133,
-        "armor3Ms": 133
+        "armor2Ms": 267,
+        "armor3Ms": 267
       },
       "rof": 450,
       "adsMs": 400,
@@ -7276,6 +7261,73 @@
         "Horizontal Grip",
         "Vertical Grip",
         "Angled Grip",
+        "Laser"
+      ]
+    },
+    {
+      "name": "MBZ-19",
+      "type": "Submachine Gun",
+      "fire": "Automatic",
+      "damage": 33,
+      "damageModel": {
+        "mode": "class",
+        "class": "SMG",
+        "base": 33,
+        "extended": true
+      },
+      "ttk": {
+        "armor1": null,
+        "armor2": null,
+        "armor3": null
+      },
+      "ttkComputed": {
+        "shots": {
+          "armor1": 4,
+          "armor2": 4,
+          "armor3": 4
+        },
+        "basis": "close-range base damage, full-auto ROF",
+        "armor1Ms": 240,
+        "armor2Ms": 240,
+        "armor3Ms": 240
+      },
+      "rof": 750,
+      "adsMs": null,
+      "adsClass": null,
+      "mobility": null,
+      "magazine": "64+1",
+      "maxammo": "",
+      "reload": "3.4s",
+      "users": [
+        "Jäger",
+        "Warden",
+        "Thunderbird"
+      ],
+      "attachments": {
+        "sight_1x": true,
+        "muzzle_brake": true,
+        "compensator": true,
+        "flash_hider": true,
+        "suppressor": true,
+        "extended_barrel": true,
+        "laser": true
+      },
+      "pros": [],
+      "cons": [],
+      "page": "PP-19 Bizon",
+      "aliases": [
+        "MBZ-19"
+      ],
+      "art": "r6_images/weapons/w-mbz19.png",
+      "attachmentsList": [
+        "Red Dot Sight",
+        "Holographic Sight",
+        "Reflex Sight",
+        "Muzzle Brake",
+        "Compensator",
+        "Flash Hider",
+        "Suppressor",
+        "Extended Barrel",
         "Laser"
       ]
     },
