@@ -582,7 +582,7 @@
       const attachByName = new Map(ATTACHMENTS.map((a) => [a.name, a]));
       const gunFits = (op.weapons || []).filter((w) => w.slot !== 'gadget').map((w) => {
         const canon = weaponsByName.get(w.name) || resolveWeapon(w.name);
-        const items = ((canon && canon.attachmentsList) || []).map((n) => attachByName.get(n)).filter(Boolean);
+        const items = ((canon && canon.attachmentsList) || []).filter((n) => !(w.without || []).includes(n)).map((n) => attachByName.get(n)).filter(Boolean);
         return { weapon: w, canon, items };
       });
       // Attachments render right after Gadget/Loadout, before the lore sections.
@@ -695,12 +695,7 @@
               {gUrl ? <span className={`sq-img shrink-0${gUbi ? ' r6-ubi-art' : ''}`} style={{ width: '112px', height: '112px' }}><AssetFrame type="Gadget" size="fill" imageUrl={gUrl} /></span> : null}
               <p><strong>{powerName}.</strong> {powerText}</p>
             </div>
-            {op.gadgetNotes ? (
-              <div className="mt-3">
-                <ul>{op.gadgetNotes.items.map((item) => <li key={item}>{item}</li>)}</ul>
-                <p className="text-xs mt-1" style={{ color: 'var(--muted)' }}>Latest values: <a className="cx-alink" href={op.gadgetNotes.url} target="_blank" rel="noreferrer">Ubisoft {op.gadgetNotes.version} notes</a></p>
-              </div>
-            ) : null}
+            <UbiNotes notes={op.ubiNotes} />
           </CxSection>
         );
       })();
@@ -1013,6 +1008,15 @@
         </div>
       );
     };
+    // Recent changes from Ubisoft's patch notes (ubiNotes in the data).
+    const UbiNotes = ({ notes }) => (notes && notes.length ? (
+      <div className="mt-3">
+        <ul style={{ listStyle: 'disc', paddingLeft: '1.25rem' }}>{notes.flatMap((n) => n.items).map((item) => <li key={item}>{item}</li>)}</ul>
+        <p className="text-xs mt-1" style={{ color: 'var(--muted)' }}>From Ubisoft's notes: {notes.map((n, i) => (
+          <React.Fragment key={n.version}>{i ? ', ' : ''}<a className="cx-alink" href={n.url} target="_blank" rel="noreferrer">{n.version}</a></React.Fragment>
+        ))}</p>
+      </div>
+    ) : null);
     const GadgetArticle = ({ id, setView }) => {
       const gadget = gadgetsById.get(id);
       if (!gadget) return <div className="cx-article"><h1 className="cx-title">Not found</h1><p style={{ color: 'var(--muted)' }}>Unknown gadget.</p></div>;
@@ -1023,7 +1027,7 @@
           crumbs={[{ label: 'Main page', onClick: () => setView('home') }, { label: 'Gadgets', onClick: () => setView('gadgets') }, { label: gadget.name }]}
           title={gadget.name}
           lead={<p>{(gadget.text || '').split('\n\n')[0]}</p>}
-          toc={[{ id: 'details', label: 'Details' }, ...(users.length ? [{ id: 'users', label: 'Used by' }] : [])]}
+          toc={[{ id: 'details', label: 'Details' }, ...(gadget.ubiNotes ? [{ id: 'changes', label: 'Recent changes' }] : []), ...(users.length ? [{ id: 'users', label: 'Used by' }] : [])]}
           categories={[{ label: 'Gadgets', onClick: () => setView('gadgets') }]}
           infobox={{
             title: gadget.name, sub: 'Gadget',
@@ -1037,6 +1041,7 @@
           <CxSection id="details" title="Details">
             {(gadget.text || '').split('\n\n').slice(1).map((para, i) => <p key={i}>{para}</p>)}
           </CxSection>
+          {gadget.ubiNotes ? <CxSection id="changes" title="Recent changes"><UbiNotes notes={gadget.ubiNotes} /></CxSection> : null}
           {users.length ? (
             <CxSection id="users" title="Used by">
               <div className="flex flex-wrap gap-2">
@@ -1078,6 +1083,7 @@
         || !!(ttkc && ttkc.armor1Ms !== null && ttkc.armor1Ms !== undefined)
         || !!(weapon.ttk && (weapon.ttk.armor1 || weapon.ttk.armor2 || weapon.ttk.armor3));
       const toc = hasStats ? [{ id: 'stats', label: 'Damage dropoff' }] : [];
+      if (weapon.ubiNotes) toc.push({ id: 'changes', label: 'Recent changes' });
       if (fitAttach.length) toc.push({ id: 'attachments', label: 'Attachments' });
       if (users.length) toc.push({ id: 'users', label: 'Used by' });
       return (
@@ -1127,6 +1133,7 @@
             ) : null}
           </CxSection>
           ) : null}
+          {weapon.ubiNotes ? <CxSection id="changes" title="Recent changes"><UbiNotes notes={weapon.ubiNotes} /></CxSection> : null}
           {fitAttach.length ? (
             <CxSection id="attachments" title="Attachments">
               <table className="cx-wikitable"><thead><tr><th></th><th>Attachment</th><th>Type</th></tr></thead>

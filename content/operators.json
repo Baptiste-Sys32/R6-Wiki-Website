@@ -50,6 +50,15 @@
           "name": "P9",
           "image": "r6_images/weapons/r6-ace-5.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4siIATxV2PVpuSsBbTPB1t/y11s33-patch-notes",
+          "items": [
+            "Second charge deployment time: 1.1 seconds (was 1)."
+          ]
+        }
       ]
     },
     {
@@ -152,6 +161,15 @@
           "slot": "secondary",
           "name": "M45 MEUSOC",
           "image": "r6_images/weapons/r6-ash-5.png"
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2.1",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/7tAny5W9p4yrHmIiH51noI/y11s21-patch-notes",
+          "items": [
+            "Breaching Round explosive damage range: 2.2 m (was 2 m)."
+          ]
         }
       ]
     },
@@ -280,6 +298,15 @@
           "name": "Super Shorty",
           "image": "r6_images/weapons/r6-brava-6.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4siIATxV2PVpuSsBbTPB1t/y11s33-patch-notes",
+          "items": [
+            "Kludge Drone cooldown after a missed shot: 0.9 seconds (was 1)."
+          ]
+        }
       ]
     },
     {
@@ -323,6 +350,15 @@
           "slot": "secondary",
           "name": "Mk1 9mm",
           "image": "r6_images/weapons/r6-buck-5.png"
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.1",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3WMly2DNZqv1GpUK9GNGm5/y11s31-patch-notes",
+          "items": [
+            "Skeleton Key total ammo: 36 (was 31)."
+          ]
         }
       ]
     },
@@ -383,6 +419,16 @@
           "name": "PRB92",
           "image": "r6_images/weapons/r6-capit-o-7.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/5K9s4APinlQlVsMNoMwR1Z/y11s32-patch-notes",
+          "items": [
+            "Delay between fire expansions: 0.9 seconds (was 1).",
+            "Fire damage: 14 HP (was 12)."
+          ]
+        }
       ]
     },
     {
@@ -426,6 +472,15 @@
           "slot": "secondary",
           "name": ".44 Vendetta",
           "image": "r6_images/weapons/r6-deimos-5.png"
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2MNhboDBmsQKkWb5p8zqsg/y11s2-designers-notes",
+          "items": [
+            "Wait before tracking an identified enemy: 4 seconds (was 5)."
+          ]
         }
       ]
     },
@@ -486,6 +541,40 @@
           "name": "SMG-12",
           "image": "r6_images/weapons/r6-dokkaebi-8.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/5K9s4APinlQlVsMNoMwR1Z/y11s32-patch-notes",
+          "items": [
+            "Fire damage: 14 HP (was 12)."
+          ]
+        },
+        {
+          "version": "Y11S3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/PONCuRt8LaCr3O31NkBQb/y11s3-designers-notes",
+          "items": [
+            "The Jegeo Payload needs a constant connection to the target; breaking it cancels the upload.",
+            "The tablet stays active during the upload."
+          ]
+        },
+        {
+          "version": "Y11S2.2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3IoMKS8f3AHlOwBQXfiytt/y11s22-midseason-patch-notes",
+          "items": [
+            "Cooldown: 14 seconds per target (was 7 seconds for all targets)."
+          ]
+        },
+        {
+          "version": "Y11S2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2MNhboDBmsQKkWb5p8zqsg/y11s2-designers-notes",
+          "items": [
+            "Starts with 1 charge, holds up to 5, and gains one every 25 seconds.",
+            "Needs an identified Operator as its target and lasts 7 seconds.",
+            "A phone that is not reset in time explodes for 40 HP and leaves fire for 5 seconds.",
+            "Hacks cameras at any range, for 20 seconds."
+          ]
+        }
       ]
     },
     {
@@ -545,6 +634,15 @@
           "name": "PMM",
           "image": "r6_images/weapons/r6-finka-7.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2.1",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/7tAny5W9p4yrHmIiH51noI/y11s21-patch-notes",
+          "items": [
+            "Adrenal Surge cooldown: 18 seconds (was 20)."
+          ]
+        }
       ]
     },
     {
@@ -595,15 +693,24 @@
           "image": "r6_images/weapons/r6-flores-6.png"
         }
       ],
-      "gadgetNotes": {
-        "version": "Y11S4.1",
-        "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/1nbdKLg2LMwkBmEtiWcQMr/y11s41-patch-notes",
-        "items": [
-          "Reaches maximum speed in 2.2 seconds (was 11).",
-          "Maximum environment destruction range: 4 m (was 3 m).",
-          "Maximum damage range: 2 m (was 1.5 m)."
-        ]
-      }
+      "ubiNotes": [
+        {
+          "version": "Y11S4.1",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/1nbdKLg2LMwkBmEtiWcQMr/y11s41-patch-notes",
+          "items": [
+            "Reaches maximum speed in 2.2 seconds (was 11).",
+            "Maximum environment destruction range: 4 m (was 3 m).",
+            "Maximum damage range: 2 m (was 1.5 m)."
+          ]
+        },
+        {
+          "version": "Y11S3.3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4siIATxV2PVpuSsBbTPB1t/y11s33-patch-notes",
+          "items": [
+            "Self-destruction time: 11 seconds (was 10)."
+          ]
+        }
+      ]
     },
     {
       "id": "r6-fuze",
@@ -661,6 +768,15 @@
           "slot": "secondary",
           "name": "GSh-18",
           "image": "r6_images/weapons/r6-fuze-8.png"
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2.3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2EIn06EmkAIG7su2fpITue/y11s23-patch-notes",
+          "items": [
+            "Breaching time on reinforced surfaces and Armor Panels: 1.75 seconds (was 2)."
+          ]
         }
       ]
     },
@@ -769,6 +885,18 @@
           "slot": "secondary",
           "name": "SDP 9mm",
           "image": "r6_images/weapons/r6-gridlock-6.png"
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2MNhboDBmsQKkWb5p8zqsg/y11s2-designers-notes",
+          "items": [
+            "Carries 3 Trax Stingers (was 4).",
+            "Stepping on a Trax causes limping for 10 seconds.",
+            "Spike health: 35 HP (was 1).",
+            "Canister throw time: 0.40 seconds (was 0.45). First Trax deploy delay: 0.40 seconds (was 0.45). Deploy time: 0.45 seconds (was 0.5)."
+          ]
         }
       ]
     },
@@ -883,6 +1011,15 @@
           "name": "P229",
           "image": "r6_images/weapons/r6-hibana-6.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2.3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2EIn06EmkAIG7su2fpITue/y11s23-patch-notes",
+          "items": [
+            "X-Kairos detonation timer: 3.8 seconds (was 4)."
+          ]
+        }
       ]
     },
     {
@@ -986,6 +1123,15 @@
           "name": "P12",
           "image": "r6_images/weapons/r6-iq-7.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2.1",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/7tAny5W9p4yrHmIiH51noI/y11s21-patch-notes",
+          "items": [
+            "Electronics Detector range: 22 m (was 20 m)."
+          ]
+        }
       ]
     },
     {
@@ -1045,6 +1191,15 @@
           "name": "ITA12S",
           "image": "r6_images/weapons/r6-jackal-6.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4siIATxV2PVpuSsBbTPB1t/y11s33-patch-notes",
+          "items": [
+            "Eyenox range: 15 m (was 12 m)."
+          ]
+        }
       ]
     },
     {
@@ -1055,7 +1210,7 @@
       "season": "Operation Shifting Tides",
       "role": "",
       "gadget": "LV Explosive Lance",
-      "ability": "A Medium Health Operator, Kali is equipped with the CSRX 300 rifle, a powerful bolt-action sniper rifle which can pierce through multiple breakable walls, and destroy wooden barricades within a single shot. It can down an enemy with one shot to the chest or can kill them instantly with a headshot. The CSRX 300 comes equipped with interchangable sights that are labled 5x and 12x in-game.",
+      "ability": "A Medium Health Operator, Kali is equipped with the CSRX 300 rifle, a powerful bolt-action sniper rifle which can pierce through multiple breakable walls, and destroy wooden barricades within a single shot. It can down an enemy with one shot to the chest or can kill them instantly with a headshot. The CSRX 300 comes equipped with interchangable sights that are labeled 3.5x and 8x in-game.",
       "realname": "Jaimini Kalimohan Shah",
       "quote": "Acceptance of mediocrity is the first step toward failure.",
       "armor": 2,
@@ -1098,6 +1253,15 @@
           "slot": "secondary",
           "name": "P226 Mk 25",
           "image": "r6_images/weapons/r6-kali-6.png"
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/PONCuRt8LaCr3O31NkBQb/y11s3-designers-notes",
+          "items": [
+            "Switching to or from the V-Lance no longer cancels aiming down sights."
+          ]
         }
       ]
     },
@@ -1158,6 +1322,15 @@
           "name": "P9",
           "image": "r6_images/weapons/r6-lion-7.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/PONCuRt8LaCr3O31NkBQb/y11s3-designers-notes",
+          "items": [
+            "Scan warning: 1.4 seconds (was 1.5)."
+          ]
+        }
       ]
     },
     {
@@ -1168,7 +1341,7 @@
       "season": "Operation Grim Sky",
       "role": "",
       "gadget": "Breaching Torch",
-      "ability": "A light health Operator, Maverick comes equipped with his Exothermic-S \"Suri\" Torch. It can make holes in any breachable surface, including Reinforced Walls, creating new lines of sight quietly.",
+      "ability": "A Light health Operator, Maverick comes equipped with his Exothermic-S \"Suri\" Torch. It can make holes in any breachable surface, including Reinforced Walls, creating new lines of sight quietly.",
       "realname": "Erik Thorn",
       "quote": "I was trapped, for a long time. Lived and seen things, you couldn't imagine. Now I see things... in a different light.",
       "armor": 1,
@@ -1216,6 +1389,15 @@
           "slot": "secondary",
           "name": "Reaper MK2",
           "image": null
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2.3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2EIn06EmkAIG7su2fpITue/y11s23-patch-notes",
+          "items": [
+            "Breaching Torch canister: 160 (was 144), 320 in total (was 288)."
+          ]
         }
       ]
     },
@@ -1314,6 +1496,16 @@
           "slot": "secondary",
           "name": ".44 Mag Semi-Auto",
           "image": "r6_images/weapons/r6-nomad-5.png"
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2MNhboDBmsQKkWb5p8zqsg/y11s2-designers-notes",
+          "items": [
+            "Airjab detection range: 3.25 m (was 3 m).",
+            "Her AK-74M can equip horizontal, vertical and angled grips."
+          ]
         }
       ]
     },
@@ -1424,13 +1616,22 @@
           "image": "r6_images/weapons/r6-osa-6.png"
         }
       ],
-      "gadgetNotes": {
-        "version": "Y11S4.1",
-        "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/1nbdKLg2LMwkBmEtiWcQMr/y11s41-patch-notes",
-        "items": [
-          "Carries 3 Talon-8 Shields (was 2)."
-        ]
-      }
+      "ubiNotes": [
+        {
+          "version": "Y11S4.1",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/1nbdKLg2LMwkBmEtiWcQMr/y11s41-patch-notes",
+          "items": [
+            "Carries 3 Talon-8 Shields (was 2)."
+          ]
+        },
+        {
+          "version": "Y11S3.2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/5K9s4APinlQlVsMNoMwR1Z/y11s32-patch-notes",
+          "items": [
+            "Fewer deployment restrictions on the Talon-8 Shield."
+          ]
+        }
+      ]
     },
     {
       "id": "r6-ram",
@@ -1473,6 +1674,15 @@
           "slot": "secondary",
           "name": "Mk1 9mm",
           "image": "r6_images/weapons/r6-ram-5.png"
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/5K9s4APinlQlVsMNoMwR1Z/y11s32-patch-notes",
+          "items": [
+            "BU-GIs get entangled in Barbed Wire: they stop and self-destruct."
+          ]
         }
       ]
     },
@@ -1528,6 +1738,15 @@
           "name": "GSh-18",
           "image": "r6_images/weapons/r6-rauora-7.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2.2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3IoMKS8f3AHlOwBQXfiytt/y11s22-midseason-patch-notes",
+          "items": [
+            "D.O.M. Panel cooldown between shots: 1 second (was 3)."
+          ]
+        }
       ]
     },
     {
@@ -1582,6 +1801,15 @@
           "name": "SDP 9mm",
           "image": "r6_images/weapons/r6-sens-7.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2.1",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/7tAny5W9p4yrHmIiH51noI/y11s21-patch-notes",
+          "items": [
+            "R.O.U. Projector battery: 15 seconds (was 13)."
+          ]
+        }
       ]
     },
     {
@@ -1635,6 +1863,15 @@
           "slot": "secondary",
           "name": "Reaper MK2",
           "image": null
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.1",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3WMly2DNZqv1GpUK9GNGm5/y11s31-patch-notes",
+          "items": [
+            "Hammer swing: 0.8 seconds (was 1)."
+          ]
         }
       ]
     },
@@ -1696,6 +1933,15 @@
           "name": "Tacit .45",
           "image": "r6_images/weapons/r6-solid-snake-8.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/5K9s4APinlQlVsMNoMwR1Z/y11s32-patch-notes",
+          "items": [
+            "Precision mode charges: 3 (was 4)."
+          ]
+        }
       ]
     },
     {
@@ -1706,7 +1952,7 @@
       "season": "Launch",
       "role": "",
       "gadget": "EMP Grenade x 3",
-      "ability": "A heavy Health Operator, Thatcher is equipped with the E.G.S. Disruptor. This device can disable all electronics that are in its line of sight.",
+      "ability": "A Heavy Health Operator, Thatcher is equipped with the E.G.S. Disruptor. This device can disable all electronics that are in its line of sight.",
       "realname": "Mike Baker",
       "quote": "GPS satellites? Unmanned drones? Fookin' laser sights? The more crutches you have, the more it hurts when they're kicked out from under ya. If there's one thing I know for sure, it's that a six inch b",
       "armor": 3,
@@ -1749,6 +1995,15 @@
           "slot": "secondary",
           "name": "P226 Mk 25",
           "image": "r6_images/weapons/r6-thatcher-6.png"
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2.1",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/7tAny5W9p4yrHmIiH51noI/y11s21-patch-notes",
+          "items": [
+            "E.G.S. Disruptor radius: 1.85 m (was 1.75 m)."
+          ]
         }
       ]
     },
@@ -1804,6 +2059,15 @@
           "name": "ITA12S",
           "image": "r6_images/weapons/r6-thermite-7.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.1",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3WMly2DNZqv1GpUK9GNGm5/y11s31-patch-notes",
+          "items": [
+            "Exothermic Charge damage: 220 HP (was 200)."
+          ]
+        }
       ]
     },
     {
@@ -1857,6 +2121,15 @@
           "slot": "secondary",
           "name": "LFP586",
           "image": "r6_images/weapons/r6-twitch-7.png"
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2.2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3IoMKS8f3AHlOwBQXfiytt/y11s22-midseason-patch-notes",
+          "items": [
+            "Shock Drone laser refill: 28 seconds (was 30)."
+          ]
         }
       ]
     },
@@ -1917,7 +2190,7 @@
       "season": "Operation Shadow Legacy",
       "role": "Intel-DenierIntel-Gatherer",
       "gadget": "ARGUS LAUNCHER",
-      "ability": "A Medium Health Operator, Zero's gadget is the ARGUS Launcher, which launches small cameras. These cameras can burrow into any surface, including reinforced walls and hatches, and provide a camera view on both sides of the deployed surface.",
+      "ability": "A Light Health Operator, Zero's gadget is the ARGUS Launcher, which launches small cameras. These cameras can burrow into any surface, including reinforced walls and hatches, and provide a camera view on both sides of the deployed surface.",
       "realname": "Samuel Leo Fisher",
       "quote": "You should know better than to write me off. Consider this a teaching moment.",
       "armor": 1,
@@ -1999,6 +2272,22 @@
           "slot": "secondary",
           "name": "RG15",
           "image": "r6_images/weapons/r6-zofia-5.png"
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2.2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3IoMKS8f3AHlOwBQXfiytt/y11s22-midseason-patch-notes",
+          "items": [
+            "Carries 3 Concussion and 3 Impact Grenades (was 2 of each)."
+          ]
+        },
+        {
+          "version": "Y11S2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2MNhboDBmsQKkWb5p8zqsg/y11s2-designers-notes",
+          "items": [
+            "Now 2 Speed and 2 Health (was 1 and 3)."
+          ]
         }
       ]
     },
@@ -2086,12 +2375,31 @@
         {
           "slot": "primary",
           "name": "Mk 14 EBR",
-          "image": "r6_images/weapons/r6-aruni-4.png"
+          "image": "r6_images/weapons/r6-aruni-4.png",
+          "without": [
+            "Muzzle Brake"
+          ]
         },
         {
           "slot": "secondary",
           "name": "PRB92",
           "image": "r6_images/weapons/r6-aruni-5.png"
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4siIATxV2PVpuSsBbTPB1t/y11s33-patch-notes",
+          "items": [
+            "Surya Gate overload: 28 seconds (was 30)."
+          ]
+        },
+        {
+          "version": "Y11S3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/PONCuRt8LaCr3O31NkBQb/y11s3-designers-notes",
+          "items": [
+            "Her Mk 14 EBR can no longer equip the Muzzle Brake."
+          ]
         }
       ]
     },
@@ -2240,6 +2548,15 @@
           "name": "M45 MEUSOC",
           "image": null
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.1",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3WMly2DNZqv1GpUK9GNGm5/y11s31-patch-notes",
+          "items": [
+            "Melee hits to destroy an Armor Panel: 10 (was 9)."
+          ]
+        }
       ]
     },
     {
@@ -2338,6 +2655,15 @@
           "name": "Super Shorty",
           "image": "r6_images/weapons/r6-clash-5.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/5K9s4APinlQlVsMNoMwR1Z/y11s32-patch-notes",
+          "items": [
+            "Slowdown on enemies who retreat: 10% (was 5%)."
+          ]
+        }
       ]
     },
     {
@@ -2386,6 +2712,15 @@
           "slot": "secondary",
           "name": "P226 Mk 25",
           "image": null
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4siIATxV2PVpuSsBbTPB1t/y11s33-patch-notes",
+          "items": [
+            "T.R.I.P. Connector damage: 22 HP (was 20)."
+          ]
         }
       ]
     },
@@ -2446,6 +2781,18 @@
           "name": "Bailiff 410",
           "image": "r6_images/weapons/r6-doc-8.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S4",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2cTl5xJwzbwVnmhlz18dbd/y11s4-designers-notes",
+          "items": [
+            "One Teammate Patch can be active at a time.",
+            "Self-heal from 0 to 100 HP: 5 seconds.",
+            "Self-revive: 4 seconds, back to 100 HP.",
+            "Remote revive for teammates: 2.1 seconds."
+          ]
+        }
       ]
     },
     {
@@ -2494,6 +2841,15 @@
           "slot": "secondary",
           "name": "P229",
           "image": "r6_images/weapons/r6-echo-5.png"
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/PONCuRt8LaCr3O31NkBQb/y11s3-designers-notes",
+          "items": [
+            "Sonic Burst refill: 15 seconds (was 16)."
+          ]
         }
       ]
     },
@@ -2587,6 +2943,15 @@
           "slot": "secondary",
           "name": "5.7 USG",
           "image": "r6_images/weapons/r6-fenrir-5.png"
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.1",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3WMly2DNZqv1GpUK9GNGm5/y11s31-patch-notes",
+          "items": [
+            "Gas reaches its maximum range in 1.9 seconds (was 2)."
+          ]
         }
       ]
     },
@@ -2686,6 +3051,15 @@
           "name": "P229",
           "image": "r6_images/weapons/r6-goyo-6.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/5K9s4APinlQlVsMNoMwR1Z/y11s32-patch-notes",
+          "items": [
+            "Fire damage: 14 HP (was 12)."
+          ]
+        }
       ]
     },
     {
@@ -2739,6 +3113,15 @@
           "slot": "secondary",
           "name": "P-10C",
           "image": "r6_images/weapons/r6-j-ger-6.png"
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2.2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3IoMKS8f3AHlOwBQXfiytt/y11s22-midseason-patch-notes",
+          "items": [
+            "Now 3 Speed and 1 Health (was 2 and 2)."
+          ]
         }
       ]
     },
@@ -2843,6 +3226,15 @@
           "name": "GSh-18",
           "image": "r6_images/weapons/r6-kapkan-6.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/PONCuRt8LaCr3O31NkBQb/y11s3-designers-notes",
+          "items": [
+            "Entry Denial Device damage: 62 HP (was 60)."
+          ]
+        }
       ]
     },
     {
@@ -2886,6 +3278,15 @@
           "slot": "secondary",
           "name": "Q-929",
           "image": "r6_images/weapons/r6-lesion-5.png"
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2.2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3IoMKS8f3AHlOwBQXfiytt/y11s22-midseason-patch-notes",
+          "items": [
+            "Gu Mine refill: 25 seconds (was 30)."
+          ]
         }
       ]
     },
@@ -2941,6 +3342,15 @@
           "name": "Bailiff 410",
           "image": "r6_images/weapons/r6-maestro-6.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.1",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3WMly2DNZqv1GpUK9GNGm5/y11s31-patch-notes",
+          "items": [
+            "Evil Eye battery: 9 seconds (was 8)."
+          ]
+        }
       ]
     },
     {
@@ -2989,6 +3399,15 @@
           "slot": "secondary",
           "name": "RG15",
           "image": "r6_images/weapons/r6-melusi-5.png"
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2.2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3IoMKS8f3AHlOwBQXfiytt/y11s22-midseason-patch-notes",
+          "items": [
+            "Banshee area of effect: 4.3 m (was 4 m)."
+          ]
         }
       ]
     },
@@ -3093,6 +3512,15 @@
           "name": "Super Shorty",
           "image": "r6_images/weapons/r6-mozzie-7.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2MNhboDBmsQKkWb5p8zqsg/y11s2-designers-notes",
+          "items": [
+            "Pest capture range: 1.75 m (was 1.5 m)."
+          ]
+        }
       ]
     },
     {
@@ -3142,6 +3570,16 @@
           "name": "SMG-11",
           "image": "r6_images/weapons/r6-mute-6.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2.3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2EIn06EmkAIG7su2fpITue/y11s23-patch-notes",
+          "items": [
+            "Disruption range: 2.6 m (was 2.475 m).",
+            "Disruption warning range: 4.875 m (was 4.75 m)."
+          ]
+        }
       ]
     },
     {
@@ -3190,6 +3628,20 @@
           "slot": "secondary",
           "name": "Bailiff 410",
           "image": "r6_images/weapons/r6-noor-6.png"
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/5K9s4APinlQlVsMNoMwR1Z/y11s32-patch-notes",
+          "items": [
+            "Drilling time on shields and surfaces: 1.5 seconds (was 2).",
+            "Guard break on a Ballistic Shield hit: 100% (was 30%).",
+            "Equip time: 0.4 seconds (was 0.9).",
+            "Impact damage against an Operator: 80 HP (was 50).",
+            "Damages Ballistic Shield Operators while they remove the lance.",
+            "Fire damage: 14 HP (was 12)."
+          ]
         }
       ]
     },
@@ -3244,6 +3696,15 @@
           "slot": "secondary",
           "name": "USP40",
           "image": "r6_images/weapons/r6-oryx-6.png"
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2.3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2EIn06EmkAIG7su2fpITue/y11s23-patch-notes",
+          "items": [
+            "Dash recharge: 5 seconds (was 8)."
+          ]
         }
       ]
     },
@@ -3303,6 +3764,15 @@
           "slot": "secondary",
           "name": "Reaper MK2",
           "image": null
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2MNhboDBmsQKkWb5p8zqsg/y11s2-designers-notes",
+          "items": [
+            "Cardiac Sensor scan distance: 10.5 m (was 9 m)."
+          ]
         }
       ]
     },
@@ -3505,6 +3975,15 @@
           "name": "SMG-11",
           "image": "r6_images/weapons/r6-solis-5.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2MNhboDBmsQKkWb5p8zqsg/y11s2-designers-notes",
+          "items": [
+            "SPEC-IO duration, reload time and Overclock: 17 seconds (was 15)."
+          ]
+        }
       ]
     },
     {
@@ -3564,6 +4043,16 @@
           "name": "Bearing 9",
           "image": "r6_images/weapons/r6-tachanka-8.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/5K9s4APinlQlVsMNoMwR1Z/y11s32-patch-notes",
+          "items": [
+            "New firing mode: Incendiary Grenades can trigger on impact.",
+            "Fire damage: 14 HP (was 12)."
+          ]
+        }
       ]
     },
     {
@@ -3612,6 +4101,15 @@
           "slot": "secondary",
           "name": "C75 Auto",
           "image": "r6_images/weapons/r6-thorn-6.png"
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2.1",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/7tAny5W9p4yrHmIiH51noI/y11s21-patch-notes",
+          "items": [
+            "Limp after a Razorbloom hit: 10 seconds (was 15)."
+          ]
         }
       ]
     },
@@ -3678,15 +4176,17 @@
           "image": "r6_images/weapons/r6-thunderbird-9.png"
         }
       ],
-      "gadgetNotes": {
-        "version": "Y11S4",
-        "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2cTl5xJwzbwVnmhlz18dbd/y11s4-designers-notes",
-        "items": [
-          "Starts with 4 Kóna Stations (was 3).",
-          "Cooldown: 10 seconds (was 15).",
-          "Cleanses statuses such as stunned and concussed, and protects from them for 1.5 seconds."
-        ]
-      }
+      "ubiNotes": [
+        {
+          "version": "Y11S4",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2cTl5xJwzbwVnmhlz18dbd/y11s4-designers-notes",
+          "items": [
+            "Starts with 4 Kóna Stations (was 3).",
+            "Cooldown: 10 seconds (was 15).",
+            "Cleanses statuses such as stunned and concussed, and protects from them for 1.5 seconds."
+          ]
+        }
+      ]
     },
     {
       "id": "r6-tubar-o",
@@ -3723,12 +4223,31 @@
         {
           "slot": "primary",
           "name": "AR-15.50",
-          "image": "r6_images/weapons/r6-tubar-o-4.png"
+          "image": "r6_images/weapons/r6-tubar-o-4.png",
+          "without": [
+            "Muzzle Brake"
+          ]
         },
         {
           "slot": "secondary",
           "name": "P226 Mk 25",
           "image": null
+        }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/PONCuRt8LaCr3O31NkBQb/y11s3-designers-notes",
+          "items": [
+            "His AR-15.50 can no longer equip the Muzzle Brake."
+          ]
+        },
+        {
+          "version": "Y11S2.3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2EIn06EmkAIG7su2fpITue/y11s23-patch-notes",
+          "items": [
+            "Zoto Canister range: 3.2 m (was 3 m)."
+          ]
         }
       ]
     },
@@ -3887,6 +4406,16 @@
           "name": "Keratos .357",
           "image": "r6_images/weapons/r6-wamai-6.png"
         }
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2.2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3IoMKS8f3AHlOwBQXfiytt/y11s22-midseason-patch-notes",
+          "items": [
+            "Gains a Mag-NET every 20 seconds (was 40), up to 7 in total (was 6).",
+            "Activation time: 0.5 seconds (was 1.5)."
+          ]
+        }
       ]
     },
     {
@@ -3897,7 +4426,7 @@
       "season": "Operation Phantom Sight",
       "role": "",
       "gadget": "Glance Smart Glasses",
-      "ability": "A Medium Health Operator, Warden's unique gadget is a pair of Glance Smart Glasses, special glasses that nullify the effects of Stun Grenades, Smoke Grenades, and other related gadgets.",
+      "ability": "A Heavy Health Operator, Warden's unique gadget is a pair of Glance Smart Glasses, special glasses that nullify the effects of Stun Grenades, Smoke Grenades, and other related gadgets.",
       "realname": "Collinn McKinley",
       "quote": "I won't leave you behind, not now, not ever.",
       "armor": 3,

@@ -149,6 +149,15 @@
         "Holographic Sight",
         "Reflex Sight",
         "Laser"
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.1",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3WMly2DNZqv1GpUK9GNGm5/y11s31-patch-notes",
+          "items": [
+            "Damage: 30 (was 28)."
+          ]
+        }
       ]
     },
     {
@@ -1934,6 +1943,15 @@
         "Vertical Grip",
         "Angled Grip",
         "Laser"
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2MNhboDBmsQKkWb5p8zqsg/y11s2-designers-notes",
+          "items": [
+            "Nomad's version can equip horizontal, vertical and angled grips."
+          ]
+        }
       ]
     },
     {
@@ -2137,6 +2155,17 @@
         "Vertical Grip",
         "Angled Grip",
         "Laser"
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/PONCuRt8LaCr3O31NkBQb/y11s3-designers-notes",
+          "items": [
+            "Damage: 56 (was 60).",
+            "First shot recoil increased.",
+            "Aruni's version can no longer equip the Muzzle Brake."
+          ]
+        }
       ]
     },
     {
@@ -2243,7 +2272,7 @@
       "mobility": 50,
       "magazine": "35+1",
       "maxammo": "",
-      "reload": "3.35",
+      "reload": "3.5s",
       "users": [
         "Dokkaebi",
         "Sens",
@@ -2289,6 +2318,17 @@
         "Vertical Grip",
         "Angled Grip",
         "Laser"
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2MNhboDBmsQKkWb5p8zqsg/y11s2-designers-notes",
+          "items": [
+            "New weapon for Dokkaebi, Rauora and Sens.",
+            "Damage with the Extended Barrel: 54.",
+            "Total ammo: 175 bullets (5 magazines of 35)."
+          ]
+        }
       ]
     },
     {
@@ -2422,6 +2462,17 @@
         "Vertical Grip",
         "Angled Grip",
         "Laser"
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/PONCuRt8LaCr3O31NkBQb/y11s3-designers-notes",
+          "items": [
+            "Damage: 16 (was 28).",
+            "Magazine: 22 bullets (was 32).",
+            "Total ammo: 111 bullets (was 129)."
+          ]
+        }
       ]
     },
     {
@@ -3971,7 +4022,19 @@
         "CSRX 300"
       ],
       "art": "r6_images/weapons/w-csrx300.png",
-      "attachmentsList": []
+      "attachmentsList": [],
+      "ubiNotes": [
+        {
+          "version": "Y11S3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/PONCuRt8LaCr3O31NkBQb/y11s3-designers-notes",
+          "items": [
+            "Scope magnification: 3.5x and 8x (was 5x and 12x).",
+            "Total ammo: 51 bullets (was 36).",
+            "Pump time: 0.8 seconds (was 1).",
+            "Recoil and hip fire spread increased."
+          ]
+        }
+      ]
     },
     {
       "name": "SPSMG9",
@@ -4043,6 +4106,15 @@
         "Suppressor",
         "Extended Barrel",
         "Laser"
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/PONCuRt8LaCr3O31NkBQb/y11s3-designers-notes",
+          "items": [
+            "Damage: 35 (was 33)."
+          ]
+        }
       ]
     },
     {
@@ -4419,6 +4491,17 @@
         "Vertical Grip",
         "Angled Grip",
         "Laser"
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/PONCuRt8LaCr3O31NkBQb/y11s3-designers-notes",
+          "items": [
+            "Damage: 59 (was 67).",
+            "First shot recoil increased.",
+            "Tubarão's version can no longer equip the Muzzle Brake."
+          ]
+        }
       ]
     },
     {
@@ -4648,6 +4731,15 @@
         "Flash Hider",
         "Suppressor",
         "Laser"
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2.3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2EIn06EmkAIG7su2fpITue/y11s23-patch-notes",
+          "items": [
+            "Recoil stages start later, on bullets 0, 3, 10 and 25 (was 0, 3, 7 and 13)."
+          ]
+        }
       ]
     },
     {
@@ -5530,6 +5622,15 @@
         "Vertical Grip",
         "Angled Grip",
         "Laser"
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2.1",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/7tAny5W9p4yrHmIiH51noI/y11s21-patch-notes",
+          "items": [
+            "Horizontal recoil smoothed."
+          ]
+        }
       ]
     },
     {
@@ -5684,6 +5785,15 @@
         "Vertical Grip",
         "Angled Grip",
         "Laser"
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S4",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2cTl5xJwzbwVnmhlz18dbd/y11s4-designers-notes",
+          "items": [
+            "Vertical and horizontal recoil reduced on controller."
+          ]
+        }
       ]
     },
     {
@@ -5913,6 +6023,16 @@
         "Vertical Grip",
         "Angled Grip",
         "Laser"
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S4",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2cTl5xJwzbwVnmhlz18dbd/y11s4-designers-notes",
+          "items": [
+            "Damage: 45 (was 69).",
+            "Magazine: 20 bullets (was 30), 6 magazines (was 4)."
+          ]
+        }
       ]
     },
     {
@@ -6448,7 +6568,16 @@
         "SPAS-15"
       ],
       "art": "r6_images/weapons/w-spas15.png",
-      "attachmentsList": []
+      "attachmentsList": [],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.1",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3WMly2DNZqv1GpUK9GNGm5/y11s31-patch-notes",
+          "items": [
+            "Damage: 26 (was 24)."
+          ]
+        }
+      ]
     },
     {
       "name": "P-10C",
@@ -6671,6 +6800,15 @@
         "Vertical Grip",
         "Angled Grip",
         "Laser"
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/5K9s4APinlQlVsMNoMwR1Z/y11s32-patch-notes",
+          "items": [
+            "Added to Valkyrie's loadout."
+          ]
+        }
       ]
     },
     {
@@ -7178,6 +7316,15 @@
         "Vertical Grip",
         "Angled Grip",
         "Laser"
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S4",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2cTl5xJwzbwVnmhlz18dbd/y11s4-designers-notes",
+          "items": [
+            "Damage: 50 (was 75)."
+          ]
+        }
       ]
     },
     {
@@ -7256,6 +7403,15 @@
         "Vertical Grip",
         "Angled Grip",
         "Laser"
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S2.2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3IoMKS8f3AHlOwBQXfiytt/y11s22-midseason-patch-notes",
+          "items": [
+            "Vertical recoil reduced and lateral recoil smoothed; the hardest part now starts on bullet 10 (was 8)."
+          ]
+        }
       ]
     },
     {
@@ -7323,6 +7479,16 @@
         "Suppressor",
         "Extended Barrel",
         "Laser"
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S4",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2cTl5xJwzbwVnmhlz18dbd/y11s4-designers-notes",
+          "items": [
+            "New weapon for Jäger, Thunderbird and Warden.",
+            "Total ammo: 192 bullets (3 magazines of 64)."
+          ]
+        }
       ]
     },
     {
@@ -7548,11 +7714,11 @@
       "name": "Commando 9",
       "type": "Assault Rifle",
       "fire": "Automatic / 3-round burst / Semi-automatic",
-      "damage": 36,
+      "damage": 38,
       "damageModel": {
         "mode": "class",
         "class": "AR",
-        "base": 36,
+        "base": 38,
         "extended": true
       },
       "ttk": {
@@ -7563,12 +7729,12 @@
       "ttkComputed": {
         "shots": {
           "armor1": 3,
-          "armor2": 4,
+          "armor2": 3,
           "armor3": 4
         },
         "basis": "close-range base damage, full-auto ROF",
         "armor1Ms": 154,
-        "armor2Ms": 231,
+        "armor2Ms": 154,
         "armor3Ms": 231
       },
       "rof": 780,
@@ -7621,6 +7787,15 @@
         "Vertical Grip",
         "Angled Grip",
         "Laser"
+      ],
+      "ubiNotes": [
+        {
+          "version": "Y11S3.3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4siIATxV2PVpuSsBbTPB1t/y11s33-patch-notes",
+          "items": [
+            "Damage: 38 (was 36)."
+          ]
+        }
       ]
     },
     {

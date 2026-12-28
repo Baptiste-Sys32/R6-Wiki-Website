@@ -62,7 +62,16 @@
       ],
       "text": "The Claymore is a gadget featured in Tom Clancy's Rainbow Six Siege. They can be equipped by various Operators on the Attacking team and can be used as a counter against roaming Defenders.\n\nAfter being deployed, the Claymore projects three visible laser tripwires from its front after a 1 second delay and emits a soft \"beep\" to signify it's been activated. The three lasers go up to a distance of 2 meters, with one firing from the center of the Claymore and the two others at 30 degrees to its side.\n\nClaymore beams are low enough to go through barricaded doors and drone holes; they can also go through holes on destructible walls. Physical objects can block the lasers, allowing the Attacker to minimize a Claymore's visibility by blocking some of the lasers.\n\nWhen a Defending Operator touches a Claymore beam, the Claymore explodes after a half second delay. The explosion is primarily directed forwards, inflicting damage in a 180 degree arc in front of the mine, but the explosion also deals full damage to players 1 meter behind the Claymore. Operators standing more than 1 meter behind the mine will be unharmed by the explosion. This allows attackers to place the Claymores very close to their own positions without the risk of harming themselves.",
       "image": "r6_images/gadgets/claymore.png",
-      "hud": "r6_images/gadgets/claymore-hud.png"
+      "hud": "r6_images/gadgets/claymore-hud.png",
+      "ubiNotes": [
+        {
+          "version": "Y11S3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/PONCuRt8LaCr3O31NkBQb/y11s3-designers-notes",
+          "items": [
+            "Damage: 155 HP (was 150)."
+          ]
+        }
+      ]
     },
     {
       "id": "breach-charge",
@@ -255,7 +264,16 @@
       ],
       "text": "Barbed Wire is a gadget featured in Tom Clancy's Rainbow Six Siege and Tom Clancy's Rainbow Six Mobile.\n\nIt can be equipped as a piece of starting equipment by many Defenders as an alternative of other equipment, such as the Deployable Shield or Nitro Cell.\n\nThe main feature of Barbed Wire is to slow the movement of any Attackers and Drones that enter it. On top of that, when enemies do enter Barbed Wire, they create rustling sounds which Defenders can take advantage of. They are best used at choke points and around the Hostage during the Hostage gamemode. *When deployed, the Barbed Wire will cover an area. The deployment of this area will be close to the Operator's feet, in the direction of where their crosshair points to. For example, the Barbed Wire deploys further away from the Operator when looking forward than when looking at one's own feet.\n\n:*The Barbed Wire will cover a 1.25 meter radius of ground from its center. This is large enough to cover the ground of any door/entryway. :*Barbed Wire does not go through walls and obstacles. So, if placed against such surfaces, the effective area of Barbed Wire will be reduced. This makes the Barbed Wire flatten against the conflicting surface. :*Overlapping Barbed Wires do not increase their effects.",
       "image": "r6_images/gadgets/barbed-wire.png",
-      "hud": "r6_images/gadgets/barbed-wire-hud.png"
+      "hud": "r6_images/gadgets/barbed-wire-hud.png",
+      "ubiNotes": [
+        {
+          "version": "Y11S3.2",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/5K9s4APinlQlVsMNoMwR1Z/y11s32-patch-notes",
+          "items": [
+            "Ram's BU-GIs get entangled in it: they stop and self-destruct."
+          ]
+        }
+      ]
     },
     {
       "id": "bulletproof-camera",
@@ -275,7 +293,16 @@
       ],
       "text": "The Bulletproof Camera is a Defender-exclusive gadget featured in Tom Clancy's Rainbow Six Siege, introduced in the Operation Para Bellum expansion.\n\nThe Bulletproof Camera is a non-rotatable camera that looks straight ahead. It can be mounted on walls, floors, and other interactive surfaces.\n\nAs its name suggests, the Bulletproof Camera is invulnerable to bullets from the front. However, it can still be destroyed by gunfire, melee strikes, Twitch's Shock Drones, Maestro's Evil Eyes, and Zero's ARGUS Cameras by shooting at its weak point around its sides. The Bulletproof Camera is also vulnerable to any form of explosive damage. The front plate of the Camera will show cracks when damaged by bullets, obscuring vision for anyone using the camera. If struck by a melee attack, the Bulletproof Camera's glass will be shattered, rendering it blind and disabling the scanning and pinging functionalities. However, the Camera's sound feed will remain unaffected.\n\nOnce deployed, the Bulletproof Camera will appear in the CCTV feed, accessible by all Defenders. The Bulletproof Camera's heat-vision feature highlights all Operators in white, as well as ignoring all forms of smoke like Maestro's Evil Eyes. The environment is displayed in a desaturated green tint, similar to Echo's Yokai. Like other observation tools, the Bulletproof Camera allows for scanning enemies.",
       "image": "r6_images/gadgets/bulletproof-camera.png",
-      "hud": null
+      "hud": null,
+      "ubiNotes": [
+        {
+          "version": "Y11S2.1",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/7tAny5W9p4yrHmIiH51noI/y11s21-patch-notes",
+          "items": [
+            "EMP Dart explosion range: 0.75 m (was 0.55 m)."
+          ]
+        }
+      ]
     },
     {
       "id": "impact-grenade",
@@ -341,9 +368,18 @@
         "Frost",
         "Caveira"
       ],
-      "text": "Nitro Cell is a gadget featured in Tom Clancy's Rainbow Six Siege.\n\nThe Nitro Cell is a remote-detonated explosive device that deals high damage and is designed as an effective killing tool.\n\nA Nitro Cell detonation deals a maximum of 171 points of damage at up to 2m distance. Damage drop off is rapid after this and falls to zero by 6m distance. They will heavily damage all players in their vicinity if not killing them outright, depending on where they detonate and how much health was left before the detonation occurred. Getting hit directly by the Nitro Cell deals 5 points of damage. A Nitro Cell can also cause significant damage through breakable surfaces if a target is within range.\n\nBe aware that the act of pulling out a Nitro Cell makes a small \"rip\" sound as the Operator pulls off the velcro strap. Nitro Cells cannot be thrown as far as other throwables (it uses a special \"Heavy Throw\" throwing profile); aiming high is often required to reach some far-away surfaces. One important feature of the Nitro Cell is its ability to stick to objects, allowing for crafty placement (Such as above doorways or below floors) to catch Attackers off guard.",
+      "text": "Nitro Cell is a gadget featured in Tom Clancy's Rainbow Six Siege.\n\nThe Nitro Cell is a remote-detonated explosive device that deals high damage and is designed as an effective killing tool.\n\nA Nitro Cell detonation deals a maximum of 185 points of damage at up to 2m distance. Damage drop off is rapid after this and falls to zero by 6m distance. They will heavily damage all players in their vicinity if not killing them outright, depending on where they detonate and how much health was left before the detonation occurred. Getting hit directly by the Nitro Cell deals 5 points of damage. A Nitro Cell can also cause significant damage through breakable surfaces if a target is within range.\n\nBe aware that the act of pulling out a Nitro Cell makes a small \"rip\" sound as the Operator pulls off the velcro strap. Nitro Cells cannot be thrown as far as other throwables (it uses a special \"Heavy Throw\" throwing profile); aiming high is often required to reach some far-away surfaces. One important feature of the Nitro Cell is its ability to stick to objects, allowing for crafty placement (Such as above doorways or below floors) to catch Attackers off guard.",
       "image": "r6_images/gadgets/nitro-cell.png",
-      "hud": null
+      "hud": null,
+      "ubiNotes": [
+        {
+          "version": "Y11S3.3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4siIATxV2PVpuSsBbTPB1t/y11s33-patch-notes",
+          "items": [
+            "Damage: 185 HP (was 180)."
+          ]
+        }
+      ]
     },
     {
       "id": "gonne-6",
@@ -360,7 +396,7 @@
         "Keres Striker",
         "Keres Sentry"
       ],
-      "text": "The GONNE-6 is a Hand Cannon featured in Tom Clancy's Rainbow Six Siege. It was introduced in the Crimson Heist expansion and is available to use by Glaz, Capitão, Dokkaebi, Amaru, Iana and Zero.\n\nThe GONNE-6 fires a single explosive round that destroys gadgets and deals minimal damage to Operators (both Attackers and Defenders.) The explosive round of the GONNE-6 travels in a straight line once fired and detonates on impact. The hipfire spread of the weapon is entirely accurate and the projectile has no gravity affecting it, thus meaning it can travel until it hits any given surface. The explosive shot will destroy any gadget it comes into contact with, including bulletproof gadgets such as: *Deployable Shields *Bulletproof Cameras *Castle's Armor Panels *Maestro's Evil Eyes *Goyo's Volcán Canisters *Melusi's Banshees\n\nThe projectile from the GONNE-6 won't destroy Aruni's Surya Gates since they are indestructible in all methods of damage. Instead, the projectile can only disable the Surya Gate for 30 seconds.\n\nThe explosion of the GONNE-6 deals a maximum of 10 damage to Light Armored Operators, 5 damage to Medium Armored Operators, and 3 damage to Heavy Armored Operators. Direct impact from the explosive round will deal a further 10 points of damage.",
+      "text": "The GONNE-6 is a Hand Cannon featured in Tom Clancy's Rainbow Six Siege. It was introduced in the Crimson Heist expansion and is available to use by Glaz, Capitão, Dokkaebi, Amaru, Iana and Zero.\n\nThe GONNE-6 fires a single explosive round that destroys gadgets and deals minimal damage to Operators (both Attackers and Defenders.) The explosive round of the GONNE-6 travels in a straight line once fired and detonates on impact. The hipfire spread of the weapon is entirely accurate and the projectile has no gravity affecting it, thus meaning it can travel until it hits any given surface. The explosive shot will destroy any gadget it comes into contact with, including bulletproof gadgets such as: *Deployable Shields *Bulletproof Cameras *Castle's Armor Panels *Maestro's Evil Eyes *Goyo's Volcán Canisters *Melusi's Banshees\n\nThe projectile from the GONNE-6 won't destroy Aruni's Surya Gates since they are indestructible in all methods of damage. Instead, the projectile can only disable the Surya Gate for 28 seconds.\n\nThe explosion of the GONNE-6 deals a maximum of 10 damage to Light Armored Operators, 5 damage to Medium Armored Operators, and 3 damage to Heavy Armored Operators. Direct impact from the explosive round will deal a further 10 points of damage.",
       "image": "r6_images/gadgets/gonne-6.png",
       "hud": "r6_images/gadgets/gonne-6-hud.png"
     },
@@ -374,7 +410,16 @@
       ],
       "text": "Two versions of the EMP Grenade are featured in Tom Clancy's Rainbow Six Siege: the EMP Grenade which is Thatcher's unique gadget and the Impact EMP Grenade.\n\nThe EMP Grenade is a gadget featured in Tom Clancy's Rainbow Six Siege and Tom Clancy's Rainbow Six Mobile. It is a unique gadget exclusive to Thatcher.\n\nOnce thrown, an EMP Grenade will let out an electromagnetic pulse after 3 seconds, disabling Defender gadgets caught within it's 5.2 meter radius. The EMP passes through surfaces, allowing players to disable devices on the other side of a wall. EMP Grenade cannot be cooked.\n\nEMP Grenades are unaffected by electrified objects or Mute's Signal Jammers. It can, however, be intercepted by Jäger's ADS and Wamai's Mag-NETs. Like other throwable objects, hitting an Operator directly with an EMP Grenade will deal a minor amount of damage of 5 hit points",
       "image": "r6_images/gadgets/emp-grenade.png",
-      "hud": null
+      "hud": null,
+      "ubiNotes": [
+        {
+          "version": "Y11S2.3",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2EIn06EmkAIG7su2fpITue/y11s23-patch-notes",
+          "items": [
+            "Impact EMP Grenade range: 2 m (was 1.8 m)."
+          ]
+        }
+      ]
     }
   ]
 }
