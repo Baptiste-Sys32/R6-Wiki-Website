@@ -264,8 +264,38 @@ function applyChanges(list, changes, keyOf) {
 // not have access" to the Magnified; slug shotguns and DMRs keep it.
 // https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3jBlCdtRBQx2sCjmY2umNu/y9s1-designers-notes
 // https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4czc3hlHtXrd27crELGDcc/y10s3-designers-notes
-const TELESCOPIC = ['Telescopic A', 'Scope 3.0x'];
-const MAGNIFIED = ['Scope 1.5x', 'Scope 2.5x'];
+const TELESCOPIC = ['Telescopic A', 'Telescopic B'];
+const MAGNIFIED = ['Magnified (former 1.5x)', 'Magnified (former ACOG)'];
+
+// Since Y9S1 there are two scope types, Magnified (about 2.5x) and Telescopic
+// (about 3.5x). The scraped names predate that. Keyed by attachment id. The
+// letters of the Magnified variants are unconfirmed, so those use their old name.
+const MAGNIFIED_TEXT = 'Magnifies about 2.5x. Attackers can use it on most primary weapons, defenders only on slug shotguns and marksman rifles.';
+const TELESCOPIC_TEXT = "Magnifies about 3.5x. Available only on attackers' marksman rifles.";
+const SCOPES = {
+  'r6-attach-scope-1-5x': { old: 'Scope 1.5x', name: MAGNIFIED[0], type: 'Magnified scope, about 2.5x', effect: MAGNIFIED_TEXT },
+  'r6-attach-scope-2-5x': { old: 'Scope 2.5x', name: MAGNIFIED[1], type: 'Magnified scope, about 2.5x', effect: MAGNIFIED_TEXT },
+  'r6-attach-telescopic-a': { old: 'Telescopic A', name: TELESCOPIC[0], type: 'Telescopic scope, about 3.5x', effect: TELESCOPIC_TEXT },
+  'r6-attach-scope-3-0x': { old: 'Scope 3.0x', name: TELESCOPIC[1], type: 'Telescopic scope, about 3.5x', effect: TELESCOPIC_TEXT },
+  'r6-attach-reflex-sight': { old: 'Reflex Sight', name: 'Reflex Sight', type: 'Non-magnifying sight' },
+};
+
+function applyScopeNames() {
+  const attachDoc = read('attachments.json');
+  const weaponsDoc = read('weapons.json');
+  const renamed = new Map();
+  for (const [id, { old, ...now }] of Object.entries(SCOPES)) {
+    const entry = attachDoc.attachments.find((a) => a.id === id);
+    if (!entry) throw new Error(`apply-ubi-truth: no attachment ${id}`);
+    Object.assign(entry, now);
+    renamed.set(old, now.name);
+  }
+  weaponsDoc.weapons.forEach((w) => {
+    if (w.attachmentsList) w.attachmentsList = w.attachmentsList.map((n) => renamed.get(n) || n);
+  });
+  write('attachments.json', attachDoc);
+  write('weapons.json', weaponsDoc);
+}
 
 // Sets gun.without = attachments of a shared weapon this operator cannot use.
 function applyAttachmentLimits(operators, weapons) {
@@ -315,6 +345,7 @@ function main() {
   const opsDoc = read('operators.json');
   applyLoadouts(opsDoc.operators, read('ubi-operators.json').operators);
   applyChanges(opsDoc.operators, ABILITY_CHANGES, (op) => op.id);
+  applyScopeNames();
   applyAttachmentLimits(opsDoc.operators, read('weapons.json').weapons);
   const loreDoc = read('lore.json');
   const ubiById = new Map(read('ubi-operators.json').operators.map((u) => [u.opId, u]));

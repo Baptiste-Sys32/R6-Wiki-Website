@@ -8,10 +8,10 @@
   },
   "attachments": [
     {
-      "name": "Scope 1.5x",
-      "type": "Telescopic sight, fixed zoom",
+      "name": "Magnified (former 1.5x)",
+      "type": "Magnified scope, about 2.5x",
       "image": "r6_images/attachments/r6-attach-scope-1-5x.png",
-      "effect": "The ACOG Sight is a weapon attachment featured in Tom Clancy's Rainbow Six Siege.\n\nFrom the duration of Operation Shadow Legacy expansion to Operation Deep Freeze, Sights of various zoom levels had been introduced: the Scope 1.5x, Scope 2x , Scope 2.5x (formerly ACOG), and Scope 3x.\n\nStarting from Operation Deadly Omen, the zoom level of 1.5x and 2.0x had been removed, along with the general rework of Scope mechanics. The design of 1.5 was repurposed into 2.5x zoom, and 2.0 into Telescopic with 3.5x zoom level.",
+      "effect": "Magnifies about 2.5x. Attackers can use it on most primary weapons, defenders only on slug shotguns and marksman rifles.",
       "compat": [
         "M4",
         "PARA-308",
@@ -53,10 +53,10 @@
       "page": "ACOG"
     },
     {
-      "name": "Scope 2.5x",
-      "type": "Telescopic sight, fixed zoom",
+      "name": "Magnified (former ACOG)",
+      "type": "Magnified scope, about 2.5x",
       "image": "r6_images/attachments/r6-attach-scope-2-5x.png",
-      "effect": "The ACOG Sight is a weapon attachment featured in Tom Clancy's Rainbow Six Siege.\n\nFrom the duration of Operation Shadow Legacy expansion to Operation Deep Freeze, Sights of various zoom levels had been introduced: the Scope 1.5x, Scope 2x , Scope 2.5x (formerly ACOG), and Scope 3x.\n\nStarting from Operation Deadly Omen, the zoom level of 1.5x and 2.0x had been removed, along with the general rework of Scope mechanics. The design of 1.5 was repurposed into 2.5x zoom, and 2.0 into Telescopic with 3.5x zoom level.",
+      "effect": "Magnifies about 2.5x. Attackers can use it on most primary weapons, defenders only on slug shotguns and marksman rifles.",
       "compat": [
         "M4",
         "PARA-308",
@@ -396,7 +396,7 @@
     },
     {
       "name": "Reflex Sight",
-      "type": "Telescopic sight, fixed zoom",
+      "type": "Non-magnifying sight",
       "image": "r6_images/attachments/r6-attach-reflex-sight.png",
       "effect": "The Reflex Sight is an non-magnifying optical attachment featured in Tom Clancy's Rainbow Six Siege.\n\nIt features a triangular green reticle and replaces the default iron sights to provide a better line of sight for players to engage enemies from afar. When aiming down a Reflex Sight, the gun aims at the upper tip of the green triangle (or arrow) which is where all shots will land.\n\nFour variants of the Reflex Sight are available: NATO, Russian, MRS, and Vintage. With the release of the Demon Veil expansion, three of the variants are available on all weapons that are capable of attaching a Reflex Sight. *The NATO Reflex Sight, designated in-game as the Reflex A, is relatively unobstrusive and small casings. It allows for the most peripheral vision while in ADS in exchange for a smaller sight picture. *The Russian Reflex Sight, designated in-game as the Reflex B, features a very thin circular casing and a different reticle from the NATO. The reticle consists of an up-pointing arrow in the middle, and small horizontal lines on each side of it. *The MRS Reflex Sight, designated in-game as the Reflex C, features a thicker casing, a slightly larger reticle, and a bigger sight picture. *",
       "compat": [],
@@ -405,9 +405,9 @@
     },
     {
       "name": "Telescopic A",
-      "type": "Telescopic sight, fixed zoom",
+      "type": "Telescopic scope, about 3.5x",
       "image": "r6_images/attachments/r6-attach-telescopic-a.png",
-      "effect": "Aside from the two variants of the ACOG sight, two variants of the telescopic sight are featured in Tom Clancy's Rainbow Six Siege.\n\nThe Telescopic A scope is a weapon attachment featured in Tom Clancy's Rainbow Six Siege, introduced in the Operation Shadow Legacy expansion.\n\nAs with other optic sights, it replaces the default iron sight and provides a 3.5x magnification for players to view through. Unlike the Telescopic B, the Telescopic A scope features a much slimmer frame. This advantage is offset by a blind spot on the top left of the scope.",
+      "effect": "Magnifies about 3.5x. Available only on attackers' marksman rifles.",
       "compat": [
         "552 Commando",
         "556xi",
@@ -450,10 +450,10 @@
       "page": "Scope/Siege"
     },
     {
-      "name": "Scope 3.0x",
-      "type": "Telescopic sight, fixed zoom",
+      "name": "Telescopic B",
+      "type": "Telescopic scope, about 3.5x",
       "image": "r6_images/attachments/r6-attach-scope-3-0x.png",
-      "effect": "Aside from the two variants of the ACOG sight, two variants of the telescopic sight are featured in Tom Clancy's Rainbow Six Siege.\n\nThe Telescopic A scope is a weapon attachment featured in Tom Clancy's Rainbow Six Siege, introduced in the Operation Shadow Legacy expansion.\n\nAs with other optic sights, it replaces the default iron sight and provides a 3.5x magnification for players to view through. Unlike the Telescopic B, the Telescopic A scope features a much slimmer frame. This advantage is offset by a blind spot on the top left of the scope.",
+      "effect": "Magnifies about 3.5x. Available only on attackers' marksman rifles.",
       "compat": [
         "552 Commando",
         "556xi",

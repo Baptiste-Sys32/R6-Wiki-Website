@@ -2379,7 +2379,7 @@
           "without": [
             "Muzzle Brake",
             "Telescopic A",
-            "Scope 3.0x"
+            "Telescopic B"
           ]
         },
         {
@@ -2481,8 +2481,8 @@
           "name": "MP7",
           "image": "r6_images/weapons/r6-bandit-3.png",
           "without": [
-            "Scope 1.5x",
-            "Scope 2.5x"
+            "Magnified (former 1.5x)",
+            "Magnified (former ACOG)"
           ]
         },
         {
@@ -2709,8 +2709,8 @@
           "name": "FMG-9",
           "image": "r6_images/weapons/r6-denari-4.png",
           "without": [
-            "Scope 1.5x",
-            "Scope 2.5x"
+            "Magnified (former 1.5x)",
+            "Magnified (former ACOG)"
           ]
         },
         {
@@ -2944,8 +2944,8 @@
           "name": "MP7",
           "image": "r6_images/weapons/r6-fenrir-3.png",
           "without": [
-            "Scope 1.5x",
-            "Scope 2.5x"
+            "Magnified (former 1.5x)",
+            "Magnified (former ACOG)"
           ]
         },
         {
@@ -3935,8 +3935,8 @@
           "name": "FMG-9",
           "image": "r6_images/weapons/r6-smoke-1.png",
           "without": [
-            "Scope 1.5x",
-            "Scope 2.5x"
+            "Magnified (former 1.5x)",
+            "Magnified (former ACOG)"
           ]
         },
         {
@@ -4173,8 +4173,8 @@
           "name": "Spear .308",
           "image": "r6_images/weapons/r6-thunderbird-4.png",
           "without": [
-            "Scope 1.5x",
-            "Scope 2.5x"
+            "Magnified (former 1.5x)",
+            "Magnified (former ACOG)"
           ]
         },
         {
@@ -4249,7 +4249,7 @@
           "without": [
             "Muzzle Brake",
             "Telescopic A",
-            "Scope 3.0x"
+            "Telescopic B"
           ]
         },
         {
@@ -4410,8 +4410,8 @@
           "name": "AUG A2",
           "image": "r6_images/weapons/r6-wamai-4.png",
           "without": [
-            "Scope 1.5x",
-            "Scope 2.5x"
+            "Magnified (former 1.5x)",
+            "Magnified (former ACOG)"
           ]
         },
         {
