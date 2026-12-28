@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:48:47.217Z",
+  "generatedAt": "2026-12-28T21:02:36.298Z",
   "metadata": {
     "sources": {
       "wiki": "https://rainbowsix.fandom.com/api.php",
@@ -443,7 +443,7 @@
       "role": "Support, Intel, Map control",
       "gadget": "Jegeo Payload",
       "ability": "Dokkaebi is a 1-Health, 3-Speed Atacking Operator, equipped with the Jegeo (Hangeul: 제거, elimination) Payload.",
-      "realname": "Grace Nam\nNam Eun-hye",
+      "realname": "Grace Nam",
       "quote": "Your phone is ringing. Here, let me get that for you.",
       "armor": 1,
       "speed": 3,
@@ -1611,7 +1611,7 @@
       "role": "Intel, Front Line",
       "gadget": "Soliton Radar MKIII",
       "ability": "David, codenamed Solid Snake, is a former spy, special operations soldier, and mercenary.",
-      "realname": "David \n||position = Attacker",
+      "realname": "David",
       "quote": "It's easy to forget what a sin is in the middle of a battlefield.",
       "armor": 1,
       "speed": 3,
@@ -3534,7 +3534,7 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Barbed Wire",
+          "name": "Observation Blocker",
           "image": null
         },
         {
@@ -3833,7 +3833,7 @@
       "role": "",
       "gadget": "Glance Smart Glasses",
       "ability": "A Medium Health Operator, Warden's unique gadget is a pair of Glance Smart Glasses, special glasses that nullify the effects of Stun Grenades, Smoke Grenades, and other related gadgets.",
-      "realname": "Collinn McKinley\n|organization \\ Secret Service Rainbow (formerly) Ghosteyes (fo",
+      "realname": "Collinn McKinley",
       "quote": "I won't leave you behind, not now, not ever.",
       "armor": 3,
       "speed": 1,

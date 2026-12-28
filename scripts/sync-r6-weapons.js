@@ -126,7 +126,7 @@ function strip(text) {
 function siegeSection(wt) {
   // Capture to EOF when no level-2 section follows (e.g. MBZ-19 hosted in
   // the PP-19 Bizon page's final ==Siege== section).
-  const m = String(wt).match(/\n==Siege==\n([\s\S]*?)(?=\n==[^=]|$)/);
+  const m = String(wt).match(/\n==[ \t]*Siege[ \t]*==[ \t]*\n([\s\S]*?)(?=\n==[^=]|$)/);
   return m ? m[1] : '';
 }
 
@@ -136,7 +136,21 @@ function field(section, name) {
   // Same-line params ("|damage per hit=10|affiliation=") also terminate;
   // the charset is param-name-only so template pipes never split early.
   const m = section.match(new RegExp(`\\|${name}\\s*=([\\s\\S]*?)(?=\\n\\|[a-zA-Z0-9 /.]+\\s*=|\\|[a-zA-Z0-9 /.]+\\s*=|\\n\\}\\})`));
-  return m ? m[1].trim() : '';
+  return m ? balancedHead(m[1]).trim() : '';
+}
+// Cut at the "}}" that closes the infobox when the last param shares its
+// line ("|reloadtime=2.8s}}" would otherwise swallow the article intro).
+function balancedHead(text) {
+  let depth = 0;
+  for (let i = 0; i < text.length - 1; i++) {
+    const two = text.slice(i, i + 2);
+    if (two === '{{') { depth += 1; i += 1; }
+    else if (two === '}}') {
+      if (depth === 0) return text.slice(0, i);
+      depth -= 1; i += 1;
+    }
+  }
+  return text;
 }
 function fileOf(markup) {
   const m = String(markup).match(/\[\[File:([^\]|]+)/i) || String(markup).match(/^([^|\n]+\.(png|jpg|jpeg|webp))/i);
@@ -266,7 +280,7 @@ function parseWeapon(title, wt, want) {
     }
   }
   const pros = (siege.match(/====Pros====([\s\S]*?)====Cons====/) || [])[1] || '';
-  const cons = (siege.match(/====Cons====([\s\S]*?)(?====(?:Weapon Attachments|Attachments|Situations)===|\{\{WeaponAttachments|\{\{Weapons\/Siege)/) || [])[1] || '';
+  const cons = (siege.match(/====Cons====([\s\S]*?)(?=={2,}[^=]|\{\{WeaponAttachments|\{\{Weapons\/Siege)/) || [])[1] || '';
   const bullets = (t) => t.split('\n').map((l) => strip(l.replace(/^\*\s*/, ''))).filter((l) => l.length > 3).slice(0, 8);
   const usersRaw = field(siege, 'users');
   const users = [...new Set(

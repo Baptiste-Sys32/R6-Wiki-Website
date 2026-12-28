@@ -27,7 +27,7 @@
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "R6 Wiki",
-    "alternateName": "R6 R6 Wiki",
+    "alternateName": "R6 Siege Wiki",
     "url": "https://r6-wiki.pages.dev/",
     "description": "Free fan-made Rainbow Six Siege database: operators, gadgets, maps and seasons.",
     "inLanguage": "en"
@@ -96,6 +96,8 @@
     table.cx-wikitable .sq-img > div { width: 112px !important; height: 84px !important; max-width: 112px !important; margin: 0 !important; }
     table.cx-wikitable .sq-img img { width: 100% !important; height: 100% !important; object-fit: contain !important; }
     table.cx-wikitable td:first-child { width: 128px; }
+    /* Wide tables scroll inside their own box on phones, not the page. */
+    .r6-tablewrap { overflow-x: auto; max-width: 100%; }
     /* Season patches live in the narrow left column beside the hero:
        truncate the long highlights there (full text on hover). */
     table.cx-wikitable.cx-compact-patches td.cx-hl { max-width: 240px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -299,6 +301,20 @@
         </div>
       );
     };
+    // First n sentences. Dots inside acronyms ("S.E.L.M.A. Aqua Breacher"),
+    // decimals and titles ("Dr. Pandey") do not end a sentence.
+    const firstSentences = (text, n) => {
+      const src = String(text || '').replace(/\s+/g, ' ').trim();
+      const re = /[.!?]+["”’')]*(?=\s+["“‘'(]?[A-Z0-9])/g;
+      let m, count = 0;
+      while ((m = re.exec(src))) {
+        const before = src.slice(0, m.index);
+        if (m[0][0] === '.' && /(?:^|[\s("“.])(?:[A-Z]|Dr|Mr|Mrs|Ms|St|Lt|Sgt|Capt|vs|No)$/.test(before)) continue;
+        count += 1;
+        if (count === n) return src.slice(0, m.index + m[0].length);
+      }
+      return src;
+    };
     const loreParas = (text) => String(text || '').split(/\n\n+/).map((p) => p.trim()).filter(Boolean);
     const mapsById = new Map(MAPS.map((m) => [m.id, m]));
     const seasonsById = new Map(SEASONS.map((s) => [s.id, s]));
@@ -339,7 +355,7 @@
       const deferredQuery = React.useDeferredValue ? React.useDeferredValue(searchTerm) : searchTerm;
       const parseQuery = (raw) => {
         const text = raw.trim();
-        const m = text.match(/^(op|map|season|gadget|random):\s*(.*)$/i);
+        const m = text.match(/^(op|map|season|gadget|weapon|random):\s*(.*)$/i);
         if (m) return { prefix: m[1].toLowerCase(), text: m[2].trim().toLowerCase() };
         return { prefix: '', text: text.toLowerCase() };
       };
@@ -347,9 +363,17 @@
       const inScope = (scope) => !prefix || prefix === scope;
       const opHits = query && inScope('op') ? OPERATORS.filter((op) => (op.name + ' ' + op.gadget + ' ' + op.squad + ' ' + op.role).toLowerCase().includes(query)).slice(0, 8) : [];
       const gadgetHits = query && (inScope('gadget') || !prefix) ? OPERATORS.filter((op) => (op.gadget + ' ' + op.name).toLowerCase().includes(query)).slice(0, 6) : [];
+      const globalGadgetHits = query && inScope('gadget') ? GADGETS.filter((g) => (g.name + ' ' + (g.type || '')).toLowerCase().includes(query)).slice(0, 6) : [];
+      const weaponKey = normWeaponKey(query);
+      const weaponHits = query && inScope('weapon') ? WEAPONS.filter((w) => `${w.name} ${w.type || ''} ${(w.aliases || []).join(' ')}`.toLowerCase().includes(query)
+        || (weaponKey.length > 1 && [w.name, ...(w.aliases || [])].some((n) => normWeaponKey(n).includes(weaponKey)))).slice(0, 8) : [];
       const mapHits = query && inScope('map') ? MAPS.filter((m) => (m.name + ' ' + m.setting).toLowerCase().includes(query)).slice(0, 4) : [];
       const seasonHits = query && inScope('season') ? SEASONS.filter((s) => (s.name + ' ' + s.code).toLowerCase().includes(query)).slice(0, 4) : [];
-      const randomOp = prefix === 'random' ? OPERATORS[Math.floor(Math.random() * OPERATORS.length)] : null;
+      // An operator already listed by name is not repeated for its gadget.
+      const abilityHits = gadgetHits.filter((op) => !opHits.includes(op));
+      const totalHits = opHits.length + abilityHits.length + globalGadgetHits.length + weaponHits.length + mapHits.length + seasonHits.length;
+      const [randomIndex, setRandomIndex] = useState(() => Math.floor(Math.random() * OPERATORS.length));
+      const randomOp = prefix === 'random' ? OPERATORS[randomIndex] : null;
       const browseLinks = [
         { id: 'operators', label: 'Operators', count: counts.operators },
         { id: 'gadgets', label: 'Gadgets', count: counts.operators },
@@ -379,7 +403,7 @@
           <div className="max-w-3xl mx-auto">
             <div className="relative flex items-center bg-white/5 border border-white/15 rounded-lg p-2">
               <div className="pl-4 text-zinc-400"><Icons.Search width={18} height={18} /></div>
-              <input type="text" className="w-full bg-transparent text-white p-3 text-sm sm:text-base font-medium placeholder-zinc-600 focus:outline-none" id="home-search-input" placeholder="Search operators, gadgets, maps, seasons... (op:, map:, season:, gadget:, random:)" value={searchTerm} onChange={(e) => setSearchTerm(e.target.value)} />
+              <input type="text" className="w-full bg-transparent text-white p-3 text-sm sm:text-base font-medium placeholder-zinc-600 focus:outline-none" id="home-search-input" placeholder="Search operators, gadgets, weapons, maps, seasons... (op:, map:, season:, gadget:, weapon:, random:)" value={searchTerm} onChange={(e) => setSearchTerm(e.target.value)} />
               {searchTerm ? <button type="button" onClick={() => setSearchTerm('')} className="p-2 mr-1 rounded-xl bg-white/5 text-zinc-300 hover:text-white hover:bg-white/10 transition-colors" aria-label="Clear search"><Icons.X width={18} height={18} /></button> : null}
             </div>
           </div>
@@ -392,17 +416,19 @@
                     <span className="block text-sm" style={{ color: 'var(--muted)' }}>{randomOp.gadget}</span></span>
                   <span className="flex-1" />
                   <button type="button" onClick={() => setView('operator', { id: randomOp.id })} className="cx-toolbtn">Open</button>
-                  <button type="button" onClick={() => setSearchTerm('random: ')} className="cx-toolbtn cx-toolbtn--quiet">Re-roll</button>
+                  <button type="button" onClick={() => setRandomIndex((i) => (i + 1 + Math.floor(Math.random() * (OPERATORS.length - 1))) % OPERATORS.length)} className="cx-toolbtn cx-toolbtn--quiet">Re-roll</button>
                 </div>
               </div>
             ) : query ? (
               <div className="max-w-3xl mx-auto">
-                <p className="text-sm mb-2" style={{ color: 'var(--muted)' }}>{opHits.length + gadgetHits.length + mapHits.length + seasonHits.length} Matches</p>
+                <p className="text-sm mb-2" style={{ color: 'var(--muted)' }}>{totalHits} Matches</p>
                 {opHits.map((op) => <ResultRow key={op.id} title={op.name} sub={`Operator · ${op.gadget}`} onOpen={() => setView('operator', { id: op.id })} />)}
-                {gadgetHits.filter((g) => !opHits.includes(g)).map((op) => <ResultRow key={'g' + op.id} title={op.gadget} sub={`Gadget · ${op.name}`} onOpen={() => setView('operator', { id: op.id })} />)}
+                {abilityHits.map((op) => <ResultRow key={'g' + op.id} title={op.gadget} sub={`Gadget · ${op.name}`} onOpen={() => setView('operator', { id: op.id })} />)}
+                {globalGadgetHits.map((g) => <ResultRow key={g.id} title={g.name} sub="Gadget" onOpen={() => setView('gadget', { id: g.id })} />)}
+                {weaponHits.map((w) => <ResultRow key={w.name} title={w.name} sub={`Weapon${w.type ? ` · ${w.type}` : ''}`} onOpen={() => setView('weapon', { id: w.name })} />)}
                 {mapHits.map((m) => <ResultRow key={m.id} title={m.name} sub="Map" onOpen={() => setView('map', { id: m.id })} />)}
                 {seasonHits.map((s) => <ResultRow key={s.id} title={s.name} sub={`Season · ${s.code}`} onOpen={() => setView('season', { id: s.id })} />)}
-                {opHits.length + gadgetHits.length + mapHits.length + seasonHits.length === 0 ? <p>No results found.</p> : null}
+                {totalHits === 0 ? <p>No results found.</p> : null}
               </div>
             ) : (
               <div>
@@ -471,7 +497,7 @@
                 <span className="min-w-0"><span className="block font-semibold truncate" style={{ color: 'var(--text)' }}>{op.name}</span>
                   <span className="block text-xs truncate" style={{ color: 'var(--muted)' }}>{op.gadget} · {op.squad}</span></span>
               </button>
-              <FavButton active={(favorites.operators || []).includes(op.id)} onToggle={() => onToggleFavorite('Operator', op.id)} label={`Favorite ${op.name}`} />
+              <FavButton active={(favorites.favoriteOperators || []).includes(op.id)} onToggle={() => onToggleFavorite('Operator', op.id)} label={`Favorite ${op.name}`} />
             </div>
           ))}
           {list.length === 0 ? <p style={{ color: 'var(--muted)' }}>No operators match.</p> : null}
@@ -552,7 +578,11 @@
         const items = ((canon && canon.attachmentsList) || []).map((n) => attachByName.get(n)).filter(Boolean);
         return { weapon: w, canon, items };
       });
-      if (gunFits.length) toc.push({ id: 'attachments', label: 'Attachments' });
+      // Attachments render right after Gadget/Loadout, before the lore sections.
+      if (gunFits.length) {
+        const loreAt = toc.findIndex((s) => ['biography', 'psych', 'quotes', 'trivia'].includes(s.id));
+        toc.splice(loreAt < 0 ? toc.length : loreAt, 0, { id: 'attachments', label: 'Attachments' });
+      }
       const AttachTable = ({ items }) => (
         <table className="cx-wikitable"><thead><tr><th></th><th>Attachment</th><th>Type</th></tr></thead>
           <tbody>{items.map((a) => (
@@ -633,7 +663,12 @@
         if (deviceNameMismatch(op.ability)) return false;
         return shared >= 3;
       })();
-      const powerText = (!grosslySame && ubi && ubi.power && ubi.power.text) ? ubi.power.text : op.ability;
+      // The Fandom intro ("X is a Defending Operator featured in...") says
+      // nothing about the gadget: use Ubisoft's text, then the how-to prose.
+      const genericIntro = op.gadget !== 'No Unique Gadget' && /is an? (?:Attacking|Defending) Operator\b/i.test(op.ability);
+      const ubiPowerText = (ubi && ubi.power && ubi.power.text) || '';
+      const powerText = genericIntro ? (ubiPowerText || loreParas(lore.howto)[0] || op.ability)
+        : (!grosslySame && ubiPowerText) ? ubiPowerText : op.ability;
       const powerName = (ubi && ubi.power && ubi.power.name) || op.gadget;
       const gadgetNode = (() => {
         // No unique power (Striker/Sentry) -> text only on this page, no
@@ -764,8 +799,7 @@
           lead={<p>{(() => {
             let src = lore.howto || ((lore.tips || [])[0] && lore.tips[0].text) || lore.ubiBio || op.ability;
             if (deviceNameMismatch(src) && powerText) src = powerText;
-            const sentences = String(src).match(/[^.!?]+[.!?]+/g) || [src];
-            const short = (sentences[0] || '') + (sentences[1] || '');
+            const short = firstSentences(src, 2);
             if (short.length <= 320) return short;
             const cut = short.slice(0, 317);
             const sp = cut.lastIndexOf(' ');
@@ -773,7 +807,7 @@
           })()}</p>}
           toc={toc}
           leadExtra={<>{railIds.has('reveal') && revealNode}{railIds.has('gadget-preview') && gadgetPreviewNode}{railIds.has('howtoplay') && howtoNode}{railIds.has('gadget') && gadgetNode}{railIds.has('loadout') && loadoutNode}</>}
-          categories={[op.side + 's', op.squad]}
+          categories={[op.side + 's', op.squad].map((label) => ({ label, onClick: () => setView('operators') }))}
           infobox={{
             title: op.name, sub: `${op.side} · ${op.squad}`,
             image: op.hero ? `./${op.hero}` : null, imageAlt: op.name, imageType: 'Hero',
@@ -797,7 +831,7 @@
           {attachNode}
           {lore.biography || lore.ubiBio ? (
             <CxSection id="biography" title="Biography">
-              {loreParas(lore.biography).map((para, i) => <p key={i}>{para}</p>)}
+              {loreParas(lore.biography || lore.ubiBio).map((para, i) => <p key={i}>{para}</p>)}
             </CxSection>
           ) : null}
           {lore.psychReport || lore.psychProfile ? (
@@ -809,7 +843,7 @@
           ) : null}
           {(lore.quotes || []).length ? (
             <CxSection id="quotes" title="Quotes">
-              <ul>{lore.quotes.map((quote, i) => <li key={i}>“{quote}”</li>)}</ul>
+              <ul>{lore.quotes.map((quote, i) => <li key={i}>{/["“”]/.test(quote) ? quote : `“${quote}”`}</li>)}</ul>
             </CxSection>
           ) : null}
           {(lore.trivia || []).length ? (
@@ -954,12 +988,14 @@
             </div>
           </WikiHeaderSearchPortal>
           <FilterChips options={[{ id: 'all', label: 'All' }, ...types.map((t) => ({ id: t, label: t }))]} value={type} onChange={setType} label="Filter by type" />
+          <div className="r6-tablewrap" tabIndex={0} role="region" aria-label="Weapons table">
           <table className="cx-wikitable"><thead><tr><th></th><th>Weapon</th><th>Type</th><th>Damage</th><th>Fire rate</th></tr></thead>
             <tbody>{list.map((w) => (
               <tr key={w.name}><td>{(() => { const wU = ubiGunImage(w.name); const wUrl = wU || (w.image ? `./${w.image}` : null); return (<span className={`sq-img${wU ? ' r6-ubi-art' : ''}`}><AssetFrame type="Weapon" imageUrl={wUrl} /></span>); })()}</td>
                 <td><button type="button" className="cx-alink font-semibold" onClick={() => setView('weapon', { id: w.name })}>{w.name}</button></td>
                 <td>{w.type || '—'}</td><td>{w.damage || '—'}</td><td>{w.rof ? `${w.rof} RPM` : '—'}</td></tr>
             ))}</tbody></table>
+          </div>
           {list.length === 0 ? <p style={{ color: 'var(--muted)' }}>No weapons match.</p> : null}
         </div>
       );
@@ -975,7 +1011,7 @@
           title={gadget.name}
           lead={<p>{(gadget.text || '').split('\n\n')[0]}</p>}
           toc={[{ id: 'details', label: 'Details' }, ...(users.length ? [{ id: 'users', label: 'Used by' }] : [])]}
-          categories={['Gadgets']}
+          categories={[{ label: 'Gadgets', onClick: () => setView('gadgets') }]}
           infobox={{
             title: gadget.name, sub: 'Gadget',
             image: gadget.image ? `./${gadget.image}` : null, imageAlt: gadget.name, imageType: 'Gadget',
@@ -1022,15 +1058,22 @@
       // (attachmentsList) — never the stale compat tables, never raw flags.
       const attachByName = new Map(ATTACHMENTS.map((a) => [a.name, a]));
       const fitAttach = (weapon.attachmentsList || []).map((n) => attachByName.get(n)).filter(Boolean);
-      const toc = [{ id: 'stats', label: 'Stats' }];
+      // Single-value weapons (GONNE-6) have no dropoff or kill times to show.
+      const model = weapon.damageModel;
+      const ttkc = weapon.ttkComputed;
+      const hasStats = !!(model && (model.mode === 'ranged' || (model.mode === 'class' && DROPOFF[model.class])))
+        || !!(ttkc && ttkc.armor1Ms !== null && ttkc.armor1Ms !== undefined)
+        || !!(weapon.ttk && (weapon.ttk.armor1 || weapon.ttk.armor2 || weapon.ttk.armor3));
+      const toc = hasStats ? [{ id: 'stats', label: 'Damage dropoff' }] : [];
       if (fitAttach.length) toc.push({ id: 'attachments', label: 'Attachments' });
+      if (users.length) toc.push({ id: 'users', label: 'Used by' });
       return (
         <ArticleShell
           crumbs={[{ label: 'Main page', onClick: () => setView('home') }, { label: 'Weapons', onClick: () => setView('weapons') }, { label: weapon.name }]}
           title={weapon.name}
           lead={<p>{weapon.type}{weapon.fire ? ` · ${weapon.fire}` : ''}</p>}
           toc={toc}
-          categories={['Weapons', weapon.type]}
+          categories={['Weapons', weapon.type].map((label) => ({ label, onClick: () => setView('weapons') }))}
           infobox={{
             title: weapon.name, sub: weapon.type,
             image: weapon.image ? `./${weapon.image}` : null, imageAlt: weapon.name, imageType: 'Weapon',
@@ -1044,6 +1087,7 @@
             ],
           }}
         >
+          {hasStats ? (
           <CxSection id="stats" title="Damage dropoff">
             <DropoffChart weapon={weapon} />
             {weapon.ttkComputed && (weapon.ttkComputed.armor1Ms !== null && weapon.ttkComputed.armor1Ms !== undefined) ? (
@@ -1069,6 +1113,7 @@
               </div>
             ) : null}
           </CxSection>
+          ) : null}
           {fitAttach.length ? (
             <CxSection id="attachments" title="Attachments">
               <table className="cx-wikitable"><thead><tr><th></th><th>Attachment</th><th>Type</th></tr></thead>
@@ -1107,12 +1152,14 @@
       }
       const blurb = (a) => (((a.effect || '').split('\n\n')[0] || '').slice(0, 160) || '').trim();
       const Table = ({ items }) => (
+        <div className="r6-tablewrap" tabIndex={0} role="region" aria-label="Attachments table">
         <table className="cx-wikitable"><thead><tr><th></th><th>Attachment</th><th>Type</th><th>Effect</th></tr></thead>
           <tbody>{items.map((a) => (
             <tr key={a.id}><td><span className="sq-img"><AssetFrame type="Gadget" imageUrl={a.image ? `./${a.image}` : null} /></span></td>
               <td className="font-semibold" style={{ color: 'var(--text)' }}>{a.name}</td>
               <td>{a.type || '—'}</td><td>{blurb(a) || '—'}</td></tr>
           ))}</tbody></table>
+        </div>
       );
       return (
         <div className="cx-article">
@@ -1166,7 +1213,7 @@
               <span className="block font-semibold" style={{ color: 'var(--text)' }}>{m.name}</span>
               <span className="block text-xs truncate" style={{ color: 'var(--muted)' }}>{m.setting}</span>
             </button>
-            <FavButton active={(favorites.maps || []).includes(m.id)} onToggle={() => onToggleFavorite('Map', m.id)} label={`Favorite ${m.name}`} />
+            <FavButton active={(favorites.favoriteMaps || []).includes(m.id)} onToggle={() => onToggleFavorite('Map', m.id)} label={`Favorite ${m.name}`} />
           </div>
         ))}
         {list.length === 0 ? <p style={{ color: 'var(--muted)' }}>No maps match.</p> : null}
@@ -1191,7 +1238,7 @@
           crumbs={[{ label: 'Main page', onClick: () => setView('home') }, { label: 'Maps', onClick: () => setView('maps') }, { label: m.name }]}
           title={m.name}
           lead={<p>{m.blurb || m.setting}</p>}
-          categories={['Maps']}
+          categories={[{ label: 'Maps', onClick: () => setView('maps') }]}
           infobox={{ title: m.name, sub: 'Multiplayer map', image: m.thumb ? `./${m.thumb}` : null, imageAlt: m.name, imageType: 'Map', rows: [{ label: 'Setting', value: m.setting || '—' }, { label: 'Terrain', value: m.terrain || '—' }, { label: 'Modes', value: (m.modes || []).join(' · ') }] }}
           toc={toc}
         >
@@ -1372,7 +1419,7 @@
                     <span className="block font-semibold" style={{ color: 'var(--text)' }}>{s.name} <span className="text-xs font-normal" style={{ color: 'var(--muted)' }}>{s.code}</span></span>
                     <span className="block text-xs truncate" style={{ color: 'var(--muted)' }}>{seasonSub(s)}</span>
                   </button>
-                  <FavButton active={(favorites.seasons || []).includes(s.id)} onToggle={() => onToggleFavorite('Season', s.id)} label={`Favorite ${s.name}`} />
+                  <FavButton active={(favorites.favoriteSeasons || []).includes(s.id)} onToggle={() => onToggleFavorite('Season', s.id)} label={`Favorite ${s.name}`} />
                 </div>
               ))}
             </div>
@@ -1416,7 +1463,7 @@
           title={s.name}
           lead={<p>{s.blurb}</p>}
           toc={[...(seasonPatches.length ? [{ id: 'patches', label: 'Patches' }] : []), ...(hasOps ? [{ id: 'operators', label: 'Operators' }] : [])]}
-          categories={['Seasons', s.code]}
+          categories={['Seasons', s.code].map((label) => ({ label, onClick: () => setView('seasons') }))}
           infobox={{ title: s.code, sub: 'Season', image: s.cover ? `./${s.cover}` : (seasonMap && seasonMap.thumb ? `./${seasonMap.thumb}` : null), imageAlt: s.name, imageType: 'Map', rows: [{ label: 'Released', value: s.released || '—' }, ...(s.patch ? [{ label: 'Patch', value: s.patch }] : []), { label: 'Map', value: (s.maps && s.maps.length ? s.maps.join(', ') : (s.map || '—')) }, { label: 'Operators', value: [...(s.operators || []), ...reworkedNames].join(', ') || '—' }] }}
           leadExtra={<>{patchesNode}{operatorsNode}</>}
         >
@@ -1426,9 +1473,9 @@
     };
 
     const FavoritesView = ({ favorites, setView, onToggleFavorite }) => {
-      const favOps = OPERATORS.filter((op) => (favorites.operators || []).includes(op.id));
-      const favMaps = MAPS.filter((m) => (favorites.maps || []).includes(m.id));
-      const favSeasons = SEASONS.filter((s) => (favorites.seasons || []).includes(s.id));
+      const favOps = OPERATORS.filter((op) => (favorites.favoriteOperators || []).includes(op.id));
+      const favMaps = MAPS.filter((m) => (favorites.favoriteMaps || []).includes(m.id));
+      const favSeasons = SEASONS.filter((s) => (favorites.favoriteSeasons || []).includes(s.id));
       const total = favOps.length + favMaps.length + favSeasons.length;
       return (
         <div className="cx-article">
@@ -1546,7 +1593,7 @@
                   try {
                     const payload = JSON.parse(reader.result);
                     if (payload.app !== 'r6-wiki') throw new Error('bad backup');
-                    if (payload.settings) setSettings((p) => ({ ...p, ...payload.settings }));
+                    if (payload.settings) saveToStorage(R6_STORAGE_KEYS.settings, { ...settings, ...payload.settings });
                     if (payload.favorites) saveToStorage(R6_STORAGE_KEYS.favorites, payload.favorites);
                     if (payload.notes) saveToStorage(R6_STORAGE_KEYS.notes, payload.notes);
                     window.location.reload();
@@ -1698,22 +1745,15 @@
         return items;
       }, [customNavItems]);
       const navCounts = useMemo(() => {
-        const favCount = () => {
-          try {
-            const s = JSON.parse(localStorage.getItem(R6_STORAGE_KEYS.favorites)) || {};
-            return ['favoriteOperators', 'favoriteMaps', 'favoriteSeasons'].reduce((n, k) => n + ((s[k] || []).length), 0);
-          } catch { return 0; }
-        };
         return {
           operators: OPERATORS.length,
           gadgets: OPERATORS.length,
           weapons: WEAPONS.length,
           maps: MAPS.length,
           seasons: SEASONS.length,
-          favorites: favCount(),
           ...extraCounts,
         };
-      }, [currentView]);
+      }, [extraCounts]);
       const hasMany = navItems.length > 6;
       const containerClasses = isMobile
         ? 'nav-shell nav-scroll rounded-2xl px-3 py-2 border border-white/5 max-w-3xl w-full mx-auto'
@@ -1795,30 +1835,91 @@
         </div>
       );
     };
+    // One favorites shape everywhere: FAVORITE_KEYS lists (favoriteOperators,
+    // favoriteMaps, favoriteSeasons), unique ids only, bad storage tolerated.
+    const normalizeFavorites = (raw) => {
+      const source = raw && typeof raw === 'object' ? raw : {};
+      return Object.values(FAVORITE_KEYS).reduce((out, key) => {
+        out[key] = Array.isArray(source[key]) ? [...new Set(source[key])] : [];
+        return out;
+      }, {});
+    };
+
+    // Every page has its own address: ?view=<view>&id=<id> (home is bare).
+    const ROUTE_VIEWS = new Set(['home', ...ARTICLE_VIEWS, ...ALL_NAV_OPTIONS.map((o) => o.id)]);
+    const readRoute = () => {
+      const ctx = readLaunchContext();
+      const view = ROUTE_VIEWS.has(ctx.view) ? ctx.view : 'home';
+      return { view, context: view !== 'home' && ctx.context.id ? { id: ctx.context.id } : {} };
+    };
+    const routeUrl = (view, id) => {
+      const base = window.location.pathname;
+      if (!view || view === 'home') return base;
+      return `${base}?view=${encodeURIComponent(view)}${id ? `&id=${encodeURIComponent(id)}` : ''}`;
+    };
     const App = () => {
       const device = useDeviceProfile();
       const [settings, setSettings] = useState(() => ({ ...DEFAULT_SETTINGS, ...(loadFromStorage(R6_STORAGE_KEYS.settings, {})) }));
       useEffect(() => { saveToStorage(R6_STORAGE_KEYS.settings, settings); }, [settings]);
-      const [favorites, setFavorites] = useState(() => loadFromStorage(R6_STORAGE_KEYS.favorites, { operators: [], maps: [], seasons: [] }));
+      const [favorites, setFavorites] = useState(() => normalizeFavorites(loadFromStorage(R6_STORAGE_KEYS.favorites, {})));
       useEffect(() => { saveToStorage(R6_STORAGE_KEYS.favorites, favorites); }, [favorites]);
 
-      const initialUi = useMemo(() => {
-        try {
-          const ctx = readLaunchContext();
-          const allowed = new Set(['home', ...ARTICLE_VIEWS, ...ALL_NAV_OPTIONS.map((o) => o.id)]);
-          return { view: allowed.has(ctx.view) ? ctx.view : 'home', context: ctx.view === 'home' ? {} : { id: (ctx.context && ctx.context.id) || undefined } };
-        } catch (e) { return { view: 'home', context: {} }; }
-      }, []);
+      const initialUi = useMemo(readRoute, []);
       const [currentView, setCurrentView] = useState(initialUi.view);
       const [viewContext, setViewContext] = useState(initialUi.context);
       const [drawerOpen, setDrawerOpen] = useState(false);
       const [floorModal, setFloorModal] = useState(null);
       const mainRef = useRef(null);
+      // Scroll position per address, so Back returns to the same spot in a
+      // list. Pages scroll in a nested container the browser does not track.
+      const scrollMemory = useRef(new Map());
+      const routeKey = useRef(routeUrl(initialUi.view, initialUi.context.id));
+      const pendingScroll = useRef(null);
+      const pageScroller = () => (mainRef.current ? mainRef.current.querySelector('.view-transition') : null);
+      const rememberScroll = () => {
+        const el = pageScroller();
+        if (el) scrollMemory.current.set(routeKey.current, el.scrollTop);
+      };
       const setView = useCallback((view, context = {}) => {
-        setCurrentView(view); setViewContext(context || {});
+        const next = context || {};
+        const url = routeUrl(view, next.id);
+        rememberScroll();
+        try {
+          if (url !== window.location.pathname + window.location.search) window.history.pushState(null, '', url);
+          else if (window.location.hash) window.history.replaceState(null, '', url);
+        } catch { /* file:// or sandboxed iframe */ }
+        routeKey.current = url;
+        pendingScroll.current = null;
+        setCurrentView(view); setViewContext(next);
         setDrawerOpen(false);
+        setFloorModal(null);
         triggerHaptic('Light');
       }, []);
+      useEffect(() => {
+        const onPopState = () => {
+          const { view, context } = readRoute();
+          const key = routeUrl(view, context.id);
+          if (key === routeKey.current) return; // hash-only change
+          rememberScroll();
+          routeKey.current = key;
+          pendingScroll.current = scrollMemory.current.get(key) || 0;
+          setCurrentView(view); setViewContext(context);
+          setDrawerOpen(false);
+          setFloorModal(null);
+        };
+        window.addEventListener('popstate', onPopState);
+        return () => window.removeEventListener('popstate', onPopState);
+      }, []);
+      React.useLayoutEffect(() => {
+        const top = pendingScroll.current;
+        if (!top) return;
+        const el = pageScroller();
+        if (el) el.scrollTop = top;
+      }, [currentView, viewContext]);
+      // The header search slot only exists after the first commit: render the
+      // list pages once more so a refreshed page puts its filter box there.
+      const [, setShellMounted] = useState(false);
+      useEffect(() => { setShellMounted(true); }, [device.isMobile]);
 
       useEffect(() => {
         const rootEl = document.documentElement;
@@ -1947,6 +2048,9 @@
         triggerHaptic('Light');
       }, []);
 
+      const navExtraCounts = useMemo(() => ({
+        favorites: Object.values(FAVORITE_KEYS).reduce((n, key) => n + favorites[key].length, 0),
+      }), [favorites]);
       const headerTitle = useMemo(() => {
         if (viewContext.id) {
           const entry = operatorsById.get(viewContext.id) || mapsById.get(viewContext.id) || seasonsById.get(viewContext.id)
@@ -1960,7 +2064,7 @@
       // renders after navigation, so scroll once it exists.
       useEffect(() => {
         const hash = String(window.location.hash || '').replace(/^#/, '');
-        if (!hash) return;
+        if (!hash || pendingScroll.current) return; // Back already restored the spot
         let tries = 0;
         const tick = () => {
           tries += 1;
@@ -2010,7 +2114,7 @@
           </React.Fragment>
           ) : (
           <div className="r6-desktop-row flex flex-1 min-h-0">
-            <Navigation currentView={currentView} setView={setView} theme={theme} isMobile={false} customNavItems={DEFAULT_SETTINGS.navItems} />
+            <Navigation currentView={currentView} setView={setView} theme={theme} isMobile={false} customNavItems={DEFAULT_SETTINGS.navItems} extraCounts={navExtraCounts} />
             <div className="flex flex-col flex-1 min-w-0 min-h-0">
               <WikiHeader currentView={currentView} setView={setView} />
               <SiteFooter currentView={currentView} />

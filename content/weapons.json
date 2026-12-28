@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:40:05.587Z",
+  "generatedAt": "2026-12-28T20:54:29.765Z",
   "metadata": {
     "sources": {
       "wiki": "https://rainbowsix.fandom.com/api.php (CC-BY-SA)"
@@ -777,10 +777,7 @@
         "Moderate recoil"
       ],
       "cons": [
-        "Low magazine capacity",
-        "====Learning Area====",
-        "In the No Intel Situation, the player plays as Thermite equipped with a 556xi and a M45 MEUSOC as a sidearm. The M45 MEUSOC is equipped with a Muzzle Brake.",
-        "White Masks of the Engineer archetype will use the M45 MEUSOC combined with a ballistic shield when attacking on the protect hostage and bomb mode (during bomb defusal cycle only)."
+        "Low magazine capacity"
       ],
       "page": "M45 MEUSOC",
       "aliases": [
@@ -2636,7 +2633,7 @@
       "mobility": 50,
       "magazine": "10+1",
       "maxammo": "11+40 (PVP) / 11+70 (Training Grounds) / 11+110 (Outbreak)",
-      "reload": "2.808s (Tactical) / 3.376s (Empty)}} The SASG-12 is a weapon featured in Tom Clancy's Rainbow Six Siege. It is available",
+      "reload": "2.808s (Tactical) / 3.376s (Empty)",
       "users": [
         "Kapkan",
         "Finka",
@@ -4833,7 +4830,7 @@
       "mobility": 50,
       "magazine": "6",
       "maxammo": "6+30 (PVP) / 6+36 (Training Grounds) / 6+114 (Outbreak)",
-      "reload": "2.608s (Tactical) (SIX12 SD) / 2.611s (Empty) (SIX12 SD) / 2.691s (SIX12)}} |-",
+      "reload": "2.608s (Tactical) (SIX12 SD) / 2.611s (Empty) (SIX12 SD) / 2.691s (SIX12)",
       "users": [
         "Ying",
         "Lesion",
@@ -5292,9 +5289,7 @@
       "cons": [
         "Harsh vertical recoil",
         "Low magazine capacity",
-        "Limited long-range capabilities due to recoil and damage drop-off",
-        "===Learning Area===",
-        "In the High Value Target Situation, the player plays as a GIGN Recruit equipped with an F2 and a P9 as a sidearm. The F2 is equipped with a Red Dot Sight, a Flash Hider, and a Vertical Grip."
+        "Limited long-range capabilities due to recoil and damage drop-off"
       ],
       "page": "FAMAS",
       "aliases": [
@@ -6321,8 +6316,7 @@
         "Slow rate of fire",
         "Low overall damage",
         "Steep damage dropoff",
-        "Low magazine capacity",
-        "===Weapon Attachments ==="
+        "Low magazine capacity"
       ],
       "page": "UMP",
       "aliases": [
@@ -6433,7 +6427,7 @@
       "mobility": 50,
       "magazine": "6+1",
       "maxammo": "7+30 (PVP) / 7+65 (Training Grounds)",
-      "reload": "3.193s (Tactical) / 2.089s (Empty)}} The SPAS-15 is a shotgun featured in Tom Clancy's Rainbow Six Siege, introduced in ",
+      "reload": "3.193s (Tactical) / 2.089s (Empty)",
       "users": [
         "Caveira",
         "Thunderbird"
@@ -6929,7 +6923,7 @@
       "mobility": 50,
       "magazine": "10+1",
       "maxammo": "11+40",
-      "reload": "2.34s (Tactical) / 3.293s (Empty)}} The FO-12 is a shotgun featured in Tom Clancy's Rainbow Six Siege, introduced in the",
+      "reload": "2.34s (Tactical) / 3.293s (Empty)",
       "users": [
         "Ela"
       ],

@@ -35,7 +35,7 @@ async function apiGet(params) {
 const stripHtml = (html) => String(html || '')
   .replace(/<script[\s\S]*?<\/script>/gi, '')
   .replace(/<[^>]+>/g, ' ')
-  .replace(/&nbsp;/g, ' ')
+  .replace(/&nbsp;|&#160;/g, ' ')
   .replace(/&amp;/g, '&')
   .replace(/\s+/g, ' ')
   .trim();

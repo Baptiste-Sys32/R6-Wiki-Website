@@ -63,7 +63,7 @@ function strip(text) {
 }
 
 function siegeSection(wt) {
-  const m = String(wt).match(/\n==Siege==\n([\s\S]*?)(?=\n==[^=])/);
+  const m = String(wt).match(/\n==[ \t]*Siege[ \t]*==[ \t]*\n([\s\S]*?)(?=\n==[^=])/);
   return m ? m[1] : '';
 }
 

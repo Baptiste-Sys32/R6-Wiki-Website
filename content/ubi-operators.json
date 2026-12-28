@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:03:59.746Z",
+  "generatedAt": "2026-12-28T21:02:36.205Z",
   "metadata": {
     "sources": {
       "ubisoft": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/<slug> (downloaded icons+posters; mp4 hotlinked)"
@@ -1814,7 +1814,7 @@
         }
       ],
       "power": {
-        "name": "&quot;Rtila&quot; Electroclaw",
+        "name": "\"Rtila\" Electroclaw",
         "text": "Kaid’s \"Rtila\" Electroclaw can electrify reinforced walls and hatches, barbed wire, and deployable shields, making it tougher for the enemy to breach the Kasbah and any facility he’s tasked with protecting. He enters the field with two of these throwable gadgets. Once they’ve attached themselves to a surface, they each electrify metallic objects within a 0.75 meter radius.",
         "icon": "r6_images/ubi-gadgets/rtila-electroclaw.png",
         "mp4": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/3x2xgD4LJBv0Axols1G5Rt/422c564586a55d900495264f3f2eca1f/operator-video-ability-kaid.mp4",

@@ -338,7 +338,8 @@ function parseOperator(title, wt, seasonCat) {
       }
       return cleanAbility(introParagraph(wt), false);
     })(),
-    realname: stripMarkup(infoboxField(wt, 'realname')).slice(0, 80),
+    // First line only: a malformed next param would otherwise bleed in.
+    realname: stripMarkup(infoboxField(wt, 'realname').split(/\n|\|\|/)[0]).slice(0, 80),
     quote: quoteMatch ? stripMarkup(quoteMatch[1]).slice(0, 200) : '',
     armor: dotCount(infoboxField(wt, 'armor')),
     speed: dotCount(infoboxField(wt, 'speed')),

@@ -1,2 +1,3 @@
-# R6 Siege Wiki redirects (none yet)
-/privacy-policy /privacy-policy.html 200
+# R6 Siege Wiki redirects (none needed).
+# Pages already serves privacy-policy.html at /privacy-policy. A rewrite rule
+# for it makes the page redirect to itself forever.

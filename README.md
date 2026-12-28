@@ -14,7 +14,7 @@ node scripts/build-sitemap.js  # web/data.js -> web/sitemap.xml
 npm run check:data              # freshness gates for data + sitemap
 ```
 
-Current content: 76 operators, 27 maps, 44 seasons (Year 1 – Year 11), 62 weapons, 13 attachments, 15 gadgets.
+Current content: 78 operators, 27 maps, 44 seasons (Year 1 to Year 11), 111 weapons, 17 attachments, 15 gadgets.
 
 ## Preview
 

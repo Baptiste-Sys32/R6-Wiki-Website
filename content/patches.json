@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:43:06.606Z",
+  "generatedAt": "2026-12-28T20:53:02.125Z",
   "metadata": {
     "sources": {
       "liquipedia": "https://liquipedia.net/rainbowsix/ (CC BY-SA 3.0)"
@@ -351,7 +351,7 @@
       "url": "https://liquipedia.net/rainbowsix/8.1.0_Patch"
     },
     {
-      "version": "7.4.2 Patch&#160;",
+      "version": "7.4.2 Patch",
       "latest": false,
       "date": "January 24, 2023",
       "highlights": "Bug fixes Weapon Balancing",

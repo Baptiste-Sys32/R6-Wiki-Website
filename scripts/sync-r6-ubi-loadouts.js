@@ -232,7 +232,7 @@ async function main() {
         try { await ensureFile(p.abilityPoster, mp4Poster, referer); }
         catch (e) { console.warn(`sync-ubi-loadouts: img failed ${slug}:poster (${String(e.message).split('\n')[0]})`); }
       }
-      power = { name: canon(powerRaw.raw), text: p.abilityText, icon: rel, mp4: p.mp4, mp4Poster };
+      power = { name: decodeEntities(canon(powerRaw.raw)), text: p.abilityText, icon: rel, mp4: p.mp4, mp4Poster };
     }
     let reveal = null;
     if (p.youtubeId || p.revealPoster) {

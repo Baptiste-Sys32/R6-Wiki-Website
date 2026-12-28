@@ -86,11 +86,11 @@ function field(block, name) {
 }
 
 function siegeContent(wt) {
-  const m = String(wt).match(/\n==Siege==\n([\s\S]*?)(?=\n==[^=])/);
+  const m = String(wt).match(/\n==[ \t]*Siege[ \t]*==[ \t]*\n([\s\S]*?)(?=\n==[^=])/);
   if (m) return m[1];
   const tab = String(wt).match(/Siege=\s*([\s\S]*?)(?=\|-\||<\/tabber>)/i);
   if (tab) return tab[1];
-  const sm = String(wt).match(/\n==Siege & Mobile==\n([\s\S]*?)(?=\n==[^=])/);
+  const sm = String(wt).match(/\n==[ \t]*Siege & Mobile[ \t]*==[ \t]*\n([\s\S]*?)(?=\n==[^=])/);
   if (sm) return sm[1];
   return '';
 }
@@ -174,7 +174,8 @@ function parseGadget(id, title, wt) {
   }
   const usersRaw = field(siege, 'users');
   const users = [...new Set(
-    usersRaw.split(/<br[^>]*>|\n|,/)
+    // Drop "(Siege, Mobile)" notes first: their comma would split the name.
+    usersRaw.replace(/\([^()\n]*\)(?![^\[]*\]\])/g, '').split(/<br[^>]*>|\n|,/)
       .flatMap((part) => part.split(/(?<=\w)\s*\/\s*(?=\w)/))
       .map((u) => strip(u).replace(/\s*\(.*?\)\s*/g, '').trim())
       .filter((u) => u && !/recruit/i.test(u))

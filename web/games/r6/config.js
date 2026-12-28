@@ -3,8 +3,8 @@
    after engine/, before the game bundle. */
     const META = {
       siteVersion: "0.1.0",
-      gameVersion: "Y11S3",
-      lastSynced: "September 2026",
+      gameVersion: "Y11S4",
+      lastSynced: "December 2026",
       contact: {
         email: "",
         discord: ""

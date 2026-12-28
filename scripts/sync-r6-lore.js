@@ -46,7 +46,10 @@ function decodeEntities(text) {
 function stripMarkup(text) {
   let out = decodeEntities(String(text || ''));
   out = out.replace(/<ref[^>]*>[\s\S]*?<\/ref>/gi, '').replace(/<ref[^/]*\/>/gi, '');
-  out = out.replace(/\[(?:https?:)?\/\/[^\]]*\]/gi, '');
+  // External links keep their label ("[https://... Masterkey]" -> "Masterkey").
+  out = out.replace(/\[(?:https?:)?\/\/[^\]\s]+\s*([^\]]*)\]/gi, '$1');
+  // Main-article pointers are navigation, not prose.
+  out = out.replace(/\{\{CWMain\|(?:\[\[[^\]]*\]\]|[^{}])*\}\}/gi, '');
   for (let i = 0; i < 6; i++) {
     if (!/\{\{[^{}]*\}\}/.test(out)) break;
     out = out.replace(/\{\{Quote\|[^}]*\}\}/gi, '');
@@ -68,7 +71,10 @@ function cleanSection(text) {
     .replace(/\{\|[\s\S]*?\|\}/g, '')
     .split('\n')
     .map((line) => line.trim())
-    .filter((line) => line && !/^={2,}.*={2,}$/.test(line) && !/^[A-Za-z.' ]{1,32}?=$/.test(line))
+    // Tab separators and headings become paragraph breaks; tab labels
+    // ("Original=") drop. Blank lines stay: they ARE the paragraph breaks.
+    .map((line) => (/^\|-\|$/.test(line) || /^={2,}.*={2,}$/.test(line) ? '' : line))
+    .filter((line) => !/^[A-Za-z.' ]{1,32}?=$/.test(line))
     .map((line) => line.replace(/^'{2,3}/, '')
       .replace(/^\|-\|[^=\n]+?=\s*/, '')
       .replace(/^[A-Z][A-Za-z.' ]{1,32}?=\s+(?=[A-Z"“])/, ''))
@@ -78,6 +84,23 @@ function cleanSection(text) {
 function cap(text, n) {
   const t = stripMarkup(cleanSection(text)).replace(/\s+/g, ' ');
   return t.length > n ? t.slice(0, n - 1).trimEnd() + '…' : t;
+}
+
+// Cap prose at a sentence end (paragraph breaks kept), never mid-word.
+function capProse(text, n) {
+  if (text.length <= n) return text;
+  const head = text.slice(0, n);
+  const end = Math.max(...['. ', '." ', '.\n', '."\n', '! ', '? '].map((m) => {
+    const at = head.lastIndexOf(m);
+    return at < 0 ? -1 : at + m.trimEnd().length;
+  }));
+  return (end > n / 2 ? head.slice(0, end) : `${head.slice(0, head.lastIndexOf(' '))}…`).trim();
+}
+
+// Biography sections nest the psychological profile/report, which the page
+// shows in its own section: keep only the prose above that subheading.
+function withoutPsych(wikitext) {
+  return String(wikitext || '').split(/\n={3,}\s*Psych[^=\n]*={3,}/i)[0];
 }
 
 function paras(wikitext, n) {
@@ -128,12 +151,12 @@ async function scrapeFandomOp(op, fandomTitle) {
     }
     return '';
   };
-  const bio = await get(['biography']);
-  out.biography = paras(bio, 6).join('\n\n').slice(0, 4000);
+  const bio = await get(['biography', 'background']);
+  out.biography = capProse(paras(withoutPsych(bio), 30).join('\n\n'), 4000);
   const profile = await get(['psychological profile']);
   out.psychProfile = cap(profile, 800);
   const report = await get(['psychological report']);
-  out.psychReport = paras(report, 8).join('\n\n').slice(0, 3000);
+  out.psychReport = capProse(paras(report, 30).join('\n\n'), 3000);
   const quotes = await get(['quotes']);
   // Banter sections list `* '''[[Op]]'''` headers (no quoted speech) above
   // `** Speaker: "..."` lines. Keep only lines with real quoted speech
@@ -162,13 +185,13 @@ async function scrapeFandomOp(op, fandomTitle) {
     }
     return out;
   })();
-  const howto = paras(noLoadout, 3).join('\n\n').slice(0, 900);
+  const howto = capProse(paras(noLoadout, 3).join('\n\n'), 900);
   const trivia = await get(['trivia']);
   out.howto = howto;
   out.trivia = trivia.split('\n')
     .map((l) => stripMarkup(l.replace(/^\*\s*/, '').replace(/^\|-\|[^=\n]+?=\s*/, '')).replace(/\s+/g, ' ').trim())
     .filter((l) => l.startsWith('*') || l.length > 40)
-    .map((l) => l.replace(/^\*\s*/, ''))
+    .map((l) => l.replace(/^[:*\s]+/, ''))
     .filter((l) => l.length > 20)
     .slice(0, 12);
   return out;
@@ -281,6 +304,7 @@ async function main() {
   console.log(`sync-lore: ubisoft slugs=${ubiSlugs.size}`);
   await sleep(SLEEP_MS);
 
+  const previous = fs.existsSync(LORE_PATH) ? (JSON.parse(fs.readFileSync(LORE_PATH, 'utf8')).entries || {}) : {};
   const entries = {};
   let n = 0;
   for (const op of operators) {
@@ -320,6 +344,16 @@ async function main() {
       psychReport: fandom.psychReport, quotes: fandom.quotes, trivia: fandom.trivia,
       howto: fandom.howto || '',
     };
+    // A failed fetch must never blank good lore: carry the previous value.
+    const prev = previous[op.id] || {};
+    const carried = Object.keys(entries[op.id]).filter((key) => {
+      const value = entries[op.id][key];
+      const empty = value === null || value === '' || (Array.isArray(value) && !value.length);
+      const had = prev[key] && (!Array.isArray(prev[key]) || prev[key].length);
+      if (empty && had) entries[op.id][key] = prev[key];
+      return empty && had;
+    });
+    if (carried.length) console.warn(`sync-lore: carried stale ${op.name}: ${carried.join(', ')}`);
     if (n % 12 === 0) console.log(`sync-lore: ${n}/${operators.length}...`);
   }
 
