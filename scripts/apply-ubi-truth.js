@@ -259,6 +259,35 @@ function applyChanges(list, changes, keyOf) {
   if (left.size) throw new Error(`apply-ubi-truth: unknown entries ${[...left].join(', ')}`);
 }
 
+// Scopes by side, from Ubisoft's designer's notes. Y9S1: the Telescopic is
+// "available only on Attacking DMRs". Y10S3: "Automatic weapons on Defense do
+// not have access" to the Magnified; slug shotguns and DMRs keep it.
+// https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3jBlCdtRBQx2sCjmY2umNu/y9s1-designers-notes
+// https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4czc3hlHtXrd27crELGDcc/y10s3-designers-notes
+const TELESCOPIC = ['Telescopic A', 'Scope 3.0x'];
+const MAGNIFIED = ['Scope 1.5x', 'Scope 2.5x'];
+
+// Sets gun.without = attachments of a shared weapon this operator cannot use.
+function applyAttachmentLimits(operators, weapons) {
+  const byName = new Map(weapons.flatMap((w) => [w.name, ...(w.aliases || [])].map((n) => [norm(n), w])));
+  const left = new Set(Object.entries(WITHOUT_ATTACHMENTS).flatMap(([id, guns]) => Object.keys(guns).map((n) => `${id} ${n}`)));
+  operators.forEach((op) => op.weapons.forEach((gun) => {
+    const weapon = gun.slot !== 'gadget' && byName.get(norm(gun.name));
+    if (!weapon) return;
+    const banned = [...((WITHOUT_ATTACHMENTS[op.id] || {})[weapon.name] || [])];
+    if (banned.length) left.delete(`${op.id} ${weapon.name}`);
+    if (op.side === 'Defender') {
+      banned.push(...TELESCOPIC);
+      if (!['DMR', 'SS'].includes((weapon.damageModel || {}).class)) banned.push(...MAGNIFIED);
+    }
+    const without = banned.filter((n) => (weapon.attachmentsList || []).includes(n));
+    if (!without.length) return;
+    gun.without = without;
+    console.log(`apply-ubi-truth: ${op.name} ${weapon.name} without ${without.join(', ')}`);
+  }));
+  if (left.size) throw new Error(`apply-ubi-truth: no such loadout weapon: ${[...left].join(', ')}`);
+}
+
 function applyProse(id, holders) {
   (PROSE_FIXES[id] || []).forEach(([from, to]) => {
     let found = false;
@@ -286,14 +315,7 @@ function main() {
   const opsDoc = read('operators.json');
   applyLoadouts(opsDoc.operators, read('ubi-operators.json').operators);
   applyChanges(opsDoc.operators, ABILITY_CHANGES, (op) => op.id);
-  for (const [id, byWeapon] of Object.entries(WITHOUT_ATTACHMENTS)) {
-    const op = opsDoc.operators.find((o) => o.id === id);
-    for (const [name, without] of Object.entries(byWeapon)) {
-      const gun = op && op.weapons.find((w) => norm(w.name) === norm(name));
-      if (!gun) throw new Error(`apply-ubi-truth: ${id} has no ${name}`);
-      gun.without = without;
-    }
-  }
+  applyAttachmentLimits(opsDoc.operators, read('weapons.json').weapons);
   const loreDoc = read('lore.json');
   const ubiById = new Map(read('ubi-operators.json').operators.map((u) => [u.opId, u]));
   opsDoc.operators.forEach((op) => {

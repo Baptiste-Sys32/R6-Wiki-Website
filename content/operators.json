@@ -2377,7 +2377,9 @@
           "name": "Mk 14 EBR",
           "image": "r6_images/weapons/r6-aruni-4.png",
           "without": [
-            "Muzzle Brake"
+            "Muzzle Brake",
+            "Telescopic A",
+            "Scope 3.0x"
           ]
         },
         {
@@ -2477,7 +2479,11 @@
         {
           "slot": "primary",
           "name": "MP7",
-          "image": "r6_images/weapons/r6-bandit-3.png"
+          "image": "r6_images/weapons/r6-bandit-3.png",
+          "without": [
+            "Scope 1.5x",
+            "Scope 2.5x"
+          ]
         },
         {
           "slot": "primary",
@@ -2701,7 +2707,11 @@
         {
           "slot": "primary",
           "name": "FMG-9",
-          "image": "r6_images/weapons/r6-denari-4.png"
+          "image": "r6_images/weapons/r6-denari-4.png",
+          "without": [
+            "Scope 1.5x",
+            "Scope 2.5x"
+          ]
         },
         {
           "slot": "secondary",
@@ -2932,7 +2942,11 @@
         {
           "slot": "primary",
           "name": "MP7",
-          "image": "r6_images/weapons/r6-fenrir-3.png"
+          "image": "r6_images/weapons/r6-fenrir-3.png",
+          "without": [
+            "Scope 1.5x",
+            "Scope 2.5x"
+          ]
         },
         {
           "slot": "primary",
@@ -3919,7 +3933,11 @@
         {
           "slot": "primary",
           "name": "FMG-9",
-          "image": "r6_images/weapons/r6-smoke-1.png"
+          "image": "r6_images/weapons/r6-smoke-1.png",
+          "without": [
+            "Scope 1.5x",
+            "Scope 2.5x"
+          ]
         },
         {
           "slot": "secondary",
@@ -4153,7 +4171,11 @@
         {
           "slot": "primary",
           "name": "Spear .308",
-          "image": "r6_images/weapons/r6-thunderbird-4.png"
+          "image": "r6_images/weapons/r6-thunderbird-4.png",
+          "without": [
+            "Scope 1.5x",
+            "Scope 2.5x"
+          ]
         },
         {
           "slot": "primary",
@@ -4225,7 +4247,9 @@
           "name": "AR-15.50",
           "image": "r6_images/weapons/r6-tubar-o-4.png",
           "without": [
-            "Muzzle Brake"
+            "Muzzle Brake",
+            "Telescopic A",
+            "Scope 3.0x"
           ]
         },
         {
@@ -4384,7 +4408,11 @@
         {
           "slot": "primary",
           "name": "AUG A2",
-          "image": "r6_images/weapons/r6-wamai-4.png"
+          "image": "r6_images/weapons/r6-wamai-4.png",
+          "without": [
+            "Scope 1.5x",
+            "Scope 2.5x"
+          ]
         },
         {
           "slot": "primary",
