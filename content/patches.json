@@ -2,14 +2,95 @@
   "generatedAt": "2026-12-28T20:53:02.125Z",
   "metadata": {
     "sources": {
-      "liquipedia": "https://liquipedia.net/rainbowsix/ (CC BY-SA 3.0)"
+      "liquipedia": "https://liquipedia.net/rainbowsix/ (CC BY-SA 3.0)",
+      "ubisoft": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates (patch notes)"
     },
-    "count": 170
+    "count": 180
   },
   "patches": [
     {
-      "version": "11.1.3 Patch",
+      "version": "11.4.1 Patch",
+      "date": "December 15, 2026",
+      "highlights": "Osa & Flores Buffs Thorn Loadout Update Faster PC Boot Time Bug Fixes",
       "latest": true,
+      "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/1nbdKLg2LMwkBmEtiWcQMr/y11s41-patch-notes",
+      "source": "ubisoft"
+    },
+    {
+      "version": "Operation Vital Signal",
+      "date": "December 1, 2026",
+      "highlights": "Doc Remaster New Weapon: MBZ-19 Thunderbird Buffs ACS12 & TCSG12 Nerfs Ranked Update",
+      "latest": false,
+      "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2cTl5xJwzbwVnmhlz18dbd/y11s4-designers-notes",
+      "source": "ubisoft"
+    },
+    {
+      "version": "11.3.3 Patch",
+      "date": "November 3, 2026",
+      "highlights": "Aruni Refinement Mk 14 EBR Damage Update Refinement Changes",
+      "latest": false,
+      "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4siIATxV2PVpuSsBbTPB1t/y11s33-patch-notes",
+      "source": "ubisoft"
+    },
+    {
+      "version": "11.3.2 Patch",
+      "date": "October 13, 2026",
+      "highlights": "Noor Buffs Valkyrie Loadout Update: Glaive-12 Tachanka, Capitão & Osa Buffs Solid Snake Balancing",
+      "latest": false,
+      "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/5K9s4APinlQlVsMNoMwR1Z/y11s32-patch-notes",
+      "source": "ubisoft"
+    },
+    {
+      "version": "11.3.1 Patch",
+      "date": "September 23, 2026",
+      "highlights": "Refinement Changes: Buck, Castle, Fenrir, Maestro, Sledge & Thermite M1014 & SPAS-15 Buffs Bug Fixes",
+      "latest": false,
+      "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3WMly2DNZqv1GpUK9GNGm5/y11s31-patch-notes",
+      "source": "ubisoft"
+    },
+    {
+      "version": "Operation Split Fire",
+      "date": "September 1, 2026",
+      "highlights": "New Operator: Noor Dokkaebi Loadout Update",
+      "latest": false,
+      "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/6HzsdnbOYovXelORy4mB7z/y11s3-patch-notes-addendum",
+      "source": "ubisoft"
+    },
+    {
+      "version": "11.2.3 Patch",
+      "date": "August 4, 2026",
+      "highlights": "Hibana, Maverick, Fuze, Oryx & Mute Buffs Impact EMP Grenade Buff Reaper MK2 Recoil Update Bug Fixes",
+      "latest": false,
+      "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2EIn06EmkAIG7su2fpITue/y11s23-patch-notes",
+      "source": "ubisoft"
+    },
+    {
+      "version": "11.2.2 Patch",
+      "date": "July 14, 2026",
+      "highlights": "Wamai Buffs & Loadout Update Dokkaebi Balancing 416-C Recoil Update Mouse & Keyboard on Console",
+      "latest": false,
+      "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3IoMKS8f3AHlOwBQXfiytt/y11s22-midseason-patch-notes",
+      "source": "ubisoft"
+    },
+    {
+      "version": "11.2.1 Patch",
+      "date": "June 23, 2026",
+      "highlights": "Dokkaebi & Thorn Balancing Sens, IQ & Finka Refinements Bug Fixes",
+      "latest": false,
+      "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/7tAny5W9p4yrHmIiH51noI/y11s21-patch-notes",
+      "source": "ubisoft"
+    },
+    {
+      "version": "Operation System Override",
+      "date": "June 2, 2026",
+      "highlights": "Dokkaebi Remaster New Weapon: XK23 New Map: Calypso Casino Ranked 3.0",
+      "latest": false,
+      "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/5wSBB6xoqdH6slG1Pr3mbA/y11s2-patch-notes-addendum",
+      "source": "ubisoft"
+    },
+    {
+      "version": "11.1.3 Patch",
+      "latest": false,
       "date": "May 5, 2026",
       "highlights": "Operator Balancing Weapon Balancing Bug Fixes",
       "url": "https://liquipedia.net/rainbowsix/11.1.3_Patch"

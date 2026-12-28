@@ -507,7 +507,16 @@ function main() {
       if (canon && !renderByWeapon[canon]) renderByWeapon[canon] = w.image;
     });
   });
-  const weaponsWithImages = weapons.map((w) => ({ ...w, image: w.art || renderByWeapon[w.name] || null }));
+  // "Used by" lists follow the operator loadouts, so both sides of the
+  // site always agree (the wiki's own user lists lag behind them).
+  const weaponUsers = {};
+  const gadgetUsers = {};
+  emittedOperators.forEach((op) => (op.weapons || []).forEach((w) => {
+    const add = (map, key) => { if (key && !(map[key] = map[key] || []).includes(op.name)) map[key].push(op.name); };
+    if (w.slot !== 'gadget') add(weaponUsers, byNorm[norm2(w.name)]);
+    add(gadgetUsers, w.gadgetId || looseGadget(w.name)); // GONNE-6 is both
+  }));
+  const weaponsWithImages = weapons.map((w) => ({ ...w, users: weaponUsers[w.name] || [], image: w.art || renderByWeapon[w.name] || null }));
   const missingRenders = [];
   weaponsWithImages.forEach((w) => {
     if (!w.image) return;
@@ -516,7 +525,7 @@ function main() {
   if (missingRenders.length) throw new Error(`weapon renders missing:\n- ${missingRenders.join('\n- ')}`);
   console.log(`build-data: weapon renders ok (${Object.keys(renderByWeapon).length}/${weapons.length}).`);
   const weaponsOutput = `var R6_WEAPONS = ${JSON.stringify({ weapons: weaponsWithImages, attachments, aliases: byNorm })};\n`;
-  const gadgetsOutput = `var R6_GADGETS = ${JSON.stringify({ gadgets })};\n`;
+  const gadgetsOutput = `var R6_GADGETS = ${JSON.stringify({ gadgets: gadgets.map((g) => ({ ...g, users: gadgetUsers[g.id] || [] })) })};\n`;
   const patchesOutput = `var R6_PATCHES = ${JSON.stringify({ patches })};\n`;
   const videosOutput = `var R6_VIDEOS = ${JSON.stringify({ entries: videos })};\n`;
   const ubiGunsOutput = `var R6_UBI_GUNS = ${JSON.stringify({ guns: (ubiGunsDoc && ubiGunsDoc.guns) || {} })};\n`;

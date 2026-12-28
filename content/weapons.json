@@ -88,11 +88,11 @@
       "name": "M1014",
       "type": "Shotgun",
       "fire": "",
-      "damage": 28,
+      "damage": 30,
       "damageModel": {
         "mode": "class",
         "class": "SG",
-        "base": 28,
+        "base": 30,
         "extended": false
       },
       "ttk": {
@@ -6395,12 +6395,12 @@
       "name": "SPAS-15",
       "type": "Shotgun",
       "fire": "",
-      "damage": 30,
+      "damage": 26,
       "damageModel": {
         "mode": "ranged",
         "pellets": 8,
         "close": {
-          "dmg": 30,
+          "dmg": 26,
           "range": [
             0,
             6

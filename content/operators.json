@@ -27,7 +27,7 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Breach Charge",
+          "name": "Stun Grenade",
           "image": null
         },
         {
@@ -71,12 +71,12 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Hard Breach Charge",
+          "name": "Stun Grenade",
           "image": null
         },
         {
           "slot": "gadget",
-          "name": "Stun Grenade",
+          "name": "Hard Breach Charge",
           "image": null
         },
         {
@@ -91,18 +91,18 @@
         },
         {
           "slot": "secondary",
-          "name": "ITA12S",
-          "image": "r6_images/weapons/r6-amaru-5.png"
-        },
-        {
-          "slot": "secondary",
           "name": "GONNE-6",
           "image": "r6_images/weapons/r6-amaru-6.png"
         },
         {
           "slot": "secondary",
-          "name": "SMG11",
+          "name": "SMG-11",
           "image": null
+        },
+        {
+          "slot": "secondary",
+          "name": "ITA12S",
+          "image": "r6_images/weapons/r6-amaru-5.png"
         }
       ]
     },
@@ -145,13 +145,13 @@
         },
         {
           "slot": "secondary",
-          "name": "M45 MEUSOC",
-          "image": "r6_images/weapons/r6-ash-5.png"
+          "name": "5.7 USG",
+          "image": "r6_images/weapons/r6-ash-6.png"
         },
         {
           "slot": "secondary",
-          "name": "5.7 USG",
-          "image": "r6_images/weapons/r6-ash-6.png"
+          "name": "M45 MEUSOC",
+          "image": "r6_images/weapons/r6-ash-5.png"
         }
       ]
     },
@@ -174,26 +174,21 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Frag Grenade",
-          "image": null
-        },
-        {
-          "slot": "gadget",
           "name": "Claymore",
           "image": null
         },
         {
-          "slot": "primary",
-          "name": "H.U.L.L. Adaptable Shield",
+          "slot": "gadget",
+          "name": "Frag Grenade",
           "image": null
         },
         {
-          "slot": "secondary",
+          "slot": "primary",
           "name": "Mk17 CQB",
           "image": "r6_images/weapons/r6-blackbeard-4.png"
         },
         {
-          "slot": "secondary",
+          "slot": "primary",
           "name": "SR-25",
           "image": "r6_images/weapons/r6-blackbeard-5.png"
         }
@@ -277,7 +272,7 @@
         },
         {
           "slot": "secondary",
-          "name": "USP 40",
+          "name": "USP40",
           "image": null
         },
         {
@@ -365,13 +360,13 @@
         },
         {
           "slot": "primary",
-          "name": "PARA-308",
-          "image": "r6_images/weapons/r6-capit-o-4.png"
+          "name": "M249",
+          "image": "r6_images/weapons/r6-capit-o-5.png"
         },
         {
           "slot": "primary",
-          "name": "M249",
-          "image": "r6_images/weapons/r6-capit-o-5.png"
+          "name": "PARA-308",
+          "image": "r6_images/weapons/r6-capit-o-4.png"
         },
         {
           "slot": "primary",
@@ -380,13 +375,13 @@
         },
         {
           "slot": "secondary",
-          "name": "PRB92",
-          "image": "r6_images/weapons/r6-capit-o-7.png"
+          "name": "GONNE-6",
+          "image": "r6_images/weapons/r6-capit-o-8.png"
         },
         {
           "slot": "secondary",
-          "name": "GONNE-6",
-          "image": "r6_images/weapons/r6-capit-o-8.png"
+          "name": "PRB92",
+          "image": "r6_images/weapons/r6-capit-o-7.png"
         }
       ]
     },
@@ -458,18 +453,18 @@
         },
         {
           "slot": "gadget",
-          "name": "Impact EMP Grenade",
+          "name": "Breach Charge",
           "image": null
-        },
-        {
-          "slot": "primary",
-          "name": "Mk 14 EBR",
-          "image": "r6_images/weapons/r6-dokkaebi-3.png"
         },
         {
           "slot": "primary",
           "name": "BOSG.12.2",
           "image": "r6_images/weapons/r6-dokkaebi-4.png"
+        },
+        {
+          "slot": "primary",
+          "name": "Mk 14 EBR",
+          "image": "r6_images/weapons/r6-dokkaebi-3.png"
         },
         {
           "slot": "primary",
@@ -512,6 +507,11 @@
       "weapons": [
         {
           "slot": "gadget",
+          "name": "Frag Grenade",
+          "image": null
+        },
+        {
+          "slot": "gadget",
           "name": "Smoke Grenade",
           "image": null
         },
@@ -519,16 +519,6 @@
           "slot": "gadget",
           "name": "Stun Grenade",
           "image": null
-        },
-        {
-          "slot": "gadget",
-          "name": "Frag Grenade",
-          "image": null
-        },
-        {
-          "slot": "primary",
-          "name": "Spear .308",
-          "image": "r6_images/weapons/r6-finka-4.png"
         },
         {
           "slot": "primary",
@@ -541,14 +531,19 @@
           "image": "r6_images/weapons/r6-finka-6.png"
         },
         {
-          "slot": "secondary",
-          "name": "PMM",
-          "image": "r6_images/weapons/r6-finka-7.png"
+          "slot": "primary",
+          "name": "Spear .308",
+          "image": "r6_images/weapons/r6-finka-4.png"
         },
         {
           "slot": "secondary",
           "name": "GSh-18",
           "image": "r6_images/weapons/r6-finka-8.png"
+        },
+        {
+          "slot": "secondary",
+          "name": "PMM",
+          "image": "r6_images/weapons/r6-finka-7.png"
         }
       ]
     },
@@ -596,10 +591,19 @@
         },
         {
           "slot": "secondary",
-          "name": "GSH-18",
+          "name": "GSh-18",
           "image": "r6_images/weapons/r6-flores-6.png"
         }
-      ]
+      ],
+      "gadgetNotes": {
+        "version": "Y11S4.1",
+        "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/1nbdKLg2LMwkBmEtiWcQMr/y11s41-patch-notes",
+        "items": [
+          "Reaches maximum speed in 2.2 seconds (was 11).",
+          "Maximum environment destruction range: 4 m (was 3 m).",
+          "Maximum damage range: 2 m (was 1.5 m)."
+        ]
+      }
     },
     {
       "id": "r6-fuze",
@@ -635,8 +639,8 @@
         },
         {
           "slot": "primary",
-          "name": "Ballistic Shield",
-          "image": "r6_images/weapons/r6-fuze-4.png"
+          "name": "AK-12",
+          "image": "r6_images/weapons/r6-fuze-6.png"
         },
         {
           "slot": "primary",
@@ -645,8 +649,8 @@
         },
         {
           "slot": "primary",
-          "name": "AK-12",
-          "image": "r6_images/weapons/r6-fuze-6.png"
+          "name": "Ballistic Shield",
+          "image": "r6_images/weapons/r6-fuze-4.png"
         },
         {
           "slot": "secondary",
@@ -738,12 +742,12 @@
         },
         {
           "slot": "gadget",
-          "name": "Impact EMP Grenade",
+          "name": "Frag Grenade",
           "image": null
         },
         {
           "slot": "gadget",
-          "name": "Frag Grenade x 2",
+          "name": "Impact EMP Grenade",
           "image": null
         },
         {
@@ -758,13 +762,13 @@
         },
         {
           "slot": "secondary",
-          "name": "SDP 9mm",
-          "image": "r6_images/weapons/r6-gridlock-6.png"
+          "name": "Super Shorty",
+          "image": "r6_images/weapons/r6-gridlock-7.png"
         },
         {
           "slot": "secondary",
-          "name": "Super Shorty",
-          "image": "r6_images/weapons/r6-gridlock-7.png"
+          "name": "SDP 9mm",
+          "image": "r6_images/weapons/r6-gridlock-6.png"
         }
       ]
     },
@@ -787,7 +791,7 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Impact EMP Grenade",
+          "name": "Claymore",
           "image": null
         },
         {
@@ -797,8 +801,13 @@
         },
         {
           "slot": "gadget",
-          "name": "Claymore",
+          "name": "Impact EMP Grenade",
           "image": null
+        },
+        {
+          "slot": "primary",
+          "name": "552 Commando",
+          "image": "r6_images/weapons/r6-grim-5.png"
         },
         {
           "slot": "primary",
@@ -806,9 +815,9 @@
           "image": "r6_images/weapons/r6-grim-4.png"
         },
         {
-          "slot": "primary",
-          "name": "552 Commando",
-          "image": "r6_images/weapons/r6-grim-5.png"
+          "slot": "secondary",
+          "name": "Bailiff 410",
+          "image": null
         },
         {
           "slot": "secondary",
@@ -836,18 +845,18 @@
       "weapons": [
         {
           "slot": "gadget",
+          "name": "Breach Charge",
+          "image": null
+        },
+        {
+          "slot": "gadget",
           "name": "Stun Grenade",
           "image": null
         },
         {
           "slot": "gadget",
-          "name": "Breach Charge",
+          "name": "Claymore",
           "image": null
-        },
-        {
-          "slot": "primary",
-          "name": "Type-89",
-          "image": "r6_images/weapons/r6-hibana-3.png"
         },
         {
           "slot": "primary",
@@ -856,18 +865,23 @@
         },
         {
           "slot": "primary",
+          "name": "Type-89",
+          "image": "r6_images/weapons/r6-hibana-3.png"
+        },
+        {
+          "slot": "primary",
           "name": "PMR90A2",
           "image": "r6_images/weapons/r6-hibana-5.png"
         },
         {
           "slot": "secondary",
-          "name": "P229",
-          "image": "r6_images/weapons/r6-hibana-6.png"
+          "name": "Bearing 9",
+          "image": "r6_images/weapons/r6-hibana-7.png"
         },
         {
           "slot": "secondary",
-          "name": "Bearing 9",
-          "image": "r6_images/weapons/r6-hibana-7.png"
+          "name": "P229",
+          "image": "r6_images/weapons/r6-hibana-6.png"
         }
       ]
     },
@@ -890,7 +904,7 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "EMP Grenade",
+          "name": "Impact EMP Grenade",
           "image": null
         },
         {
@@ -910,13 +924,13 @@
         },
         {
           "slot": "secondary",
-          "name": "Mk1 9mm",
-          "image": "r6_images/weapons/r6-iana-5.png"
+          "name": "GONNE-6",
+          "image": "r6_images/weapons/r6-iana-6.png"
         },
         {
           "slot": "secondary",
-          "name": "GONNE-6",
-          "image": "r6_images/weapons/r6-iana-6.png"
+          "name": "Mk1 9mm",
+          "image": "r6_images/weapons/r6-iana-5.png"
         }
       ]
     },
@@ -944,12 +958,12 @@
         },
         {
           "slot": "gadget",
-          "name": "Claymore",
+          "name": "Frag Grenade",
           "image": null
         },
         {
           "slot": "gadget",
-          "name": "Frag Grenade",
+          "name": "Claymore",
           "image": null
         },
         {
@@ -1002,6 +1016,11 @@
           "image": null
         },
         {
+          "slot": "gadget",
+          "name": "Frag Grenade",
+          "image": null
+        },
+        {
           "slot": "primary",
           "name": "C7E",
           "image": "r6_images/weapons/r6-jackal-3.png"
@@ -1018,13 +1037,13 @@
         },
         {
           "slot": "secondary",
-          "name": "ITA12S",
-          "image": "r6_images/weapons/r6-jackal-6.png"
+          "name": "USP40",
+          "image": "r6_images/weapons/r6-jackal-7.png"
         },
         {
           "slot": "secondary",
-          "name": "USP40",
-          "image": "r6_images/weapons/r6-jackal-7.png"
+          "name": "ITA12S",
+          "image": "r6_images/weapons/r6-jackal-6.png"
         }
       ]
     },
@@ -1056,19 +1075,24 @@
           "image": null
         },
         {
+          "slot": "gadget",
+          "name": "Smoke Grenade",
+          "image": null
+        },
+        {
           "slot": "primary",
           "name": "CSRX 300",
           "image": "r6_images/weapons/r6-kali-3.png"
         },
         {
           "slot": "secondary",
-          "name": "C75 Auto",
-          "image": "r6_images/weapons/r6-kali-4.png"
+          "name": "SPSMG9",
+          "image": "r6_images/weapons/r6-kali-5.png"
         },
         {
           "slot": "secondary",
-          "name": "SPSMG9",
-          "image": "r6_images/weapons/r6-kali-5.png"
+          "name": "C75 Auto",
+          "image": "r6_images/weapons/r6-kali-4.png"
         },
         {
           "slot": "secondary",
@@ -1096,11 +1120,6 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Stun Grenade",
-          "image": null
-        },
-        {
-          "slot": "gadget",
           "name": "Claymore",
           "image": null
         },
@@ -1110,9 +1129,9 @@
           "image": null
         },
         {
-          "slot": "primary",
-          "name": "V308",
-          "image": "r6_images/weapons/r6-lion-4.png"
+          "slot": "gadget",
+          "name": "Stun Grenade",
+          "image": null
         },
         {
           "slot": "primary",
@@ -1125,14 +1144,19 @@
           "image": "r6_images/weapons/r6-lion-6.png"
         },
         {
-          "slot": "secondary",
-          "name": "P9",
-          "image": "r6_images/weapons/r6-lion-7.png"
+          "slot": "primary",
+          "name": "V308",
+          "image": "r6_images/weapons/r6-lion-4.png"
         },
         {
           "slot": "secondary",
           "name": "LFP586",
           "image": "r6_images/weapons/r6-lion-8.png"
+        },
+        {
+          "slot": "secondary",
+          "name": "P9",
+          "image": "r6_images/weapons/r6-lion-7.png"
         }
       ]
     },
@@ -1165,7 +1189,7 @@
         },
         {
           "slot": "gadget",
-          "name": "Frag grenade",
+          "name": "Frag Grenade",
           "image": null
         },
         {
@@ -1185,7 +1209,12 @@
         },
         {
           "slot": "secondary",
-          "name": "Reaper Mk2",
+          "name": "C75 Auto",
+          "image": null
+        },
+        {
+          "slot": "secondary",
+          "name": "Reaper MK2",
           "image": null
         }
       ]
@@ -1278,13 +1307,13 @@
         },
         {
           "slot": "secondary",
-          "name": ".44 Mag Semi-Auto",
-          "image": "r6_images/weapons/r6-nomad-5.png"
+          "name": "PRB92",
+          "image": "r6_images/weapons/r6-nomad-6.png"
         },
         {
           "slot": "secondary",
-          "name": "PRB92",
-          "image": "r6_images/weapons/r6-nomad-6.png"
+          "name": ".44 Mag Semi-Auto",
+          "image": "r6_images/weapons/r6-nomad-5.png"
         }
       ]
     },
@@ -1307,12 +1336,12 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Frag Grenades",
+          "name": "Hard Breach Charge",
           "image": null
         },
         {
           "slot": "gadget",
-          "name": "Hard Breach Charge",
+          "name": "Frag Grenade",
           "image": null
         },
         {
@@ -1394,7 +1423,14 @@
           "name": "PMM",
           "image": "r6_images/weapons/r6-osa-6.png"
         }
-      ]
+      ],
+      "gadgetNotes": {
+        "version": "Y11S4.1",
+        "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/1nbdKLg2LMwkBmEtiWcQMr/y11s41-patch-notes",
+        "items": [
+          "Carries 3 Talon-8 Shields (was 2)."
+        ]
+      }
     },
     {
       "id": "r6-ram",
@@ -1415,23 +1451,23 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Stun Grenade",
-          "image": null
-        },
-        {
-          "slot": "gadget",
           "name": "Smoke Grenade",
           "image": null
         },
         {
-          "slot": "primary",
-          "name": "R4-C",
-          "image": "r6_images/weapons/r6-ram-3.png"
+          "slot": "gadget",
+          "name": "Stun Grenade",
+          "image": null
         },
         {
           "slot": "primary",
           "name": "LMG-E",
           "image": "r6_images/weapons/r6-ram-4.png"
+        },
+        {
+          "slot": "primary",
+          "name": "R4-C",
+          "image": "r6_images/weapons/r6-ram-3.png"
         },
         {
           "slot": "secondary",
@@ -1484,7 +1520,7 @@
         },
         {
           "slot": "secondary",
-          "name": "Reaper Mk2",
+          "name": "Reaper MK2",
           "image": null
         },
         {
@@ -1513,11 +1549,6 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Hard Breach Charge",
-          "image": null
-        },
-        {
-          "slot": "gadget",
           "name": "Claymore",
           "image": null
         },
@@ -1527,14 +1558,19 @@
           "image": null
         },
         {
-          "slot": "primary",
-          "name": "POF-9",
+          "slot": "gadget",
+          "name": "Hard Breach Charge",
           "image": null
         },
         {
           "slot": "primary",
           "name": "417",
           "image": "r6_images/weapons/r6-sens-5.png"
+        },
+        {
+          "slot": "primary",
+          "name": "POF-9",
+          "image": null
         },
         {
           "slot": "primary",
@@ -1582,13 +1618,13 @@
         },
         {
           "slot": "primary",
-          "name": "M590A1",
-          "image": "r6_images/weapons/r6-sledge-1.png"
+          "name": "L85A2",
+          "image": "r6_images/weapons/r6-sledge-2.png"
         },
         {
           "slot": "primary",
-          "name": "L85A2",
-          "image": "r6_images/weapons/r6-sledge-2.png"
+          "name": "M590A1",
+          "image": "r6_images/weapons/r6-sledge-1.png"
         },
         {
           "slot": "secondary",
@@ -1597,7 +1633,7 @@
         },
         {
           "slot": "secondary",
-          "name": "Reaper Mk2",
+          "name": "Reaper MK2",
           "image": null
         }
       ]
@@ -1622,17 +1658,7 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Breach Charge",
-          "image": null
-        },
-        {
-          "slot": "gadget",
-          "name": "Smoke Grenade",
-          "image": null
-        },
-        {
-          "slot": "gadget",
-          "name": "Impact EMP Grenade",
+          "name": "Frag Grenade",
           "image": null
         },
         {
@@ -1642,7 +1668,17 @@
         },
         {
           "slot": "gadget",
-          "name": "Frag Grenade",
+          "name": "Impact EMP Grenade",
+          "image": null
+        },
+        {
+          "slot": "gadget",
+          "name": "Smoke Grenade",
+          "image": null
+        },
+        {
+          "slot": "gadget",
+          "name": "Breach Charge",
           "image": null
         },
         {
@@ -1681,12 +1717,12 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Claymore",
+          "name": "Breach Charge",
           "image": null
         },
         {
           "slot": "gadget",
-          "name": "Breach Charge",
+          "name": "Claymore",
           "image": null
         },
         {
@@ -1703,6 +1739,11 @@
           "slot": "primary",
           "name": "M590A1",
           "image": "r6_images/weapons/r6-thatcher-5.png"
+        },
+        {
+          "slot": "primary",
+          "name": "PMR90A2",
+          "image": null
         },
         {
           "slot": "secondary",
@@ -1730,13 +1771,18 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Stun Grenade",
+          "name": "Smoke Grenade",
           "image": null
         },
         {
           "slot": "gadget",
-          "name": "Smoke Grenade",
+          "name": "Stun Grenade",
           "image": null
+        },
+        {
+          "slot": "primary",
+          "name": "556XI",
+          "image": "r6_images/weapons/r6-thermite-4.png"
         },
         {
           "slot": "primary",
@@ -1744,19 +1790,14 @@
           "image": "r6_images/weapons/r6-thermite-3.png"
         },
         {
-          "slot": "primary",
-          "name": "556xi",
-          "image": "r6_images/weapons/r6-thermite-4.png"
+          "slot": "secondary",
+          "name": "5.7 USG",
+          "image": "r6_images/weapons/r6-thermite-6.png"
         },
         {
           "slot": "secondary",
           "name": "M45 MEUSOC",
           "image": "r6_images/weapons/r6-thermite-5.png"
-        },
-        {
-          "slot": "secondary",
-          "name": "5.7 USG",
-          "image": "r6_images/weapons/r6-thermite-6.png"
         },
         {
           "slot": "secondary",
@@ -1887,23 +1928,23 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Claymore",
-          "image": null
-        },
-        {
-          "slot": "gadget",
           "name": "Hard Breach Charge",
           "image": null
         },
         {
-          "slot": "primary",
-          "name": "SC3000K",
-          "image": "r6_images/weapons/r6-zero-3.png"
+          "slot": "gadget",
+          "name": "Claymore",
+          "image": null
         },
         {
           "slot": "primary",
           "name": "MP7",
           "image": "r6_images/weapons/r6-zero-4.png"
+        },
+        {
+          "slot": "primary",
+          "name": "SC3000K",
+          "image": "r6_images/weapons/r6-zero-3.png"
         },
         {
           "slot": "secondary",
@@ -1936,12 +1977,12 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Breach Charge",
+          "name": "Claymore",
           "image": null
         },
         {
           "slot": "gadget",
-          "name": "Claymore",
+          "name": "Hard Breach Charge",
           "image": null
         },
         {
@@ -2029,12 +2070,12 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Barbed Wire",
+          "name": "Bulletproof Camera",
           "image": null
         },
         {
           "slot": "gadget",
-          "name": "Bulletproof Camera",
+          "name": "Barbed Wire",
           "image": null
         },
         {
@@ -2073,12 +2114,12 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Barbed Wire",
+          "name": "Impact Grenade",
           "image": null
         },
         {
           "slot": "gadget",
-          "name": "Impact Grenade",
+          "name": "Barbed Wire",
           "image": null
         },
         {
@@ -2093,7 +2134,7 @@
         },
         {
           "slot": "secondary",
-          "name": "D50",
+          "name": "D-50",
           "image": "r6_images/weapons/r6-azami-5.png"
         }
       ]
@@ -2137,13 +2178,13 @@
         },
         {
           "slot": "secondary",
-          "name": "Keratos .357",
-          "image": "r6_images/weapons/r6-bandit-5.png"
+          "name": "P12",
+          "image": "r6_images/weapons/r6-bandit-6.png"
         },
         {
           "slot": "secondary",
-          "name": "P12",
-          "image": "r6_images/weapons/r6-bandit-6.png"
+          "name": "Keratos .357",
+          "image": "r6_images/weapons/r6-bandit-5.png"
         }
       ]
     },
@@ -2166,12 +2207,12 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Bulletproof Camera",
+          "name": "Proximity Alarm",
           "image": null
         },
         {
           "slot": "gadget",
-          "name": "Proximity Alarm",
+          "name": "Bulletproof Camera",
           "image": null
         },
         {
@@ -2193,6 +2234,11 @@
           "slot": "secondary",
           "name": "Super Shorty",
           "image": "r6_images/weapons/r6-castle-6.png"
+        },
+        {
+          "slot": "secondary",
+          "name": "M45 MEUSOC",
+          "image": null
         }
       ]
     },
@@ -2215,12 +2261,12 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Impact Grenade",
+          "name": "Proximity Alarm",
           "image": null
         },
         {
           "slot": "gadget",
-          "name": "Proximity Alarm",
+          "name": "Impact Grenade",
           "image": null
         },
         {
@@ -2264,12 +2310,12 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Impact Grenade",
+          "name": "Barbed Wire",
           "image": null
         },
         {
           "slot": "gadget",
-          "name": "Barbed Wire",
+          "name": "Impact Grenade",
           "image": null
         },
         {
@@ -2284,13 +2330,13 @@
         },
         {
           "slot": "secondary",
-          "name": "Super Shorty",
-          "image": "r6_images/weapons/r6-clash-5.png"
+          "name": "SPSMG9",
+          "image": "r6_images/weapons/r6-clash-6.png"
         },
         {
           "slot": "secondary",
-          "name": "SPSMG9",
-          "image": "r6_images/weapons/r6-clash-6.png"
+          "name": "Super Shorty",
+          "image": "r6_images/weapons/r6-clash-5.png"
         }
       ]
     },
@@ -2338,7 +2384,7 @@
         },
         {
           "slot": "secondary",
-          "name": "P226 Mk25",
+          "name": "P226 Mk 25",
           "image": null
         }
       ]
@@ -2362,18 +2408,13 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Barbed Wire",
-          "image": null
-        },
-        {
-          "slot": "gadget",
           "name": "Bulletproof Camera",
           "image": null
         },
         {
-          "slot": "primary",
-          "name": "SG-CQB",
-          "image": "r6_images/weapons/r6-doc-3.png"
+          "slot": "gadget",
+          "name": "Barbed Wire",
+          "image": null
         },
         {
           "slot": "primary",
@@ -2384,6 +2425,11 @@
           "slot": "primary",
           "name": "P90",
           "image": "r6_images/weapons/r6-doc-5.png"
+        },
+        {
+          "slot": "primary",
+          "name": "SG-CQB",
+          "image": "r6_images/weapons/r6-doc-3.png"
         },
         {
           "slot": "secondary",
@@ -2431,23 +2477,23 @@
         },
         {
           "slot": "primary",
-          "name": "SuperNova",
-          "image": "r6_images/weapons/r6-echo-3.png"
-        },
-        {
-          "slot": "primary",
           "name": "MP5SD",
           "image": "r6_images/weapons/r6-echo-4.png"
         },
         {
-          "slot": "secondary",
-          "name": "P229",
-          "image": "r6_images/weapons/r6-echo-5.png"
+          "slot": "primary",
+          "name": "SuperNova",
+          "image": "r6_images/weapons/r6-echo-3.png"
         },
         {
           "slot": "secondary",
           "name": "Bearing 9",
           "image": "r6_images/weapons/r6-echo-6.png"
+        },
+        {
+          "slot": "secondary",
+          "name": "P229",
+          "image": "r6_images/weapons/r6-echo-5.png"
         }
       ]
     },
@@ -2519,12 +2565,12 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Observation Blocker",
+          "name": "Bulletproof Camera",
           "image": null
         },
         {
           "slot": "gadget",
-          "name": "Bulletproof Camera",
+          "name": "Observation Blocker",
           "image": null
         },
         {
@@ -2686,13 +2732,13 @@
         },
         {
           "slot": "secondary",
-          "name": "P-10C",
-          "image": "r6_images/weapons/r6-j-ger-6.png"
+          "name": "P12",
+          "image": "r6_images/weapons/r6-j-ger-7.png"
         },
         {
           "slot": "secondary",
-          "name": "P12",
-          "image": "r6_images/weapons/r6-j-ger-7.png"
+          "name": "P-10C",
+          "image": "r6_images/weapons/r6-j-ger-6.png"
         }
       ]
     },
@@ -2769,17 +2815,17 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Bulletproof Camera",
-          "image": null
-        },
-        {
-          "slot": "gadget",
           "name": "Barbed Wire",
           "image": null
         },
         {
+          "slot": "gadget",
+          "name": "Bulletproof Camera",
+          "image": null
+        },
+        {
           "slot": "primary",
-          "name": "9x19VSN",
+          "name": "9×19VSN",
           "image": "r6_images/weapons/r6-kapkan-3.png"
         },
         {
@@ -2887,13 +2933,13 @@
         },
         {
           "slot": "secondary",
-          "name": "Bailiff 410",
-          "image": "r6_images/weapons/r6-maestro-6.png"
+          "name": "Keratos .357",
+          "image": "r6_images/weapons/r6-maestro-7.png"
         },
         {
           "slot": "secondary",
-          "name": "Keratos .357",
-          "image": "r6_images/weapons/r6-maestro-7.png"
+          "name": "Bailiff 410",
+          "image": "r6_images/weapons/r6-maestro-6.png"
         }
       ]
     },
@@ -2916,12 +2962,12 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Impact Grenade",
+          "name": "Bulletproof Camera",
           "image": null
         },
         {
           "slot": "gadget",
-          "name": "Bulletproof Camera",
+          "name": "Impact Grenade",
           "image": null
         },
         {
@@ -2936,13 +2982,13 @@
         },
         {
           "slot": "secondary",
-          "name": "RG15",
-          "image": "r6_images/weapons/r6-melusi-5.png"
+          "name": "ITA12S",
+          "image": "r6_images/weapons/r6-melusi-6.png"
         },
         {
           "slot": "secondary",
-          "name": "ITA12S",
-          "image": "r6_images/weapons/r6-melusi-6.png"
+          "name": "RG15",
+          "image": "r6_images/weapons/r6-melusi-5.png"
         }
       ]
     },
@@ -2985,13 +3031,13 @@
         },
         {
           "slot": "secondary",
-          "name": "ITA12S",
-          "image": "r6_images/weapons/r6-mira-5.png"
+          "name": "USP40",
+          "image": "r6_images/weapons/r6-mira-6.png"
         },
         {
           "slot": "secondary",
-          "name": "USP40",
-          "image": "r6_images/weapons/r6-mira-6.png"
+          "name": "ITA12S",
+          "image": "r6_images/weapons/r6-mira-5.png"
         }
       ]
     },
@@ -3019,12 +3065,12 @@
         },
         {
           "slot": "gadget",
-          "name": "Impact Grenade",
+          "name": "Nitro Cell",
           "image": null
         },
         {
           "slot": "gadget",
-          "name": "Nitro Cell",
+          "name": "Impact Grenade",
           "image": null
         },
         {
@@ -3068,12 +3114,12 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Nitro Cell",
+          "name": "Bulletproof Camera",
           "image": null
         },
         {
           "slot": "gadget",
-          "name": "Bulletproof Camera",
+          "name": "Nitro Cell",
           "image": null
         },
         {
@@ -3176,13 +3222,13 @@
         },
         {
           "slot": "primary",
-          "name": "T-5 SMG",
-          "image": "r6_images/weapons/r6-oryx-3.png"
+          "name": "SPAS-12",
+          "image": "r6_images/weapons/r6-oryx-4.png"
         },
         {
           "slot": "primary",
-          "name": "SPAS-12",
-          "image": "r6_images/weapons/r6-oryx-4.png"
+          "name": "T-5 SMG",
+          "image": "r6_images/weapons/r6-oryx-3.png"
         },
         {
           "slot": "secondary",
@@ -3191,13 +3237,13 @@
         },
         {
           "slot": "secondary",
-          "name": "USP40",
-          "image": "r6_images/weapons/r6-oryx-6.png"
+          "name": "Reaper MK2",
+          "image": null
         },
         {
           "slot": "secondary",
-          "name": "Reaper MK2",
-          "image": null
+          "name": "USP40",
+          "image": "r6_images/weapons/r6-oryx-6.png"
         }
       ]
     },
@@ -3235,23 +3281,23 @@
         },
         {
           "slot": "primary",
-          "name": "M1014",
-          "image": "r6_images/weapons/r6-pulse-4.png"
-        },
-        {
-          "slot": "primary",
           "name": "UMP45",
           "image": "r6_images/weapons/r6-pulse-5.png"
         },
         {
-          "slot": "secondary",
-          "name": "M45 MEUSOC",
-          "image": "r6_images/weapons/r6-pulse-6.png"
+          "slot": "primary",
+          "name": "M1014",
+          "image": "r6_images/weapons/r6-pulse-4.png"
         },
         {
           "slot": "secondary",
           "name": "5.7 USG",
           "image": "r6_images/weapons/r6-pulse-7.png"
+        },
+        {
+          "slot": "secondary",
+          "name": "M45 MEUSOC",
+          "image": "r6_images/weapons/r6-pulse-6.png"
         },
         {
           "slot": "secondary",
@@ -3289,13 +3335,8 @@
         },
         {
           "slot": "gadget",
-          "name": "Observation Blocker",
+          "name": "Nitro Cell",
           "image": null
-        },
-        {
-          "slot": "primary",
-          "name": "P90",
-          "image": "r6_images/weapons/r6-rook-4.png"
         },
         {
           "slot": "primary",
@@ -3304,13 +3345,18 @@
         },
         {
           "slot": "primary",
+          "name": "P90",
+          "image": "r6_images/weapons/r6-rook-4.png"
+        },
+        {
+          "slot": "primary",
           "name": "SG-CQB",
           "image": "r6_images/weapons/r6-rook-6.png"
         },
         {
           "slot": "secondary",
-          "name": "LFP586",
-          "image": "r6_images/weapons/r6-rook-7.png"
+          "name": "Reaper MK2",
+          "image": null
         },
         {
           "slot": "secondary",
@@ -3319,8 +3365,8 @@
         },
         {
           "slot": "secondary",
-          "name": "Reaper MK2",
-          "image": null
+          "name": "LFP586",
+          "image": "r6_images/weapons/r6-rook-7.png"
         }
       ]
     },
@@ -3391,14 +3437,19 @@
           "image": null
         },
         {
-          "slot": "primary",
-          "name": "FMG-9",
-          "image": "r6_images/weapons/r6-smoke-1.png"
+          "slot": "gadget",
+          "name": "Deployable Shield",
+          "image": null
         },
         {
           "slot": "primary",
           "name": "M590A1",
           "image": "r6_images/weapons/r6-smoke-2.png"
+        },
+        {
+          "slot": "primary",
+          "name": "FMG-9",
+          "image": "r6_images/weapons/r6-smoke-1.png"
         },
         {
           "slot": "secondary",
@@ -3431,23 +3482,23 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Proximity Alarm",
-          "image": null
-        },
-        {
-          "slot": "gadget",
           "name": "Impact Grenade",
           "image": null
         },
         {
-          "slot": "primary",
-          "name": "P90",
-          "image": "r6_images/weapons/r6-solis-3.png"
+          "slot": "gadget",
+          "name": "Proximity Alarm",
+          "image": null
         },
         {
           "slot": "primary",
           "name": "ITA12L",
           "image": "r6_images/weapons/r6-solis-4.png"
+        },
+        {
+          "slot": "primary",
+          "name": "P90",
+          "image": "r6_images/weapons/r6-solis-3.png"
         },
         {
           "slot": "secondary",
@@ -3480,12 +3531,12 @@
         },
         {
           "slot": "gadget",
-          "name": "Deployable Shield",
+          "name": "Proximity Alarm",
           "image": null
         },
         {
           "slot": "gadget",
-          "name": "Proximity Alarm",
+          "name": "Deployable Shield",
           "image": null
         },
         {
@@ -3500,13 +3551,13 @@
         },
         {
           "slot": "secondary",
-          "name": "GSh-18",
-          "image": "r6_images/weapons/r6-tachanka-6.png"
+          "name": "PMM",
+          "image": "r6_images/weapons/r6-tachanka-7.png"
         },
         {
           "slot": "secondary",
-          "name": "PMM",
-          "image": "r6_images/weapons/r6-tachanka-7.png"
+          "name": "GSh-18",
+          "image": "r6_images/weapons/r6-tachanka-6.png"
         },
         {
           "slot": "secondary",
@@ -3534,12 +3585,12 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Observation Blocker",
+          "name": "Deployable Shield",
           "image": null
         },
         {
           "slot": "gadget",
-          "name": "Deployable Shield",
+          "name": "Observation Blocker",
           "image": null
         },
         {
@@ -3598,13 +3649,13 @@
         },
         {
           "slot": "primary",
-          "name": "Spear .308",
-          "image": "r6_images/weapons/r6-thunderbird-4.png"
+          "name": "SPAS-15",
+          "image": "r6_images/weapons/r6-thunderbird-5.png"
         },
         {
           "slot": "primary",
-          "name": "SPAS-15",
-          "image": "r6_images/weapons/r6-thunderbird-5.png"
+          "name": "Spear .308",
+          "image": "r6_images/weapons/r6-thunderbird-4.png"
         },
         {
           "slot": "primary",
@@ -3626,7 +3677,16 @@
           "name": "ITA12S",
           "image": "r6_images/weapons/r6-thunderbird-9.png"
         }
-      ]
+      ],
+      "gadgetNotes": {
+        "version": "Y11S4",
+        "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2cTl5xJwzbwVnmhlz18dbd/y11s4-designers-notes",
+        "items": [
+          "Starts with 4 Kóna Stations (was 3).",
+          "Cooldown: 10 seconds (was 15).",
+          "Cleanses statuses such as stunned and concussed, and protects from them for 1.5 seconds."
+        ]
+      }
     },
     {
       "id": "r6-tubar-o",
@@ -3667,7 +3727,7 @@
         },
         {
           "slot": "secondary",
-          "name": "P226 Mk25",
+          "name": "P226 Mk 25",
           "image": null
         }
       ]
@@ -3713,6 +3773,11 @@
           "slot": "secondary",
           "name": "D-50",
           "image": "r6_images/weapons/r6-valkyrie-5.png"
+        },
+        {
+          "slot": "secondary",
+          "name": "Glaive-12",
+          "image": null
         }
       ]
     },
@@ -3794,7 +3859,7 @@
         },
         {
           "slot": "gadget",
-          "name": "C4",
+          "name": "Nitro Cell",
           "image": null
         },
         {
@@ -3809,8 +3874,8 @@
         },
         {
           "slot": "secondary",
-          "name": "Keratos .357",
-          "image": "r6_images/weapons/r6-wamai-6.png"
+          "name": "Super Shorty",
+          "image": "r6_images/weapons/r6-wamai-8.png"
         },
         {
           "slot": "secondary",
@@ -3819,8 +3884,8 @@
         },
         {
           "slot": "secondary",
-          "name": "Super Shorty",
-          "image": "r6_images/weapons/r6-wamai-8.png"
+          "name": "Keratos .357",
+          "image": "r6_images/weapons/r6-wamai-6.png"
         }
       ]
     },
@@ -3843,12 +3908,12 @@
       "weapons": [
         {
           "slot": "gadget",
-          "name": "Nitro Cell",
+          "name": "Deployable Shield",
           "image": null
         },
         {
           "slot": "gadget",
-          "name": "Deployable Shield",
+          "name": "Nitro Cell",
           "image": null
         },
         {
@@ -3900,38 +3965,13 @@
       "gadgetIcon": "r6_images/gadgets/r6-sentry.png",
       "weapons": [
         {
-          "slot": "primary",
-          "name": "Commando 9",
-          "image": null
-        },
-        {
-          "slot": "primary",
-          "name": "M870",
-          "image": null
-        },
-        {
-          "slot": "primary",
-          "name": "TCSG12",
-          "image": null
-        },
-        {
-          "slot": "secondary",
-          "name": "C75 Auto",
-          "image": null
-        },
-        {
-          "slot": "secondary",
-          "name": "Super Shorty",
-          "image": null
-        },
-        {
           "slot": "gadget",
           "name": "Barbed Wire",
           "image": null
         },
         {
           "slot": "gadget",
-          "name": "Bulletproof camera",
+          "name": "Bulletproof Camera",
           "image": null
         },
         {
@@ -3958,6 +3998,31 @@
           "slot": "gadget",
           "name": "Proximity Alarm",
           "image": null
+        },
+        {
+          "slot": "primary",
+          "name": "Commando 9",
+          "image": null
+        },
+        {
+          "slot": "primary",
+          "name": "M870",
+          "image": null
+        },
+        {
+          "slot": "primary",
+          "name": "TCSG12",
+          "image": null
+        },
+        {
+          "slot": "secondary",
+          "name": "C75 Auto",
+          "image": null
+        },
+        {
+          "slot": "secondary",
+          "name": "Super Shorty",
+          "image": null
         }
       ]
     },
@@ -3977,6 +4042,41 @@
       "hero": "r6_images/operators/heroes/r6-striker.png",
       "gadgetIcon": "r6_images/gadgets/r6-striker.png",
       "weapons": [
+        {
+          "slot": "gadget",
+          "name": "Breach Charge",
+          "image": null
+        },
+        {
+          "slot": "gadget",
+          "name": "Claymore",
+          "image": null
+        },
+        {
+          "slot": "gadget",
+          "name": "Frag Grenade",
+          "image": null
+        },
+        {
+          "slot": "gadget",
+          "name": "Hard Breach Charge",
+          "image": null
+        },
+        {
+          "slot": "gadget",
+          "name": "Smoke Grenade",
+          "image": null
+        },
+        {
+          "slot": "gadget",
+          "name": "Stun Grenade",
+          "image": null
+        },
+        {
+          "slot": "gadget",
+          "name": "Impact EMP Grenade",
+          "image": null
+        },
         {
           "slot": "primary",
           "name": "M4",
@@ -4000,41 +4100,6 @@
         {
           "slot": "secondary",
           "name": "ITA12S",
-          "image": null
-        },
-        {
-          "slot": "gadget",
-          "name": "Breach Charge",
-          "image": null
-        },
-        {
-          "slot": "gadget",
-          "name": "Claymore",
-          "image": null
-        },
-        {
-          "slot": "gadget",
-          "name": "Frag Grenade",
-          "image": null
-        },
-        {
-          "slot": "gadget",
-          "name": "HARD BREACH CHARGE",
-          "image": null
-        },
-        {
-          "slot": "gadget",
-          "name": "Smoke Grenade",
-          "image": null
-        },
-        {
-          "slot": "gadget",
-          "name": "Stun Grenade",
-          "image": null
-        },
-        {
-          "slot": "gadget",
-          "name": "Impact EMP Grenade",
           "image": null
         }
       ]

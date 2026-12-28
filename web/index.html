@@ -301,6 +301,13 @@
         </div>
       );
     };
+    // Season infoboxes glue every release date together ("TS: ...WW: ...",
+    // "... (PC)... (Consoles)"): show the worldwide one.
+    const releaseDate = (raw) => {
+      const text = String(raw || '').replace(/(\d)(?:st|nd|rd|th)\b/g, '$1');
+      const world = text.match(/WW:\s*(.+?)\s*(?=[A-Z]{2,3}:|$)/s) || text.match(/([A-Z][a-z]+ \d+, \d{4}) \(Worldwide\)/);
+      return world ? world[1] : text.replace(/\)(?=[A-Z])/g, ') · ');
+    };
     // First n sentences. Dots inside acronyms ("S.E.L.M.A. Aqua Breacher"),
     // decimals and titles ("Dr. Pandey") do not end a sentence.
     const firstSentences = (text, n) => {
@@ -455,7 +462,7 @@
                   <h2 className="cx-sec">Patch notes</h2>
                   <table className="cx-wikitable"><caption>Latest releases from the timeline</caption><thead><tr><th>Release</th><th>Date</th><th>Summary</th></tr></thead>
                     <tbody>{latestSeasons.map((s) => (
-                      <tr key={s.id}><td><button type="button" className="cx-alink" onClick={() => setView('season', { id: s.id })}>{s.name}</button></td><td>{s.released || s.code}</td><td>{(s.blurb || '').slice(0, 120)}</td></tr>
+                      <tr key={s.id}><td><button type="button" className="cx-alink" onClick={() => setView('season', { id: s.id })}>{s.name}</button></td><td>{releaseDate(s.released) || s.code}</td><td>{(s.blurb || '').slice(0, 120)}</td></tr>
                     ))}</tbody></table>
                 </section>
                 <nav className="cx-cats">Categories: {browseLinks.map((l, i) => (
@@ -688,6 +695,12 @@
               {gUrl ? <span className={`sq-img shrink-0${gUbi ? ' r6-ubi-art' : ''}`} style={{ width: '112px', height: '112px' }}><AssetFrame type="Gadget" size="fill" imageUrl={gUrl} /></span> : null}
               <p><strong>{powerName}.</strong> {powerText}</p>
             </div>
+            {op.gadgetNotes ? (
+              <div className="mt-3">
+                <ul>{op.gadgetNotes.items.map((item) => <li key={item}>{item}</li>)}</ul>
+                <p className="text-xs mt-1" style={{ color: 'var(--muted)' }}>Latest values: <a className="cx-alink" href={op.gadgetNotes.url} target="_blank" rel="noreferrer">Ubisoft {op.gadgetNotes.version} notes</a></p>
+              </div>
+            ) : null}
           </CxSection>
         );
       })();
@@ -1448,7 +1461,7 @@
               <tr key={i}><td className="font-semibold">{p.url ? <a className="cx-alink" href={p.url} target="_blank" rel="noreferrer">{p.version}{p.latest ? ' (latest)' : ''}</a> : <span>{p.version}{p.latest ? ' (latest)' : ''}</span>}</td>
                 <td>{p.date}</td><td className="cx-hl" title={p.highlights || ''}>{p.highlights || '—'}</td></tr>
             ))}</tbody></table>
-          <p className="text-xs mt-1" style={{ color: 'var(--muted)' }}>Patch history via Liquipedia contributors (CC BY-SA 3.0).</p>
+          <p className="text-xs mt-1" style={{ color: 'var(--muted)' }}>Patch history via Liquipedia contributors (CC BY-SA 3.0) and Ubisoft patch notes.</p>
         </CxSection>
       ) : null;
       const operatorsNode = hasOps ? (
@@ -1464,7 +1477,7 @@
           lead={<p>{s.blurb}</p>}
           toc={[...(seasonPatches.length ? [{ id: 'patches', label: 'Patches' }] : []), ...(hasOps ? [{ id: 'operators', label: 'Operators' }] : [])]}
           categories={['Seasons', s.code].map((label) => ({ label, onClick: () => setView('seasons') }))}
-          infobox={{ title: s.code, sub: 'Season', image: s.cover ? `./${s.cover}` : (seasonMap && seasonMap.thumb ? `./${seasonMap.thumb}` : null), imageAlt: s.name, imageType: 'Map', rows: [{ label: 'Released', value: s.released || '—' }, ...(s.patch ? [{ label: 'Patch', value: s.patch }] : []), { label: 'Map', value: (s.maps && s.maps.length ? s.maps.join(', ') : (s.map || '—')) }, { label: 'Operators', value: [...(s.operators || []), ...reworkedNames].join(', ') || '—' }] }}
+          infobox={{ title: s.code, sub: 'Season', image: s.cover ? `./${s.cover}` : (seasonMap && seasonMap.thumb ? `./${seasonMap.thumb}` : null), imageAlt: s.name, imageType: 'Map', rows: [{ label: 'Released', value: releaseDate(s.released) || '—' }, ...(s.patch ? [{ label: 'Patch', value: s.patch }] : []), { label: 'Map', value: (s.maps && s.maps.length ? s.maps.join(', ') : (s.map || '—')) }, { label: 'Operators', value: [...(s.operators || []), ...reworkedNames].join(', ') || '—' }] }}
           leadExtra={<>{patchesNode}{operatorsNode}</>}
         >
           <NotesEditor title="Season Notes" value={note || ''} onChange={onNoteChange} placeholder="Meta reads, bans, strats..." />
